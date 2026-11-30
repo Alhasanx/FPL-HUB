@@ -1,287 +1,55 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
-  "gw": 12,
-  "updated": "2026-11-25",
+  "gw": 13,
+  "updated": "2026-11-30",
   "items": [
     {
       "type": "pick",
-      "player": "Trafford",
-      "team": "LEE",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad; buy-or-sell piece backs him as Leeds' defence has been strong under Farke",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Silva",
-      "team": "BOU",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "De Cuyper",
-      "team": "BHA",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Van Hecke",
-      "team": "TOT",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Groß",
-      "team": "BHA",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Kinsky",
-      "team": "TOT",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Belloumi",
-      "team": "HUL",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
       "player": "N.Jackson",
       "team": "AVL",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
+      "source": "AllAboutFPL",
+      "why": "Form, fixtures and confidence all pointing the right way (EVE, CRY at home)",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
     },
     {
       "type": "pick",
+      "player": "Rudoni",
+      "team": "COV",
+      "source": "AllAboutFPL",
+      "why": "Budget differential; Ipswich have no clean sheet this season",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Palmer",
+      "team": "CHE",
+      "source": "AllAboutFPL",
+      "why": "Hold: one last chance for Palace at home",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Rogers",
+      "team": "CHE",
+      "source": "AllAboutFPL",
+      "why": "Hold: strong home record, keep for Palace at home",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "avoid",
       "player": "Muharemović",
       "team": "LEE",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad; called a DefCon magnet",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Calvert-Lewin",
-      "team": "LEE",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad; Leeds have Coventry and Ipswich at home soon",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Tavernier",
-      "team": "BOU",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad; FPL's top midfielder for non-penalty xGI",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Gibbs-White",
-      "team": "NFO",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad; Forest penalty taker",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Isak",
-      "team": "LIV",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad; appeal boosted by Tarkowski's suspension",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Gabriel",
-      "team": "ARS",
-      "source": "FF Scout",
-      "why": "In Scout's GW12 early Scout Picks squad; one Arsenal defender still makes it despite the City game",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "pick",
-      "player": "Wirtz",
-      "team": "LIV",
-      "source": "FF Scout",
-      "why": "Buy (or wait to GW13): strong output and good fixture run",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12"
-    },
-    {
-      "type": "pick",
-      "player": "Okafor",
-      "team": "LEE",
-      "source": "FF Scout",
-      "why": "Nice differential punt at about 1% ownership",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12"
-    },
-    {
-      "type": "avoid",
-      "player": "Haaland",
-      "team": "MCI",
-      "source": "FF Scout",
-      "why": "Left out of the early Scout Picks: away to Arsenal after three blanks",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
+      "source": "AllAboutFPL",
+      "why": "Don't chase the bandwagon; Man City away is not the fixture to buy a defender",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
     },
     {
       "type": "avoid",
       "player": "B.Fernandes",
       "team": "MUN",
-      "source": "FF Scout",
-      "why": "Buying would be 'more in blind hope than expectation' vs Brentford",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "avoid",
-      "player": "Mbeumo",
-      "team": "MUN",
-      "source": "FF Scout",
-      "why": "Buying would be 'more in blind hope than expectation' vs Brentford",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland"
-    },
-    {
-      "type": "avoid",
-      "player": "Cherki",
-      "team": "MCI",
-      "source": "FF Scout",
-      "why": "Sell: benched three times in five Gameweeks",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12"
-    },
-    {
-      "type": "avoid",
-      "player": "João Pedro",
-      "team": "CHE",
-      "source": "FF Scout",
-      "why": "Obvious sell because of his injury",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12"
-    },
-    {
-      "type": "pick",
-      "player": "Calvert-Lewin",
-      "team": "LEE",
       "source": "AllAboutFPL",
-      "why": "Top 5 forward for several underlying stats with a favourable run of fixtures",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "pick",
-      "player": "Wirtz",
-      "team": "LIV",
-      "source": "AllAboutFPL",
-      "why": "In form with good fixtures: Everton, Sunderland, Chelsea",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Gabriel",
-      "team": "ARS",
-      "source": "AllAboutFPL",
-      "why": "Safest Arsenal defender but hard to justify at £8.1m; avoid Arsenal's defence for now",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Raya",
-      "team": "ARS",
-      "source": "AllAboutFPL",
-      "why": "Shoulder injury makes £6.3m on him uncertain right now",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Calafiori",
-      "team": "ARS",
-      "source": "AllAboutFPL",
-      "why": "Rotation risk from Hincapié plus fixtures; a risk worth avoiding",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Konsa",
-      "team": "ARS",
-      "source": "AllAboutFPL",
-      "why": "Saliba's return may cost him his place",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Cherki",
-      "team": "MCI",
-      "source": "AllAboutFPL",
-      "why": "Sell: only two starts in his last five league appearances",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Gvardiol",
-      "team": "MCI",
-      "source": "AllAboutFPL",
-      "why": "Sell: 12 points in seven GWs and lost his place to O'Reilly",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Tarkowski",
-      "team": "EVE",
-      "source": "AllAboutFPL",
-      "why": "Sell: three-match ban after a straight red card",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-12-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "pick",
-      "player": "Calvert-Lewin",
-      "team": "LEE",
-      "source": "FF Hub",
-      "why": "Coventry at home, full 90s and Leeds penalty taker; Hub AI 2nd-highest GW12 projection",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-12-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "De Cuyper",
-      "team": "BHA",
-      "source": "FF Hub",
-      "why": "Newcastle at home with a poor defence; set-piece taker; Hub AI 3rd-highest projection",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-12-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "B.Fernandes",
-      "team": "MUN",
-      "source": "FF Hub",
-      "why": "Brentford at home, 90 mins, set pieces and penalties; Hub AI top GW12 projection",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-12-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "N.Jackson",
-      "team": "AVL",
-      "source": "FF Hub",
-      "why": "Villa's main No.9 with six goals; Ipswich away concede a lot",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-12-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "Isak",
-      "team": "LIV",
-      "source": "FF Hub",
-      "why": "Plenty of minutes and no real rotation rival, though Everton away is not easy",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-12-article-26-27"
+      "why": "Sell: 33 of his 51 points came in two GWs; reinvest the £11.6m",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
     }
   ]
 }

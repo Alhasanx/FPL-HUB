@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
-  "gw": 12,
-  "updated": "2026-11-27",
+  "gw": 13,
+  "updated": "2026-11-30",
   "creators": [
     {
       "id": "FH",
@@ -11,103 +11,72 @@
         "aqua"
       ],
       "video": {
-        "title": "MY FPL GW12 TEAM SELECTION! 📱 2 TRANSFERS INCOMING? ⏳👀 | Fantasy Premier League 2026/27",
-        "url": "https://www.youtube.com/watch?v=shPwcFwKufM",
-        "date": "2026-11-26"
+        "title": "SELL PALMER BEFORE CRY (H)? 🥶 MY FPL GW13 TRANSFER PLANS 📝 | Fantasy Premier League 2026/27",
+        "url": "https://www.youtube.com/watch?v=v9Z7iNnUo20",
+        "date": "2026-11-29"
       },
       "buys": [
         {
-          "player": "Kinsky",
-          "team": "TOT",
-          "why": "Cheap Raya cover (4.4m); Spurs defence strong and doesn't block a Bournemouth spot",
-          "t": "17:11"
-        },
-        {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "why": "Likely João Pedro replacement; would get the armband vs Coventry at home",
-          "t": "20:07"
-        },
-        {
-          "player": "Evanilson",
-          "team": "BOU",
-          "why": "Alternative forward with an excellent run (FUL, BHA, HUL)",
-          "t": "14:54"
-        },
-        {
-          "player": "Vuskovic",
-          "team": "BHA",
-          "why": "Calafiori→Vuskovic appeals on fixtures, but not a priority this week",
-          "t": "11:52"
-        },
-        {
           "player": "Wirtz",
           "team": "LIV",
-          "why": "Main Palmer replacement he likes, but DCL/Evanilson rank higher this week",
-          "t": "14:05"
+          "why": "Liverpool's fixtures are the best; his data beats Szoboszlai's, worth the extra",
+          "t": "12:16"
+        },
+        {
+          "player": "Jacquet",
+          "team": "LIV",
+          "why": "Same defcon and minutes as Van Dijk for less money",
+          "t": "10:13"
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "Nailed over Christmas, nice fixtures and on penalties",
+          "t": "13:36"
+        },
+        {
+          "player": "Isak",
+          "team": "LIV",
+          "why": "Underlying data (shots, big chances) is excellent; a punt if you have the funds",
+          "t": "10:54"
         }
       ],
       "avoids": [
         {
-          "player": "João Pedro",
-          "team": "CHE",
-          "why": "Injured, expected out a couple more weeks; priority sale",
-          "t": "14:54"
-        },
-        {
           "player": "Palmer",
           "team": "CHE",
-          "why": "Data and performances poor (0.1 xGI/90), though kind fixtures tempt him to keep",
-          "t": "13:17"
+          "why": "Too expensive, bad data and eye test; Palace (H) is his last week at most",
+          "t": "06:25"
+        },
+        {
+          "player": "Virgil",
+          "team": "LIV",
+          "why": "Only one big chance all season; not worth the extra over Jacquet",
+          "t": "09:29"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "2 free transfers, ~0.5m ITB; nothing confirmed until the Alonso (Thu) and Arteta (Fri) pressers. Likely Bentley→Kinsky (keeps Raya) and João Pedro→Calvert-Lewin. Leaning towards a GW15 Free Hit (GW14 the alternative)",
-        "transfers": [
-          {
-            "out": {
-              "player": "Bentley",
-              "team": "COV"
-            },
-            "in": {
-              "player": "Kinsky",
-              "team": "TOT"
-            }
-          },
-          {
-            "out": {
-              "player": "João Pedro",
-              "team": "CHE"
-            },
-            "in": {
-              "player": "Calvert-Lewin",
-              "team": "LEE"
-            }
-          }
-        ]
+        "note": "Plan is to roll and take 3 FTs into GW14. Tempted by Palmer→Wirtz + Slater→Gibbs-White, or Calafiori→Jacquet if only one move. Free Hit still planned for GW15 (considered it for GW13).",
+        "transfers": []
       },
       "squad": {
         "xi": [
           {
-            "player": "Kinsky",
-            "team": "TOT"
+            "player": "Raya",
+            "team": "ARS"
           },
           {
             "player": "De Cuyper",
             "team": "BHA"
           },
           {
-            "player": "Muharemović",
-            "team": "LEE"
-          },
-          {
             "player": "Silva",
             "team": "BOU"
           },
           {
-            "player": "Groß",
-            "team": "BHA"
+            "player": "Van Hecke",
+            "team": "TOT"
           },
           {
             "player": "Palmer",
@@ -122,6 +91,10 @@
             "team": "BOU"
           },
           {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
             "player": "Haaland",
             "team": "MCI"
           },
@@ -134,28 +107,29 @@
             "team": "LEE"
           }
         ],
-        "captain": "Calvert-Lewin",
+        "captain": "Haaland",
         "vice": null,
         "bench": [
-          "Van Hecke",
-          "Calafiori"
+          "Calafiori",
+          "Muharemović",
+          "Slater"
         ]
       },
       "extra": [
         {
-          "topic": "Raya",
-          "text": "Keeping Raya for Arsenal's long-term fixtures; may risk no transfer if Arteta is positive on Friday",
-          "t": "06:09"
+          "topic": "Liverpool",
+          "text": "Best fixtures for the next 10 GWs and top for GW13 projected goals and clean sheets: invest now",
+          "t": "07:08"
         },
         {
-          "topic": "Free Hit",
-          "text": "GW14 vs GW15 Free Hit; current transfers lean him to GW15",
-          "t": "16:26"
+          "topic": "Calafiori",
+          "text": "Benched first: doubts he starts at Brentford between City and Spurs/Real Madrid",
+          "t": "02:53"
         },
         {
-          "topic": "Benching",
-          "text": "Palmer or Tavernier could still be benched for Van Hecke at the deadline",
-          "t": "18:44"
+          "topic": "Rogers",
+          "text": "Happy to hold long term; Chelsea fixtures look good from GW16",
+          "t": "17:11"
         }
       ]
     },
@@ -167,74 +141,62 @@
         "rose"
       ],
       "video": {
-        "title": "🚨 João Pedro update 🚨 Buy Kinsky? ✅ Sell Mbeumo? 🤔 FPL GW12 Final Thoughts 🔥",
-        "url": "https://www.youtube.com/watch?v=oDwxxMxSndc",
-        "date": "2026-11-27"
+        "title": "TRANSFER MADE ✅ 2 more incoming 🤔 My FPL Team for GW13 🔥",
+        "url": "https://www.youtube.com/watch?v=nEt7eIPiI24",
+        "date": "2026-11-30"
       },
       "buys": [
         {
-          "player": "Kinsky",
-          "team": "TOT",
-          "why": "Raya not guaranteed vs Man City; probably his transfer even at 4.5m",
-          "t": "33:17"
+          "player": "Jacquet",
+          "team": "LIV",
+          "why": "Great value, likely starts, about to rise; prefers him to Van Dijk on price",
+          "t": "10:26"
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "why": "Worth selling Barry to captain him; two nice fixtures in the next three",
-          "t": "09:41"
+          "player": "Szoboszlai",
+          "team": "LIV",
+          "why": "Back-to-back 90s, probably first-choice penalty taker",
+          "t": "20:25"
         },
         {
-          "player": "B.Fernandes",
-          "team": "MUN",
-          "why": "Palmer→Bruno is a move he likes on fixtures; still top-five xG team",
-          "t": "11:26"
+          "player": "Wirtz",
+          "team": "LIV",
+          "why": "Bought: has started every game, Liverpool fixtures",
+          "t": "13:48"
         },
         {
-          "player": "De Cuyper",
-          "team": "BHA",
-          "why": "Still a buy if you have the spot: better open-play numbers than Palmer, plus clean sheets",
-          "t": "19:41"
-        },
-        {
-          "player": "Muharemović",
-          "team": "LEE",
-          "why": "The better pick this week, but he'd have to bench someone so probably won't buy",
-          "t": "34:01"
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "Nailed for 90 and on penalties; nearly bought him over Wirtz",
+          "t": "14:31"
         }
       ],
       "avoids": [
         {
-          "player": "João Pedro",
-          "team": "CHE",
-          "why": "Ruled out again with no return date; probably a sell now",
-          "t": "00:35"
+          "player": "Mbeumo",
+          "team": "MUN",
+          "why": "Sold: minutes no longer secure and dropping in price",
+          "t": "13:05"
         },
         {
-          "player": "Bogle",
-          "team": "LEE",
-          "why": "On four yellow cards; wouldn't bring him in ahead of Muharemović",
-          "t": "02:44"
-        },
-        {
-          "player": "Tavernier",
-          "team": "BOU",
-          "why": "On four yellow cards; wouldn't sell Barnes for him with one free transfer",
-          "t": "23:32"
+          "player": "Calafiori",
+          "team": "ARS",
+          "why": "Won't start every game over Christmas and likely to fall in price",
+          "t": "09:45"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "4 free transfers, 1.8m ITB. Probably McNally→Kinsky unless there's a very positive Raya update, then roll the other three. Muharemović considered but unlikely. ~90% sure of a GW14 Free Hit; may sell Mbeumo in GW13",
+        "note": "Already did Mbeumo→Wirtz; 3 FTs left, £1.5m ITB. Probably M.Sangaré→Szoboszlai (benching Calvert-Lewin) and likely Calafiori→Jacquet. Basically locked in on a GW14 Free Hit.",
         "transfers": [
           {
             "out": {
-              "player": "McNally",
-              "team": "FUL"
+              "player": "Mbeumo",
+              "team": "MUN"
             },
             "in": {
-              "player": "Kinsky",
-              "team": "TOT"
+              "player": "Wirtz",
+              "team": "LIV"
             }
           }
         ]
@@ -242,11 +204,11 @@
       "squad": {
         "xi": [
           {
-            "player": "De Cuyper",
-            "team": "BHA"
+            "player": "Kinsky",
+            "team": "TOT"
           },
           {
-            "player": "Vuskovic",
+            "player": "De Cuyper",
             "team": "BHA"
           },
           {
@@ -254,8 +216,12 @@
             "team": "TOT"
           },
           {
-            "player": "Mbeumo",
-            "team": "MUN"
+            "player": "Konsa",
+            "team": "ARS"
+          },
+          {
+            "player": "Wirtz",
+            "team": "LIV"
           },
           {
             "player": "Palmer",
@@ -270,46 +236,54 @@
             "team": "BHA"
           },
           {
-            "player": "Calvert-Lewin",
-            "team": "LEE"
+            "player": "Haaland",
+            "team": "MCI"
           },
           {
             "player": "N.Jackson",
             "team": "AVL"
           },
           {
-            "player": "Haaland",
-            "team": "MCI"
+            "player": "Calvert-Lewin",
+            "team": "LEE"
           }
         ],
-        "captain": "Calvert-Lewin",
+        "captain": "Haaland",
         "vice": null,
         "bench": [
+          {
+            "player": "Raya",
+            "team": "ARS"
+          },
           {
             "player": "Calafiori",
             "team": "ARS"
           },
           {
-            "player": "Konsa",
-            "team": "ARS"
+            "player": "Vuskovic",
+            "team": "BHA"
+          },
+          {
+            "player": "M.Sangaré",
+            "team": "BRE"
           }
         ]
       },
       "extra": [
         {
-          "topic": "Benching order",
-          "text": "Top of his ranking: Groß, De Cuyper, Muharemović, Palmer; Haaland 9th, Schade last",
-          "t": "03:20"
+          "topic": "Kinsky",
+          "text": "Playing Kinsky over Raya: home to Fulham and Spurs' defence is good",
+          "t": "11:05"
         },
         {
-          "topic": "Haaland",
-          "text": "Not essential; the window to sell him for Isak + Bruno is this week or GW17",
-          "t": "13:12"
+          "topic": "Free Hit 14",
+          "text": "Free Hit in GW14 to captain Bruno Fernandes; Haaland captain in 13, 15 and 16",
+          "t": "07:03"
         },
         {
-          "topic": "Captaincy",
-          "text": "Calvert-Lewin captain vs Coventry at home; doesn't expect that to change",
-          "t": "39:08"
+          "topic": "Chelsea",
+          "text": "Palmer and Rogers kept one more week for Palace at home",
+          "t": "19:02"
         }
       ]
     },
@@ -321,41 +295,53 @@
         "lilac"
       ],
       "video": {
-        "title": "DCL CAPTAIN? BENCH PALMER? 🤔 | MY FPL GW12 TEAM SELECTION 🚨 | Fantasy Premier League Tips 2026/27",
-        "url": "https://www.youtube.com/watch?v=S0zCSzrq9QY",
-        "date": "2026-11-26"
+        "title": "BUY WIRTZ & JACQUET? 🤔 | MY FPL GW13 TEAM SELECTION 🚀 | Fantasy Premier League Tips 2026/27",
+        "url": "https://www.youtube.com/watch?v=5xYaRPsSk8s",
+        "date": "2026-11-29"
       },
       "buys": [
         {
-          "player": "Wirtz",
+          "player": "Jacquet",
           "team": "LIV",
-          "why": "The midfielder he wants: looks brilliant, strong minutes, good Liverpool fixtures",
-          "t": "17:02"
+          "why": "Averages 9+ defcon per 90 and is excellent value",
+          "t": "26:34"
         },
         {
-          "player": "Isak",
+          "player": "Virgil",
           "team": "LIV",
-          "why": "Calvert-Lewin→Isak is a GW13 option if Liverpool look elite",
+          "why": "Set pieces still aimed at him; preferred if price were equal",
+          "t": "27:15"
+        },
+        {
+          "player": "Wirtz",
+          "team": "LIV",
+          "why": "Looked brilliant recently; his top Liverpool mid pick",
           "t": "28:37"
         },
         {
-          "player": "Trafford",
-          "team": "LEE",
-          "why": "Still thinks he's the best keeper in FPL; rotates well with Kinsky",
-          "t": "03:43"
+          "player": "Szoboszlai",
+          "team": "LIV",
+          "why": "Penalty share and complete set-piece dominance",
+          "t": "29:20"
         }
       ],
       "avoids": [
         {
           "player": "Palmer",
           "team": "CHE",
-          "why": "No goal or assist threat; benched for Forest away, likeliest sale",
-          "t": "10:01"
+          "why": "Goal threat of a centre-back; no game above 0.3 xG in ~7 PL games",
+          "t": "21:25"
+        },
+        {
+          "player": "Vuskovic",
+          "team": "BHA",
+          "why": "Ankle injury; would sell him if ruled out of GW13",
+          "t": "13:20"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "1 free transfer, 0.0m ITB; planning to roll. Possible moves in GW13 (e.g. Palmer→Wirtz); probably a Free Hit in GW14, GW15 the alternative",
+        "note": "2 FTs, £0 ITB, no Liverpool. Options: roll; Vuskovic→Jacquet; Vuskovic→Van Dijk + Palmer→Wirtz; two of Ødegaard/Palmer/Rogers→Szoboszlai+Wirtz; or Vuskovic→Jacquet + Ødegaard→Szoboszlai. Decision waits for Vuskovic news. Free Hit GW14 vs GW15 undecided.",
         "transfers": []
       },
       "squad": {
@@ -369,20 +355,20 @@
             "team": "BHA"
           },
           {
-            "player": "Vuskovic",
-            "team": "BHA"
-          },
-          {
             "player": "Van Hecke",
             "team": "TOT"
           },
           {
-            "player": "Muharemović",
-            "team": "LEE"
+            "player": "Silva",
+            "team": "BOU"
           },
           {
             "player": "Groß",
             "team": "BHA"
+          },
+          {
+            "player": "Palmer",
+            "team": "CHE"
           },
           {
             "player": "Rogers",
@@ -393,41 +379,54 @@
             "team": "NFO"
           },
           {
-            "player": "Haaland",
-            "team": "MCI"
+            "player": "Ødegaard",
+            "team": "ARS"
           },
           {
-            "player": "Calvert-Lewin",
-            "team": "LEE"
+            "player": "Haaland",
+            "team": "MCI"
           },
           {
             "player": "N.Jackson",
             "team": "AVL"
           }
         ],
-        "captain": "Calvert-Lewin",
-        "vice": "De Cuyper",
+        "captain": "Haaland",
+        "vice": null,
         "bench": [
-          "Silva",
-          "Palmer",
-          "Ødegaard"
+          {
+            "player": "Dubravka",
+            "team": "TOT"
+          },
+          {
+            "player": "Vuskovic",
+            "team": "BHA"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE"
+          }
         ]
       },
       "extra": [
         {
-          "topic": "Back five",
-          "text": "~50% chance he starts Silva too and benches Haaland if Raya is fit",
-          "t": "21:02"
+          "topic": "Gibbs-White",
+          "text": "Would captain him if Haaland were out of form: Forest great away, Hull leaky at home",
+          "t": "18:01"
         },
         {
-          "topic": "Captaincy",
-          "text": "Calvert-Lewin has the armband; De Cuyper or Muharemović tempting for clean sheet + attacking returns",
-          "t": "20:23"
+          "topic": "Vuskovic",
+          "text": "Hürzeler: 'doesn't look great'; likely an impact injury, probably out GW13 but not long term",
+          "t": "12:33"
         },
         {
-          "topic": "Yellow cards",
-          "text": "Groß and Silva are on four yellows; suspensions may decide the Free Hit week",
-          "t": "14:17"
+          "topic": "Free Hit",
+          "text": "Torn between FH14 and FH15; Leeds and Bournemouth fixtures drive the choice",
+          "t": "34:03"
         }
       ]
     },
@@ -439,159 +438,88 @@
         "aqua"
       ],
       "video": {
-        "title": "FPL GW12 Team Selection: My Raya Solution ⚠️ | Transfers & Captain",
-        "url": "https://www.youtube.com/watch?v=6uo0QBVuzEo",
-        "date": "2026-11-26"
+        "title": "FPL GW13 TRANSFER TIPS! | Top Picks Tier List for Gameweek 13 - 2026/27! ⭐",
+        "url": "https://www.youtube.com/watch?v=iKfG3Xjpofs",
+        "date": "2026-11-29"
       },
       "buys": [
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "why": "Penalty taker, nailed, Coventry and Ipswich at home either side of his FH13; captain pick",
-          "t": "14:41"
+          "player": "Haaland",
+          "team": "MCI",
+          "why": "Best captain for three of the next four GWs (13, 15, 16)",
+          "t": "15:24"
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "Top mid: set pieces, penalties, 90 minutes, no rotation risk",
+          "t": "20:09"
         },
         {
           "player": "Wirtz",
           "team": "LIV",
-          "why": "Most creative midfielder in the game and in form; Palmer→Wirtz funds the Barry upgrade",
-          "t": "13:18"
+          "why": "Incredible form, heart of the Liverpool team",
+          "t": "21:27"
         },
         {
-          "player": "Trafford",
-          "team": "LEE",
-          "why": "Backup route: downgrade Raya to Trafford if Raya news turns bad",
-          "t": "16:12"
+          "player": "Jacquet",
+          "team": "LIV",
+          "why": "Liverpool defence looks great for six weeks; cheaper than Van Dijk",
+          "t": "25:30"
+        },
+        {
+          "player": "Isak",
+          "team": "LIV",
+          "why": "Really strong underlying numbers; slight rotation worry",
+          "t": "16:06"
         }
       ],
       "avoids": [
         {
-          "player": "Palmer",
+          "player": "McBurnie",
+          "team": "HUL",
+          "why": "Low shots and xG; recent points unsustainable",
+          "t": "18:42"
+        },
+        {
+          "player": "Muharemović",
+          "team": "LEE",
+          "why": "Man City away is a terrible week to buy him",
+          "t": "28:53"
+        },
+        {
+          "player": "João Pedro",
           "team": "CHE",
-          "why": "Underlying numbers poor; no open-play goal since GW2",
-          "t": "07:38"
-        },
-        {
-          "player": "Barry",
-          "team": "EVE",
-          "why": "Liverpool at home is tough and few fixtures he'd play him in",
-          "t": "11:15"
-        },
-        {
-          "player": "Tavernier",
-          "team": "BOU",
-          "why": "GW15 away at Arsenal doesn't fit his plans",
-          "t": "12:35"
+          "why": "No return date; a clear sell",
+          "t": "04:37"
         }
       ],
       "moves": {
-        "chip": null,
-        "note": "2 free transfers, not locked in yet. Keeping Raya (~50/50 to play) unless bad news; then Raya→Trafford instead of Palmer→Wirtz to fund Barry→Calvert-Lewin. Free Hit planned for GW13",
-        "transfers": [
-          {
-            "out": {
-              "player": "Palmer",
-              "team": "CHE"
-            },
-            "in": {
-              "player": "Wirtz",
-              "team": "LIV"
-            }
-          },
-          {
-            "out": {
-              "player": "Barry",
-              "team": "EVE"
-            },
-            "in": {
-              "player": "Calvert-Lewin",
-              "team": "LEE"
-            }
-          }
-        ]
+        "chip": "Free Hit",
+        "note": "He is on a Free Hit in GW13; team to be revealed in a later video.",
+        "transfers": []
       },
       "squad": {
-        "xi": [
-          {
-            "player": "Raya",
-            "team": "ARS"
-          },
-          {
-            "player": "De Cuyper",
-            "team": "BHA"
-          },
-          {
-            "player": "Vuskovic",
-            "team": "BHA"
-          },
-          {
-            "player": "Muharemović",
-            "team": "LEE"
-          },
-          {
-            "player": "Wirtz",
-            "team": "LIV"
-          },
-          {
-            "player": "Rogers",
-            "team": "CHE"
-          },
-          {
-            "player": "Mbeumo",
-            "team": "MUN"
-          },
-          {
-            "player": "Groß",
-            "team": "BHA"
-          },
-          {
-            "player": "Haaland",
-            "team": "MCI"
-          },
-          {
-            "player": "N.Jackson",
-            "team": "AVL"
-          },
-          {
-            "player": "Calvert-Lewin",
-            "team": "LEE"
-          }
-        ],
-        "captain": "Calvert-Lewin",
-        "vice": "De Cuyper",
-        "bench": [
-          {
-            "player": "Button",
-            "team": "IPS"
-          },
-          {
-            "player": "Silva",
-            "team": "BOU"
-          },
-          {
-            "player": "Calafiori",
-            "team": "ARS"
-          },
-          {
-            "player": "Schade",
-            "team": "BRE"
-          }
-        ]
+        "xi": [],
+        "captain": null,
+        "vice": null,
+        "bench": []
       },
       "extra": [
         {
-          "topic": "Raya",
-          "text": "Romano says a good chance (50/50+) he faces Man City; not worth a transfer for him",
-          "t": "01:19"
+          "topic": "Rogers",
+          "text": "Keep: shooting and creating more than Palmer; even a captain option vs Palace",
+          "t": "05:20"
         },
         {
-          "topic": "Mbeumo",
-          "text": "Keeping him: Brentford concede the most xG to right wingers",
-          "t": "09:05"
+          "topic": "Triple Captain",
+          "text": "GW16 looks a nice Triple Captain week for Haaland",
+          "t": "15:24"
         },
         {
-          "topic": "Bench",
-          "text": "Tempted to start Silva over Haaland, Rogers or Palmer; decides on the deadline stream",
-          "t": "11:56"
+          "topic": "Vuskovic",
+          "text": "Probably out for GW13 after the ankle injury; monitor",
+          "t": "12:45"
         }
       ]
     }
