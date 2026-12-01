@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 13,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "creators": [
     {
       "id": "FH",
@@ -438,88 +438,156 @@
         "aqua"
       ],
       "video": {
-        "title": "FPL GW13 TRANSFER TIPS! | Top Picks Tier List for Gameweek 13 - 2026/27! ⭐",
-        "url": "https://www.youtube.com/watch?v=iKfG3Xjpofs",
-        "date": "2026-11-29"
+        "title": "FPL GW13 | Free Hit ACTIVE! 💥 (My Team Selection)",
+        "url": "https://www.youtube.com/watch?v=2EzCUmW4Ff0",
+        "date": "2026-11-30"
       },
       "buys": [
         {
-          "player": "Haaland",
-          "team": "MCI",
-          "why": "Best captain for three of the next four GWs (13, 15, 16)",
-          "t": "15:24"
-        },
-        {
-          "player": "Gibbs-White",
-          "team": "NFO",
-          "why": "Top mid: set pieces, penalties, 90 minutes, no rotation risk",
-          "t": "20:09"
-        },
-        {
-          "player": "Wirtz",
+          "player": "Van Dijk",
           "team": "LIV",
-          "why": "Incredible form, heart of the Liverpool team",
-          "t": "21:27"
+          "why": "Double Liverpool defence is a no-brainer on a Free Hit: 47% clean sheet odds vs depleted Sunderland, strong defcon",
+          "t": "05:15"
         },
         {
           "player": "Jacquet",
           "team": "LIV",
-          "why": "Liverpool defence looks great for six weeks; cheaper than Van Dijk",
-          "t": "25:30"
+          "why": "Same Liverpool clean sheet case and averaging well over 10 defensive actions a game",
+          "t": "05:58"
         },
         {
-          "player": "Isak",
-          "team": "LIV",
-          "why": "Really strong underlying numbers; slight rotation worry",
-          "t": "16:06"
+          "player": "Rogers",
+          "team": "CHE",
+          "why": "Palace concede lots down the left wing and through the middle, where Rogers plays; his vice-captain",
+          "t": "09:28"
+        },
+        {
+          "player": "Emegha",
+          "team": "CHE",
+          "why": "Free Hit punt: scored two off the bench, Palace concede heavily to strikers and at set pieces",
+          "t": "07:26"
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "In form after two goals vs Chelsea, on penalties, faces Hull",
+          "t": "10:04"
+        },
+        {
+          "player": "Barnes",
+          "team": "NEW",
+          "why": "Newcastle's penalty taker against a poor Man Utd defence",
+          "t": "13:30"
         }
       ],
       "avoids": [
         {
-          "player": "McBurnie",
-          "team": "HUL",
-          "why": "Low shots and xG; recent points unsustainable",
-          "t": "18:42"
+          "player": "De Cuyper",
+          "team": "BHA",
+          "why": "Brighton face Bournemouth and he's predicted to play left back",
+          "t": "00:40"
         },
         {
-          "player": "Muharemović",
-          "team": "LEE",
-          "why": "Man City away is a terrible week to buy him",
-          "t": "28:53"
+          "player": "Calafiori",
+          "team": "ARS",
+          "why": "Big rotation risk in a midweek gameweek",
+          "t": "02:30"
         },
         {
-          "player": "João Pedro",
-          "team": "CHE",
-          "why": "No return date; a clear sell",
-          "t": "04:37"
+          "player": "Isak",
+          "team": "LIV",
+          "why": "Played 90 at the weekend; doesn't expect him to go past ~70 minutes",
+          "t": "11:03"
         }
       ],
       "moves": {
         "chip": "Free Hit",
-        "note": "He is on a Free Hit in GW13; team to be revealed in a later video.",
+        "note": "About 90% sure to Free Hit GW13; £3.2m ITB, may swap Jacquet for another Liverpool defender if Szoboszlai plays right back, or upgrade Kusi-Asare to Barry on the bench. Alt draft: Kinsky + Murillo instead of Sels + Van Hecke.",
         "transfers": []
       },
       "squad": {
-        "xi": [],
-        "captain": null,
-        "vice": null,
-        "bench": []
+        "xi": [
+          {
+            "player": "Sels",
+            "team": "NFO"
+          },
+          {
+            "player": "Van Dijk",
+            "team": "LIV"
+          },
+          {
+            "player": "Jacquet",
+            "team": "LIV"
+          },
+          {
+            "player": "Van Hecke",
+            "team": "TOT"
+          },
+          {
+            "player": "Palmer",
+            "team": "CHE"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Gibbs-White",
+            "team": "NFO"
+          },
+          {
+            "player": "Szoboszlai",
+            "team": "LIV"
+          },
+          {
+            "player": "Barnes",
+            "team": "NEW"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          },
+          {
+            "player": "Emegha",
+            "team": "CHE"
+          }
+        ],
+        "captain": "Haaland",
+        "vice": "Rogers",
+        "bench": [
+          {
+            "player": "Kinsky",
+            "team": "TOT"
+          },
+          {
+            "player": "Murillo",
+            "team": "NFO"
+          },
+          {
+            "player": "Thomas",
+            "team": "COV"
+          },
+          {
+            "player": "Kusi-Asare",
+            "team": "FUL"
+          }
+        ]
       },
       "extra": [
         {
-          "topic": "Rogers",
-          "text": "Keep: shooting and creating more than Palmer; even a captain option vs Palace",
-          "t": "05:20"
+          "topic": "Why Free Hit GW13",
+          "text": "Brighton v Bournemouth, Leeds at Man City and midweek rotation make it a good week to Free Hit",
+          "t": "00:00"
         },
         {
-          "topic": "Triple Captain",
-          "text": "GW16 looks a nice Triple Captain week for Haaland",
-          "t": "15:24"
+          "topic": "Szoboszlai over Wirtz",
+          "text": "Least-set pick; chose him for 90-minute fitness and set pieces over Wirtz's minutes",
+          "t": "11:51"
         },
         {
-          "topic": "Vuskovic",
-          "text": "Probably out for GW13 after the ankle injury; monitor",
-          "t": "12:45"
+          "topic": "Sunderland absences",
+          "text": "Le Fée injured, plus several others out or suspended; fewest goals in the league",
+          "t": "05:58"
         }
       ]
     }
