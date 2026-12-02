@@ -275,20 +275,158 @@
         "url": "https://www.youtube.com/watch?v=yn3yMhbFocI",
         "date": "2026-12-01"
       },
-      "buys": [],
-      "avoids": [],
+      "buys": [
+        {
+          "player": "Wirtz",
+          "team": "LIV",
+          "why": "Top Liverpool buy: in form for over a month and offers more from open play than Szoboszlai",
+          "t": "6:43"
+        },
+        {
+          "player": "Isak",
+          "team": "LIV",
+          "why": "Underrated: big goal threat (0.67 npxG/90), only if you have an easy route",
+          "t": "2:30"
+        },
+        {
+          "player": "Virgil",
+          "team": "LIV",
+          "why": "Best Liverpool defender: nailed for 90, set-piece threat, good DefCon; Sunderland at home",
+          "t": "8:47"
+        },
+        {
+          "player": "Szoboszlai",
+          "team": "LIV",
+          "why": "Cheaper than Wirtz, on set pieces and penalty share",
+          "t": "7:24"
+        },
+        {
+          "player": "Jacquet",
+          "team": "LIV",
+          "why": "Great value Liverpool defender with DefCon, small benching risk",
+          "t": "11:34"
+        },
+        {
+          "player": "Van Hecke",
+          "team": "TOT",
+          "why": "Spurs a great defence, Fulham at home, lots of goal threat for a CB",
+          "t": "12:50"
+        },
+        {
+          "player": "Murillo",
+          "team": "NFO",
+          "why": "Underrated: DefCon, attacking threat, good fixtures and bonus; on four yellows",
+          "t": "13:32"
+        },
+        {
+          "player": "Rudoni",
+          "team": "COV",
+          "why": "Elite for 5.0m, Ipswich at home, has penalty share",
+          "t": "14:53"
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "Penalty taker with good minutes; near coin-flip with Wirtz",
+          "t": "18:24"
+        }
+      ],
+      "avoids": [
+        {
+          "player": "Calafiori",
+          "team": "ARS",
+          "why": "Minutes risk and not offering enough; sell him first",
+          "t": "21:03"
+        },
+        {
+          "player": "Manzambi",
+          "team": "AVL",
+          "why": "Minutes concerns over the busy period; would probably swap him for Szoboszlai",
+          "t": "25:49"
+        }
+      ],
       "moves": {
         "chip": null,
-        "note": null,
+        "note": "Two free transfers, 0.0m in the bank. Not making early moves; considering Vuskovic → Jacquet (needs a Vuskovic update) and might roll the transfer. Very likely to Free Hit in GW14.",
         "transfers": []
       },
       "squad": {
-        "xi": [],
-        "captain": null,
-        "vice": null,
-        "bench": []
+        "xi": [
+          {
+            "player": "Kinsky",
+            "team": "TOT"
+          },
+          {
+            "player": "De Cuyper",
+            "team": "BHA"
+          },
+          {
+            "player": "Van Hecke",
+            "team": "TOT"
+          },
+          {
+            "player": "Silva",
+            "team": "BOU"
+          },
+          {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Palmer",
+            "team": "CHE"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Gibbs-White",
+            "team": "NFO"
+          },
+          {
+            "player": "Ødegaard",
+            "team": "ARS"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          },
+          {
+            "player": "N.Jackson",
+            "team": "AVL"
+          }
+        ],
+        "captain": "Haaland",
+        "vice": "Gibbs-White",
+        "bench": [
+          {
+            "player": "Vuskovic",
+            "team": "BHA"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          }
+        ]
       },
-      "extra": []
+      "extra": [
+        {
+          "topic": "Buy Liverpool",
+          "text": "Says Liverpool are the only team to buy from in GW13: highest projected goals and clean sheet odds vs Sunderland",
+          "t": "0:36"
+        },
+        {
+          "topic": "Palmer & Rogers",
+          "text": "Wouldn't sell either vs Palace; if you must, sell Palmer before Rogers",
+          "t": "21:44"
+        },
+        {
+          "topic": "Free Hit draft",
+          "text": "FH13 draft: Kinsky; Van Hecke, Murillo, Virgil; Palmer, Wirtz, Gibbs-White, Barnes, Rudoni; Haaland (C), Isak",
+          "t": "33:48"
+        }
+      ]
     },
     {
       "id": "FM",
@@ -302,20 +440,166 @@
         "url": "https://www.youtube.com/watch?v=2EzCUmW4Ff0",
         "date": "2026-11-30"
       },
-      "buys": [],
-      "avoids": [],
+      "buys": [
+        {
+          "player": "Virgil",
+          "team": "LIV",
+          "why": "Free Hit: Liverpool 47% clean sheet odds vs a depleted Sunderland, strong DefCon",
+          "t": "5:15"
+        },
+        {
+          "player": "Jacquet",
+          "team": "LIV",
+          "why": "Double Liverpool defence is a no-brainer on a Free Hit",
+          "t": "5:15"
+        },
+        {
+          "player": "Van Hecke",
+          "team": "TOT",
+          "why": "Takes a lot of shots, better attacking matchup vs Fulham",
+          "t": "4:33"
+        },
+        {
+          "player": "Sels",
+          "team": "NFO",
+          "why": "Forest an underrated defence, Hull away",
+          "t": "3:10"
+        },
+        {
+          "player": "Palmer",
+          "team": "CHE",
+          "why": "Palace concede a lot to attacking midfielders; penalty taker, minutes monster",
+          "t": "8:51"
+        },
+        {
+          "player": "Rogers",
+          "team": "CHE",
+          "why": "The Chelsea player he likes most: exploits Palace's weak left side",
+          "t": "9:28"
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "In form after a brace vs Chelsea, on penalties, faces Hull",
+          "t": "10:04"
+        },
+        {
+          "player": "Barnes",
+          "team": "NEW",
+          "why": "Newcastle's penalty taker vs a very poor Man Utd defence",
+          "t": "13:30"
+        },
+        {
+          "player": "Emegha",
+          "team": "CHE",
+          "why": "Risky punt: Palace concede lots to strikers; expects him to start",
+          "t": "7:26"
+        }
+      ],
+      "avoids": [
+        {
+          "player": "Calafiori",
+          "team": "ARS",
+          "why": "Big rotation risk in the midweek gameweek",
+          "t": "2:30"
+        },
+        {
+          "player": "De Cuyper",
+          "team": "BHA",
+          "why": "Predicted to play left back in the Brighton vs Bournemouth game",
+          "t": "0:40"
+        }
+      ],
       "moves": {
-        "chip": null,
-        "note": null,
+        "chip": "Free Hit",
+        "note": "About 90% sure he's using the Free Hit in GW13; 3.2m left in the bank, may upgrade Kusi-Asare to Barry. Might switch Jacquet to Araujo if Szoboszlai plays right back.",
         "transfers": []
       },
       "squad": {
-        "xi": [],
-        "captain": null,
-        "vice": null,
-        "bench": []
+        "xi": [
+          {
+            "player": "Sels",
+            "team": "NFO"
+          },
+          {
+            "player": "Virgil",
+            "team": "LIV"
+          },
+          {
+            "player": "Jacquet",
+            "team": "LIV"
+          },
+          {
+            "player": "Van Hecke",
+            "team": "TOT"
+          },
+          {
+            "player": "Palmer",
+            "team": "CHE"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Gibbs-White",
+            "team": "NFO"
+          },
+          {
+            "player": "Szoboszlai",
+            "team": "LIV"
+          },
+          {
+            "player": "Barnes",
+            "team": "NEW"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          },
+          {
+            "player": "Emegha",
+            "team": "CHE"
+          }
+        ],
+        "captain": "Haaland",
+        "vice": "Rogers",
+        "bench": [
+          {
+            "player": "Kinsky",
+            "team": "TOT"
+          },
+          {
+            "player": "Murillo",
+            "team": "NFO"
+          },
+          {
+            "player": "Thomas",
+            "team": "COV"
+          },
+          {
+            "player": "Kusi-Asare",
+            "team": "FUL"
+          }
+        ]
       },
-      "extra": []
+      "extra": [
+        {
+          "topic": "Why Free Hit",
+          "text": "Good week to Free Hit if you're stuck with Brighton/Bournemouth or Leeds players, lack Chelsea/Liverpool, or fear midweek rotation",
+          "t": "0:40"
+        },
+        {
+          "topic": "Isak minutes",
+          "text": "Doesn't expect Isak to play more than 70 minutes after 90 at the weekend; picked minutes monsters instead",
+          "t": "11:24"
+        },
+        {
+          "topic": "Captaincy",
+          "text": "Haaland captain; doesn't fully trust Chelsea, so Rogers only vice",
+          "t": "14:50"
+        }
+      ]
     }
   ]
 }
