@@ -11,100 +11,138 @@
         "aqua"
       ],
       "video": {
-        "title": "FPL GW14 FREE HIT DRAFT! 🍟 WHEN TO FREE HIT GUIDE! 🃏 | Fantasy Premier League 2026/27",
-        "url": "https://www.youtube.com/watch?v=8DZY07c7peM",
-        "date": "2026-12-02"
+        "title": "MY FPL GW14 TEAM SELECTION 📝 FREE HIT GW14 OR SAVE FOR LATER? 🍟 | Fantasy Premier League 2026/27",
+        "url": "https://www.youtube.com/watch?v=GehBtl9IOrc",
+        "date": "2026-12-03"
       },
       "buys": [
         {
+          "player": "Barnes",
+          "team": "NEW",
+          "why": "Playing well, scoring and on penalties; Sunderland (H) and Ipswich (A) next",
+          "t": "11:02"
+        },
+        {
           "player": "Trafford",
           "team": "LEE",
-          "why": "Free Hit pick: Leeds at home to Ipswich, top of his keeper shortlist",
-          "t": "8:51"
-        },
-        {
-          "player": "Muharemović",
-          "team": "LEE",
-          "why": "Free Hit double-up on Leeds defence vs Ipswich at home",
-          "t": "8:51"
-        },
-        {
-          "player": "Hill",
-          "team": "BOU",
-          "why": "Bournemouth at home to Hull have the best projected defence",
-          "t": "8:51"
+          "why": "Free Hit pick: would double up on Leeds defence at home to Ipswich",
+          "t": "3:59"
         },
         {
           "player": "B.Fernandes",
           "team": "MUN",
-          "why": "Man Utd at home to Coventry; would give him the armband on a Free Hit",
-          "t": "9:09"
+          "why": "Only Man Utd player he'd take on a Free Hit, at home to Coventry",
+          "t": "3:21"
         },
         {
-          "player": "Kluivert",
-          "team": "BOU",
-          "why": "Suspended midweek so almost certain to start vs Hull; big differential",
-          "t": "7:38"
-        },
-        {
-          "player": "Barnes",
-          "team": "NEW",
-          "why": "Expects Newcastle to beat Sunderland at home",
-          "t": "9:09"
-        },
-        {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "why": "Great form and a great home fixture",
-          "t": "9:49"
-        },
-        {
-          "player": "N.Jackson",
-          "team": "AVL",
-          "why": "Great form, at home to Palace",
-          "t": "9:49"
-        },
-        {
-          "player": "Evanilson",
-          "team": "BOU",
-          "why": "Great form, at home to Hull; in his aggressive draft",
-          "t": "9:49"
+          "player": "Jacquet",
+          "team": "LIV",
+          "why": "If he wanted a Liverpool defender he'd buy Jacquet over Van Dijk",
+          "t": "8:57"
         }
       ],
       "avoids": [
         {
-          "player": "Haaland",
-          "team": "MCI",
-          "why": "Away at an in-form Brentford; can be dropped on a Free Hit for a differential",
-          "t": "9:49"
+          "player": "Palmer",
+          "team": "CHE",
+          "why": "Sold him: poor performances, data and worrying deep positioning",
+          "t": "1:12"
+        },
+        {
+          "player": "Virgil",
+          "team": "LIV",
+          "why": "Priced out and not needed after Jacquet started and hit Defcon",
+          "t": "8:57"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "Not planning to Free Hit in GW14: his team looks fine with double Leeds and double Bournemouth. Considering the Free Hit in GW15 or GW17 instead; Silva, Groß and Tavernier are on four yellows, so suspensions could change that.",
+        "note": "Rolling his one free transfer and not playing the Free Hit in GW14; saving it for GW17-19, or GW15 if his players on four yellows get suspended. Considered Calafiori to Van Dijk but priced out.",
         "transfers": []
       },
       "squad": {
-        "xi": [],
-        "captain": null,
-        "vice": null,
-        "bench": []
+        "xi": [
+          {
+            "player": "Raya",
+            "team": "ARS"
+          },
+          {
+            "player": "De Cuyper",
+            "team": "BHA"
+          },
+          {
+            "player": "Silva",
+            "team": "BOU"
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE"
+          },
+          {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Wirtz",
+            "team": "LIV"
+          },
+          {
+            "player": "Gibbs-White",
+            "team": "NFO"
+          },
+          {
+            "player": "Tavernier",
+            "team": "BOU"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          },
+          {
+            "player": "N.Jackson",
+            "team": "AVL"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          }
+        ],
+        "captain": "Calvert-Lewin",
+        "vice": "Haaland",
+        "bench": [
+          {
+            "player": "Bentley",
+            "team": "COV"
+          },
+          {
+            "player": "Calafiori",
+            "team": "ARS"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Van Hecke",
+            "team": "TOT"
+          }
+        ]
       },
       "extra": [
         {
-          "topic": "When to Free Hit",
-          "text": "GW14 makes sense only if you want Man Utd vs Coventry plus Leeds and Bournemouth; otherwise GW15, 17 or 18 have good options",
-          "t": "1:15"
+          "topic": "Captaincy",
+          "text": "Calvert-Lewin vs Ipswich over Haaland away at a strong Brentford; Haaland not ruled out",
+          "t": "6:55"
         },
         {
-          "topic": "Minutes risk",
-          "text": "Man Utd midfielders and Villa's Manzambi depend on who starts midweek; check before picking",
-          "t": "8:24"
+          "topic": "Yellow cards",
+          "text": "De Cuyper, Groß, Silva and Tavernier are on four yellows; Rogers and Calvert-Lewin on three",
+          "t": "11:42"
         },
         {
-          "topic": "Liverpool",
-          "text": "His drafts have no Liverpool, but Wirtz, Dewsbury-Hall or Barnes could replace the Man Utd mids",
-          "t": "11:19"
+          "topic": "Tavernier",
+          "text": "Missed GW13 start through illness, a one-off; expects him to play most games",
+          "t": "1:57"
         }
       ]
     },
