@@ -1,55 +1,151 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
-  "gw": 13,
-  "updated": "2026-11-30",
+  "gw": 14,
+  "updated": "2026-12-03",
   "items": [
     {
       "type": "pick",
-      "player": "N.Jackson",
-      "team": "AVL",
-      "source": "AllAboutFPL",
-      "why": "Form, fixtures and confidence all pointing the right way (EVE, CRY at home)",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "player": "B.Fernandes",
+      "team": "MUN",
+      "source": "FF Scout",
+      "why": "Good captaincy shout and possible differential vs Coventry",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/is-fpl-gameweek-14-the-right-time-to-free-hit-early-thoughts"
     },
     {
       "type": "pick",
-      "player": "Rudoni",
-      "team": "COV",
-      "source": "AllAboutFPL",
-      "why": "Budget differential; Ipswich have no clean sheet this season",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "player": "Barnes",
+      "team": "NEW",
+      "source": "FF Scout",
+      "why": "Good moment to target a tired, injury-hit Sunderland",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/is-fpl-gameweek-14-the-right-time-to-free-hit-early-thoughts"
     },
     {
       "type": "pick",
+      "player": "Hall",
+      "team": "NEW",
+      "source": "FF Scout",
+      "why": "Sunderland look tired and injury-hit",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/is-fpl-gameweek-14-the-right-time-to-free-hit-early-thoughts"
+    },
+    {
+      "type": "pick",
+      "player": "Wirtz",
+      "team": "LIV",
+      "source": "FF Scout",
+      "why": "Likely to benefit from the trip to Chelsea",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/is-fpl-gameweek-14-the-right-time-to-free-hit-early-thoughts"
+    },
+    {
+      "type": "avoid",
       "player": "Palmer",
       "team": "CHE",
-      "source": "AllAboutFPL",
-      "why": "Hold: one last chance for Palace at home",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "source": "FF Scout",
+      "why": "Faces Liverpool; a temporary step away suggested",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/is-fpl-gameweek-14-the-right-time-to-free-hit-early-thoughts"
+    },
+    {
+      "type": "avoid",
+      "player": "Rogers",
+      "team": "CHE",
+      "source": "FF Scout",
+      "why": "Faces Liverpool; a temporary step away suggested",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/is-fpl-gameweek-14-the-right-time-to-free-hit-early-thoughts"
+    },
+    {
+      "type": "avoid",
+      "player": "Groß",
+      "team": "BHA",
+      "source": "FF Scout",
+      "why": "Forest's tight backline away, plus fifth-booking risk",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/is-fpl-gameweek-14-the-right-time-to-free-hit-early-thoughts"
     },
     {
       "type": "pick",
-      "player": "Rogers",
-      "team": "CHE",
-      "source": "AllAboutFPL",
-      "why": "Hold: strong home record, keep for Palace at home",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Muharemović",
-      "team": "LEE",
-      "source": "AllAboutFPL",
-      "why": "Don't chase the bandwagon; Man City away is not the fixture to buy a defender",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
       "player": "B.Fernandes",
       "team": "MUN",
       "source": "AllAboutFPL",
-      "why": "Sell: 33 of his 51 points came in two GWs; reinvest the £11.6m",
-      "url": "https://allaboutfpl.com/2026/11/fpl-gameweek-13-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "The GW14 option: Coventry at home, but a hedged one-week punt",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gw13-fixtures-players-to-target-for-gameweeks-13-and-14/"
+    },
+    {
+      "type": "pick",
+      "player": "Barnes",
+      "team": "NEW",
+      "source": "AllAboutFPL",
+      "why": "Short-term punt with strong underlying numbers (Sunderland, Ipswich)",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gw13-fixtures-players-to-target-for-gameweeks-13-and-14/"
+    },
+    {
+      "type": "pick",
+      "player": "Wirtz",
+      "team": "LIV",
+      "source": "AllAboutFPL",
+      "why": "Preferred over Szoboszlai on xA, key passes and open-play threat",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gw13-fixtures-players-to-target-for-gameweeks-13-and-14/"
+    },
+    {
+      "type": "pick",
+      "player": "Gibbs-White",
+      "team": "NFO",
+      "source": "AllAboutFPL",
+      "why": "Medium-term pick thanks to Forest's fixtures",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gw13-fixtures-players-to-target-for-gameweeks-13-and-14/"
+    },
+    {
+      "type": "pick",
+      "player": "Isak",
+      "team": "LIV",
+      "source": "AllAboutFPL",
+      "why": "Highest xGI among forwards over the last five GWs",
+      "url": "https://allaboutfpl.com/2026/11/fpl-gw13-fixtures-players-to-target-for-gameweeks-13-and-14/"
+    },
+    {
+      "type": "pick",
+      "player": "B.Fernandes",
+      "team": "MUN",
+      "source": "FF Hub",
+      "why": "Narrow lead over Haaland in Hub AI predicted points for GW14",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-ai-teams-gameweek-14-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Muharemović",
+      "team": "LEE",
+      "source": "FF Hub",
+      "why": "Just behind Fernandes in GW14 projections; top for DefCons",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-ai-teams-gameweek-14-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Hill",
+      "team": "BOU",
+      "source": "FF Hub",
+      "why": "Among the most reliable DefCon earners; near the top for GW14",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-ai-teams-gameweek-14-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Silva",
+      "team": "BOU",
+      "source": "FF Hub",
+      "why": "Top-10 predicted scorer and reliable DefCon earner",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-ai-teams-gameweek-14-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Tavernier",
+      "team": "BOU",
+      "source": "FF Hub",
+      "why": "One of the best picks for GW13-14, Hull at home",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-13-14-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Haaland",
+      "team": "MCI",
+      "source": "FF Hub",
+      "why": "Nailed, on penalties; regains the lead over GW14-18",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-ai-teams-gameweek-14-article-26-27"
     }
   ]
 }
