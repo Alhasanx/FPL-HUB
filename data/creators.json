@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 14,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "creators": [
     {
       "id": "FH",
@@ -154,108 +154,118 @@
         "rose"
       ],
       "video": {
-        "title": "My FPL Free Hit Team for Gameweek 14 🔥",
-        "url": "https://www.youtube.com/watch?v=fsIcSeg1tC8",
-        "date": "2026-12-02"
+        "title": "Free Hit ACTIVE ✅ My FPL Team for GW14 🔥",
+        "url": "https://www.youtube.com/watch?v=vtuWywqmq3w",
+        "date": "2026-12-04"
       },
       "buys": [
         {
-          "player": "Muharemović",
-          "team": "LEE",
-          "why": "Defcon monster whatever the fixture, and a threat in the other box",
-          "t": "13:07"
+          "player": "Hill",
+          "team": "BOU",
+          "why": "Defcon monster; Hull at home with McBurnie suspended",
+          "t": "9:36"
         },
         {
           "player": "Silva",
           "team": "BOU",
-          "why": "Strong defensive contributions, Hull at home",
-          "t": "13:07"
+          "why": "Defcon monster with clean sheets almost every week; Hull at home",
+          "t": "9:36"
         },
         {
-          "player": "Hill",
-          "team": "BOU",
-          "why": "Strong defensive contributions, Hull at home",
-          "t": "13:07"
+          "player": "Muharemović",
+          "team": "LEE",
+          "why": "Great for Defcon, a threat in the other box, Ipswich at home",
+          "t": "10:22"
         },
         {
-          "player": "Tavernier",
-          "team": "BOU",
-          "why": "Hull at home; just great (on four yellows)",
-          "t": "18:56"
+          "player": "Bogle",
+          "team": "LEE",
+          "why": "Big differential: back from suspension and very attacking",
+          "t": "10:22"
         },
         {
           "player": "B.Fernandes",
           "team": "MUN",
-          "why": "Huge differential captain at home to Coventry",
-          "t": "6:34"
+          "why": "Huge differential captain vs Coventry at home; on penalties, good underlying numbers",
+          "t": "18:53"
+        },
+        {
+          "player": "Tavernier",
+          "team": "BOU",
+          "why": "Arguably Bournemouth's best attacker; midweek benching was illness",
+          "t": "17:26"
         },
         {
           "player": "Barnes",
           "team": "NEW",
-          "why": "On penalties, Sunderland at home, not heavily owned",
-          "t": "18:56"
+          "why": "90-minute man on penalties, Sunderland at home",
+          "t": "17:26"
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "Not exciting but nailed for 90 mins and on penalties, Brighton at home",
+          "t": "13:09"
         },
         {
           "player": "Calvert-Lewin",
           "team": "LEE",
-          "why": "Ipswich at home; part of the template front three",
-          "t": "20:26"
-        },
-        {
-          "player": "N.Jackson",
-          "team": "AVL",
-          "why": "Palace at home",
-          "t": "20:26"
+          "why": "Basically a lock vs Ipswich at home",
+          "t": "19:32"
         }
       ],
       "avoids": [
         {
-          "player": "Rogers",
+          "player": "Palmer",
           "team": "CHE",
-          "why": "Avoiding Chelsea attackers against Liverpool",
-          "t": "23:16"
+          "why": "Held Chelsea too long; would sell him for Gibbs-White",
+          "t": "4:31"
         },
         {
-          "player": "McBurnie",
-          "team": "HUL",
-          "why": "Up against the Bournemouth defence",
-          "t": "21:08"
+          "player": "Van Hecke",
+          "team": "TOT",
+          "why": "Hooked at half-time on a yellow and not playing well; Spurs vs Arsenal no chance",
+          "t": "2:15"
         }
       ],
       "moves": {
-        "chip": "Free Hit (planned)",
-        "note": "99% sure he will Free Hit GW14 but waits until after the midweek games to activate. Without it he'd use 2 FTs, e.g. Palmer to Gibbs-White, and upgrade Konsa.",
+        "chip": "Free Hit",
+        "note": "Free Hit is active for GW14, his last chip of the first half. Without it he'd have done Palmer to Gibbs-White and Konsa to Hill. Eight players locked; last three spots may change by the deadline (Trafford, Mbeumo, 3-5-2 or 5-3-2).",
         "transfers": []
       },
       "squad": {
         "xi": [
           {
-            "player": "Trafford",
-            "team": "LEE"
-          },
-          {
-            "player": "Muharemović",
-            "team": "LEE"
-          },
-          {
-            "player": "Silva",
-            "team": "BOU"
+            "player": "Pickford",
+            "team": "EVE"
           },
           {
             "player": "Hill",
             "team": "BOU"
           },
           {
-            "player": "Tavernier",
+            "player": "Silva",
             "team": "BOU"
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE"
+          },
+          {
+            "player": "Bogle",
+            "team": "LEE"
           },
           {
             "player": "B.Fernandes",
             "team": "MUN"
           },
           {
-            "player": "Mbeumo",
-            "team": "MUN"
+            "player": "Gibbs-White",
+            "team": "NFO"
+          },
+          {
+            "player": "Tavernier",
+            "team": "BOU"
           },
           {
             "player": "Barnes",
@@ -266,10 +276,6 @@
             "team": "LEE"
           },
           {
-            "player": "N.Jackson",
-            "team": "AVL"
-          },
-          {
             "player": "Haaland",
             "team": "MCI"
           }
@@ -278,26 +284,34 @@
         "vice": null,
         "bench": [
           {
-            "player": "Pickford",
-            "team": "EVE"
+            "player": "N.Jackson",
+            "team": "AVL"
+          },
+          {
+            "player": "Hall",
+            "team": "NEW"
+          },
+          {
+            "player": "Horníček",
+            "team": "NEW"
           }
         ]
       },
       "extra": [
         {
-          "topic": "Why Free Hit 14",
-          "text": "His team is playable, but it looks better in GW15-17 and he wants a differential Fernandes captaincy",
-          "t": "10:18"
+          "topic": "Captaincy plan",
+          "text": "Bruno captain in GW14 as a rare differential; Haaland in GW15 and 16, probably 17 too",
+          "t": "18:10"
         },
         {
-          "topic": "Mbeumo spot",
-          "text": "Least sure about Mbeumo after his benching; if he doesn't start midweek, a Villa mid, Wirtz or a back four with Keane",
-          "t": "15:18"
+          "topic": "Jackson on bench",
+          "text": "Not because he'll be benched: he likes 4-4-2 and Jackson may be subbed early after midweek",
+          "t": "19:32"
         },
         {
-          "topic": "Differentials",
-          "text": "Bogle (back from suspension) and Keane (Tarkowski suspended) are defensive alternatives",
-          "t": "13:50"
+          "topic": "Yellow cards",
+          "text": "In his normal team De Cuyper and Groß are on four yellows; a booking in GW14 would hurt his GW15",
+          "t": "7:21"
         }
       ]
     },
