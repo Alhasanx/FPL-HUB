@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 14,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "creators": [
     {
       "id": "FH",
@@ -559,130 +559,145 @@
         "aqua"
       ],
       "video": {
-        "title": "FPL GW14 TRANSFER TIPS! | Top Picks Tier List for Gameweek 14 - 2026/27! ⭐",
-        "url": "https://www.youtube.com/watch?v=VcKPIWWkgxg",
-        "date": "2026-12-03"
+        "title": "FPL GW14 Team Selection: Transfer Made ✅ | Transfers & Captain",
+        "url": "https://www.youtube.com/watch?v=anV34EysD-Y",
+        "date": "2026-12-04"
       },
       "buys": [
         {
-          "player": "Wirtz",
-          "team": "LIV",
-          "why": "Top of the buy list: great form, shooting and creating a huge amount",
-          "t": "17:49"
-        },
-        {
-          "player": "Haaland",
-          "team": "MCI",
-          "why": "Still the best captain option for each of the next four GWs",
-          "t": "14:33"
-        },
-        {
-          "player": "Tavernier",
-          "team": "BOU",
-          "why": "Rested in GW13; Hull and Coventry at home, if you can cover GW15",
-          "t": "19:02"
-        },
-        {
           "player": "Barnes",
           "team": "NEW",
-          "why": "Fine form, on penalties, Sunderland (H) and Ipswich (A), only 6.1m",
-          "t": "19:39"
+          "why": "Most shots in the box of any mid over 6 GWs, on pens, cheap at 6.2m, Sunderland then Ipswich next",
+          "t": "19:10"
         },
         {
-          "player": "Evanilson",
-          "team": "BOU",
-          "why": "Hull and Coventry at home in GW14 and 16, playable most weeks",
-          "t": "14:55"
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "Would work for his team; eyeing him around GW16 rather than now",
+          "t": "18:26"
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "why": "Ipswich at home, penalty taker, even a differential captain",
-          "t": "1:15"
-        },
-        {
-          "player": "Silva",
-          "team": "BOU",
-          "why": "Hull at home with 42% clean sheet odds; cheaper than Hill for similar points",
-          "t": "23:43"
-        },
-        {
-          "player": "Hill",
-          "team": "BOU",
-          "why": "Hull at home; slightly better defensive contributions than Silva",
-          "t": "23:43"
-        },
-        {
-          "player": "Muharemović",
-          "team": "LEE",
-          "why": "Ipswich at home, 41% clean sheet odds, Defcon master",
-          "t": "24:51"
+          "player": "Jacquet",
+          "team": "LIV",
+          "why": "Possible replacement for Calafiori if his minutes stay doubtful",
+          "t": "23:21"
         }
       ],
       "avoids": [
         {
-          "player": "Palmer",
-          "team": "CHE",
-          "why": "Sell: poor shot quality and volume, too expensive at 9.7m",
-          "t": "8:26"
+          "player": "Schade",
+          "team": "BRE",
+          "why": "His biggest mistake: played poorly and lost his starting spot",
+          "t": "14:24"
         },
         {
-          "player": "McBurnie",
-          "team": "HUL",
-          "why": "Suspended, horrible fixtures and poor underlying numbers",
-          "t": "3:12"
-        },
-        {
-          "player": "Groß",
-          "team": "BHA",
-          "why": "Not a good jumping-on point away at Forest",
-          "t": "22:11"
-        },
-        {
-          "player": "Hall",
-          "team": "NEW",
-          "why": "Don't buy just for the Sunderland derby; fixtures turn horrible after",
-          "t": "27:26"
-        },
-        {
-          "player": "Van Hecke",
-          "team": "TOT",
-          "why": "Horrible jumping-on point against Arsenal, Liverpool in GW16",
-          "t": "27:26"
-        },
-        {
-          "player": "Konsa",
+          "player": "Calafiori",
           "team": "ARS",
-          "why": "Sell: benched for Saliba, every game is now a lottery",
-          "t": "13:11"
+          "why": "Minutes risk with Hincapie around and low attacking upside; last on bench",
+          "t": "13:03"
+        },
+        {
+          "player": "Tavernier",
+          "team": "BOU",
+          "why": "Good pick, but not for him: on four yellows and Arsenal away in GW15",
+          "t": "16:25"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "A buy/sell/keep/avoid tips video; his own GW14 team selection video is still to come.",
-        "transfers": []
+        "note": "Not on a Free Hit. One transfer, Schade → Barnes. Keeping Mbeumo as a risk against Coventry and holding Rogers on the bench for Chelsea's fixtures from GW16.",
+        "transfers": [
+          {
+            "out": {
+              "player": "Schade",
+              "team": "BRE"
+            },
+            "in": {
+              "player": "Barnes",
+              "team": "NEW"
+            }
+          }
+        ]
       },
       "squad": {
-        "xi": [],
-        "captain": null,
-        "vice": null,
-        "bench": []
+        "xi": [
+          {
+            "player": "Raya",
+            "team": "ARS"
+          },
+          {
+            "player": "De Cuyper",
+            "team": "BHA"
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE"
+          },
+          {
+            "player": "Silva",
+            "team": "BOU"
+          },
+          {
+            "player": "Wirtz",
+            "team": "LIV"
+          },
+          {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Mbeumo",
+            "team": "MUN"
+          },
+          {
+            "player": "Barnes",
+            "team": "NEW"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          },
+          {
+            "player": "N.Jackson",
+            "team": "AVL"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          }
+        ],
+        "captain": "Calvert-Lewin",
+        "vice": "Haaland",
+        "bench": [
+          {
+            "player": "Wieffer",
+            "team": "BHA"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Calafiori",
+            "team": "ARS"
+          }
+        ]
       },
       "extra": [
         {
-          "topic": "Bogle available",
-          "text": "People are selling Bogle because of the suspension icon, but he's available for Ipswich and a decent pick",
-          "t": "9:47"
+          "topic": "Captaincy",
+          "text": "Haaland and Calvert-Lewin similar this week; picks Calvert-Lewin as the differential (Leeds above 2 projected goals at home to Ipswich).",
+          "t": "21:17"
         },
         {
-          "topic": "Bruno captaincy",
-          "text": "Bruno as GW14 captain looks less and less appealing; keep him if you have him, buy only on a Free Hit",
-          "t": "5:14"
+          "topic": "Four yellows",
+          "text": "Silva, De Cuyper and Groß are all on four yellows, so he avoided adding Tavernier and plans cover for GW16.",
+          "t": "16:25"
         },
         {
-          "topic": "Keep Jackson",
-          "text": "Stick with N.Jackson for Palace and Coventry despite his numbers dropping",
-          "t": "1:52"
+          "topic": "Free Hit",
+          "text": "Bournemouth and Leeds defenders have the best clean-sheet odds; Arsenal at 34% are fine to play.",
+          "t": "3:29"
         }
       ]
     }
