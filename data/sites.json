@@ -1,7 +1,7 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
   "gw": 15,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "type": "pick",
@@ -50,6 +50,22 @@
       "source": "FF Hub",
       "why": "Differential: six goal involvements in 11 apps, on penalties; Fulham away",
       "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Groß",
+      "team": "BHA",
+      "source": "AllAboutFPL",
+      "why": "DEFCON section: 'easy hold' with good fixtures (on four yellows)",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw15-ultimate-guide-tips-captaincy-differentials-more/"
+    },
+    {
+      "type": "pick",
+      "player": "De Cuyper",
+      "team": "BHA",
+      "source": "AllAboutFPL",
+      "why": "DEFCON section: 'easy hold' with good fixtures (on four yellows)",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw15-ultimate-guide-tips-captaincy-differentials-more/"
     }
   ]
 }
