@@ -11,53 +11,47 @@
         "aqua"
       ],
       "video": {
-        "title": "FREE HIT OR NOT? 🍟 JACKSON OUT? 🟣 MY FPL GW15 TRANSFER PLANS! 📝 | Fantasy Premier League 2026/27",
-        "url": "https://www.youtube.com/watch?v=PUkiRtWW-sA",
-        "date": "2026-12-06"
+        "title": "MY FPL GW15 TEAM SELECTION 📝 DO I NEED TO FREE HIT 15? 🍟 | Fantasy Premier League 2026/27",
+        "url": "https://www.youtube.com/watch?v=0l3jM3norWc",
+        "date": "2026-12-10"
       },
       "buys": [
         {
-          "player": "João Pedro",
-          "team": "CHE",
-          "why": "Best points per 90 when fit; likely Jackson replacement from GW16 once he's back",
-          "t": "6:01"
+          "player": "Thiago",
+          "team": "BRE",
+          "why": "His planned Jackson replacement in GW16: plays 90, on penalties, great Brentford fixtures (on 4 yellows)",
+          "t": "10:37"
         },
         {
           "player": "Evanilson",
           "team": "BOU",
-          "why": "Long-term option with nice fixtures; buy for Coventry at home in GW16, not before Arsenal away",
-          "t": "7:32"
+          "why": "Still likes him — returns dried up lately but Coventry at home in GW16",
+          "t": "11:23"
         },
         {
-          "player": "Thiago",
-          "team": "BRE",
-          "why": "Nailed minutes and strong Brentford run; his pick if forced to move this week (but on 4 yellows)",
-          "t": "6:46"
-        },
-        {
-          "player": "Barry",
-          "team": "EVE",
-          "why": "The 'data hero': top big chances and xGI per 90, though fixtures are the worst",
-          "t": "8:17"
-        },
-        {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "why": "If you don't own him, keep Jackson for Coventry then move to DCL next week",
-          "t": "10:18"
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "Talismanic pick for Christmas: set pieces, penalties, 90 minutes",
+          "t": "8:34"
         }
       ],
       "avoids": [
         {
           "player": "N.Jackson",
           "team": "AVL",
-          "why": "Data near the bottom and minutes a concern; still keeping him for Coventry away, likely sold after",
-          "t": "6:01"
+          "why": "Starts at Coventry but likely subbed early; keeping him one more week then almost certainly selling",
+          "t": "9:56"
+        },
+        {
+          "player": "Groß",
+          "team": "BHA",
+          "why": "Returns drying up and on 4 yellows; Ouattara a possible replacement",
+          "t": "7:55"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "2 free transfers, just under 1.0m in the bank. Most likely rolling the transfer; Free Hit considered (team would look better) but he leans to save it because several players are on 4 yellows. Keeping Jackson for Coventry away.",
+        "note": "2 free transfers. Rolling the transfer and saving the Free Hit (too many starters on 4 yellows) unless injuries or Brighton rotation news change things. Plans Jackson → Thiago early in GW16 to beat price rises.",
         "transfers": []
       },
       "squad": {
@@ -107,13 +101,9 @@
             "team": "LEE"
           }
         ],
-        "captain": null,
-        "vice": null,
+        "captain": "Haaland",
+        "vice": "De Cuyper",
         "bench": [
-          {
-            "player": "Muharemović",
-            "team": "LEE"
-          },
           {
             "player": "Tavernier",
             "team": "BOU"
@@ -121,24 +111,28 @@
           {
             "player": "Silva",
             "team": "BOU"
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE"
           }
         ]
       },
       "extra": [
         {
           "topic": "Free Hit draft",
-          "text": "His GW15 FH draft: Raya, Calafiori, De Cuyper, Vuskovic, B.Fernandes, Cunha, Barnes, Gibbs-White, Wirtz, Haaland, Mateta — not planning to play it but not ruling it out.",
-          "t": "11:47"
+          "text": "Updated FH draft: Raya; De Cuyper, Vuskovic, Van Hecke; Wirtz, B.Fernandes, Gibbs-White, Barnes, Cunha; Haaland, Mateta — Bruno would likely be FH captain.",
+          "t": "3:55"
         },
         {
-          "topic": "Price change",
-          "text": "Jackson is predicted to drop in price, but he advises waiting for midweek European games before any forward move.",
-          "t": "9:00"
+          "topic": "Calafiori",
+          "text": "Rested in the Champions League midweek, so he expects him to start at home to Bournemouth.",
+          "t": "5:16"
         },
         {
-          "topic": "Yellow cards",
-          "text": "De Cuyper, Groß, Tavernier and Silva on 4 yellows; Rogers, Calvert-Lewin and Van Hecke on 3 — a reason to keep the Free Hit for later.",
-          "t": "13:59"
+          "topic": "Vice-captain",
+          "text": "De Cuyper (home to Everton) is vice, but it may switch to Gibbs-White depending on Brighton's Thursday minutes.",
+          "t": "9:17"
         }
       ]
     },
