@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 15,
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "creators": [
     {
       "id": "FH",
@@ -150,35 +150,59 @@
         "rose"
       ],
       "video": {
-        "title": "Time to sell Jackson? 🤔 FPL GW15 Early Thoughts 🔥",
-        "url": "https://www.youtube.com/watch?v=oE15mYs1Q84",
-        "date": "2026-12-07"
+        "title": "Transfer Jackson to Thiago? 🤔 My FPL Team for GW15 🔥",
+        "url": "https://www.youtube.com/watch?v=JUzeBMujQFE",
+        "date": "2026-12-10"
       },
       "buys": [
         {
-          "player": "Gibbs-White",
-          "team": "NFO",
-          "why": "Near-identical data to Wirtz but cheaper, plays 90 every week and on penalties — his narrow pick",
-          "t": "18:41"
-        },
-        {
           "player": "Thiago",
           "team": "BRE",
-          "why": "Nailed 90-min man on penalties with a great run after Fulham; no rush before Fulham away (on 4 yellows)",
-          "t": "3:34"
+          "why": "Very good from GW16 and a nice differential; likely Jackson replacement if he finds the money",
+          "t": "20:58"
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "A genuinely good pick with penalties, arguably better than Rogers; straight move if Wirtz gets injured",
+          "t": "9:39"
+        },
+        {
+          "player": "Silva",
+          "team": "BOU",
+          "why": "Planned GW16 upgrade from Konsa, but not before Arsenal away while on 4 yellows",
+          "t": "4:49"
+        },
+        {
+          "player": "Barry",
+          "team": "EVE",
+          "why": "Cheaper Jackson route (5.7m) that frees money; rotates with Calvert-Lewin",
+          "t": "15:44"
         }
       ],
       "avoids": [
         {
-          "player": "Palmer",
-          "team": "CHE",
-          "why": "Still poor value at 9.5m with weak underlying numbers; fine to sell this week if you need cash",
-          "t": "10:23"
+          "player": "N.Jackson",
+          "team": "AVL",
+          "why": "Keeping him for Coventry, but likely sold after: pricier, no penalties, keeps getting subbed early",
+          "t": "13:36"
+        },
+        {
+          "player": "Konsa",
+          "team": "ARS",
+          "why": "Only defender he's considering selling, but it can wait until GW16",
+          "t": "5:33"
+        },
+        {
+          "player": "Cunha",
+          "team": "MUN",
+          "why": "Doesn't trust him longer term",
+          "t": "9:39"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "2 free transfers, 0.6m in the bank. Probably rolling; considering Palmer → Gibbs-White before the price rise. Later ideas: Jackson → Thiago and a Konsa upgrade to Hill.",
+        "note": "No chips left (Free Hit used in GW14). 2 free transfers, 0.6m in the bank. Rolling to 3 FTs for GW16; ideas: Jackson → Thiago or Barry, Konsa → Silva/Hill.",
         "transfers": []
       },
       "squad": {
@@ -229,7 +253,7 @@
           }
         ],
         "captain": "Haaland",
-        "vice": null,
+        "vice": "De Cuyper",
         "bench": [
           {
             "player": "Kinsky",
@@ -251,19 +275,19 @@
       },
       "extra": [
         {
-          "topic": "Jackson",
-          "text": "Expects him to start at Coventry (PSG Tuesday, then rest till Sunday); keep him for most teams despite the price drop.",
-          "t": "1:22"
+          "topic": "GW14 Free Hit",
+          "text": "Scored 65 on his Free Hit (Bruno Fernandes captain 32 pts), rising from 189k to 104k; now has no chips left for the first half.",
+          "t": "0:39"
         },
         {
-          "topic": "Isak",
-          "text": "No need to sell: likely starts Leeds, Spurs and Hull; only move him if you need the money.",
-          "t": "9:41"
+          "topic": "Palmer over Rogers",
+          "text": "Plays Palmer over Rogers as a differential on penalties, though he admits Rogers' underlying numbers are fair; reports of them out until 5am don't worry him.",
+          "t": "7:37"
         },
         {
-          "topic": "B.Fernandes",
-          "text": "Good pick but no rush: Palace then Arsenal away; wait until GW17-18. A strong Free Hit pick this week.",
-          "t": "14:30"
+          "topic": "Raya vs Kinsky",
+          "text": "Torn between Raya (Bournemouth at home) and Kinsky (Hull away); goes Raya because Arsenal's clean sheet odds are higher.",
+          "t": "3:27"
         }
       ]
     },
@@ -275,71 +299,71 @@
         "lilac"
       ],
       "video": {
-        "title": "MY FPL GW15 TRANSFER PLANS 🚨 | BIG FIXTURE SWINGS! 🚀 | Fantasy Premier League Tips 2026/27",
-        "url": "https://www.youtube.com/watch?v=dNFOjlEvfXI",
-        "date": "2026-12-06"
+        "title": "MY FPL GW15 TEAM SELECTION 🚀 | SELL JACKSON? 🤔 |  Fantasy Premier League Tips 2026/27",
+        "url": "https://www.youtube.com/watch?v=8kCGP_EEyeo",
+        "date": "2026-12-10"
       },
       "buys": [
         {
-          "player": "Thiago",
-          "team": "BRE",
-          "why": "His favoured Jackson replacement: penalty taker, near 90-min man, good data (on 4 yellows)",
-          "t": "26:19"
+          "player": "Evanilson",
+          "team": "BOU",
+          "why": "50-50 GW16 target: Coventry at home then a long good run",
+          "t": "23:59"
         },
         {
-          "player": "Mateta",
-          "team": "CRY",
-          "why": "Other Jackson option: braces, bonus, penalties; Man United at home a good entry, but starts not guaranteed",
-          "t": "27:37"
+          "player": "Thiago",
+          "team": "BRE",
+          "why": "50-50 GW16 target: penalties, great underlying data and Newcastle-Ipswich-Coventry-Palace run",
+          "t": "24:39"
+        },
+        {
+          "player": "Hill",
+          "team": "BOU",
+          "why": "Good chance he buys him in GW16 for a Bournemouth defensive double-up",
+          "t": "20:38"
         },
         {
           "player": "Ajer",
           "team": "BRE",
-          "why": "Over 9 defcon per 90 at ~4.5m; heavily considered for his next defender move",
-          "t": "21:09"
+          "why": "Most interesting defender on his watchlist: DefCon, strong defence, good run from GW16",
+          "t": "19:20"
         },
         {
-          "player": "Barnes",
-          "team": "NEW",
-          "why": "Top of his list if he buys a midfielder: great form, Ipswich away",
-          "t": "23:08"
-        },
-        {
-          "player": "Szoboszlai",
-          "team": "LIV",
-          "why": "Second Liverpool asset for their fixtures; Ødegaard → Szoboszlai maybe better long-term",
-          "t": "24:23"
-        },
-        {
-          "player": "O.Dango",
-          "team": "BRE",
-          "why": "Cheeky punt from GW16-17: near 90 mins, strong underlying data, Brentford fixtures",
-          "t": "22:29"
+          "player": "Gabriel",
+          "team": "ARS",
+          "why": "Would love him but needs to free money (e.g. downgrading Ødegaard or Jackson → Barry)",
+          "t": "20:38"
         }
       ],
       "avoids": [
         {
-          "player": "N.Jackson",
-          "team": "AVL",
-          "why": "Biggest issue in his team: minutes dropping, poor eye test, PSG midweek; likely sold soon",
-          "t": "15:43"
+          "player": "Ødegaard",
+          "team": "ARS",
+          "why": "First midfielder he'd sell: struggles to score and keeps getting subbed around 60 mins",
+          "t": "11:23"
+        },
+        {
+          "player": "Van Hecke",
+          "team": "TOT",
+          "why": "The defender he's most likely to sell from GW16",
+          "t": "5:24"
         },
         {
           "player": "B.Fernandes",
           "team": "MUN",
-          "why": "Not buying this week: would cost a -4 and tough fixtures after Palace",
-          "t": "25:05"
+          "why": "11.6m and no better than Gibbs-White on data, who's 3.5m cheaper",
+          "t": "22:38"
         },
         {
-          "player": "Isak",
-          "team": "LIV",
-          "why": "Stays on watchlist only; very frustrating for his price",
-          "t": "25:43"
+          "player": "João Pedro",
+          "team": "CHE",
+          "why": "Not confident in his minutes yet; away at City this week",
+          "t": "23:21"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "1 free transfer, 1.6m in the bank. Plans to roll in GW15 unless Jackson looks a major doubt (then Jackson → Thiago or Mateta). Not using the Free Hit in GW15; GW16 only if 3+ players get suspended; GW17 is his favourite week to play it.",
+        "note": "1 free transfer, 1.6m in the bank. Planning to roll; almost definitely not using the Free Hit in GW15 — GW17 is the week he's eyeing for it, depending on suspensions.",
         "transfers": []
       },
       "squad": {
@@ -349,16 +373,16 @@
             "team": "TOT"
           },
           {
-            "player": "Van Hecke",
-            "team": "TOT"
-          },
-          {
             "player": "De Cuyper",
             "team": "BHA"
           },
           {
             "player": "Vuskovic",
             "team": "BHA"
+          },
+          {
+            "player": "Van Hecke",
+            "team": "TOT"
           },
           {
             "player": "Groß",
@@ -381,12 +405,12 @@
             "team": "MCI"
           },
           {
-            "player": "N.Jackson",
-            "team": "AVL"
-          },
-          {
             "player": "Calvert-Lewin",
             "team": "LEE"
+          },
+          {
+            "player": "N.Jackson",
+            "team": "AVL"
           }
         ],
         "captain": "Haaland",
@@ -412,19 +436,19 @@
       },
       "extra": [
         {
+          "topic": "Jackson",
+          "text": "Expects him to start vs Coventry for ~65-70 mins: first choice, praised by Emery after PSG, and a long rest gap. Keeping him one more week.",
+          "t": "16:40"
+        },
+        {
+          "topic": "Gibbs-White vs Wirtz",
+          "text": "Owns both; if you can only have one, Gibbs-White for penalties, more set pieces and a more advanced role.",
+          "t": "10:07"
+        },
+        {
           "topic": "Yellow cards",
-          "text": "Groß, Tavernier, Silva and De Cuyper are on four yellows; Calvert-Lewin and Van Hecke on three — suspensions may decide his Free Hit week.",
-          "t": "10:31"
-        },
-        {
-          "topic": "Free Hit 15",
-          "text": "Calls GW15 the wrong week to Free Hit unless you planned it around Leeds/Bournemouth; his draft adds Barnes and B.Fernandes.",
-          "t": "28:18"
-        },
-        {
-          "topic": "Fixtures",
-          "text": "Brentford's run (Ipswich, Coventry, Palace in GW17-19) is one he wants coverage for; Villa's fixtures are running out.",
-          "t": "19:04"
+          "text": "De Cuyper, Groß, Tavernier and Silva on 4 yellows; Calvert-Lewin and Van Hecke on 3 — a key reason he's keeping the Free Hit.",
+          "t": "3:21"
         }
       ]
     },
