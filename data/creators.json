@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 15,
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "creators": [
     {
       "id": "FH",
@@ -454,63 +454,138 @@
         "aqua"
       ],
       "video": {
-        "title": "GW14 Is Over... Here's What I'm Doing in GW15!",
-        "url": "https://www.youtube.com/watch?v=PyHBSJWiDpM",
-        "date": "2026-12-06"
+        "title": "FPL GW15 Team Selection: Transfers & Bench Decisions ✅ | Strategy & Captain",
+        "url": "https://www.youtube.com/watch?v=6mFz8hbBLrQ",
+        "date": "2026-12-10"
       },
       "buys": [
         {
+          "player": "Thiago",
+          "team": "BRE",
+          "why": "GW16 target to replace Jackson: 90-minute starter on penalties with an excellent run from GW16",
+          "t": "21:44"
+        },
+        {
           "player": "Gibbs-White",
           "team": "NFO",
-          "why": "The obvious replacement if he sells Mbeumo around GW16",
-          "t": "20:32"
+          "why": "GW16 target for Mbeumo: high minutes, set pieces and penalties; Hull at home in GW20",
+          "t": "22:12"
+        },
+        {
+          "player": "Calvert-Lewin",
+          "team": "LEE",
+          "why": "Would start or even buy him at Liverpool — Mac Allister suspended and Van Dijk likely out",
+          "t": "15:20"
         },
         {
           "player": "Jacquet",
           "team": "LIV",
-          "why": "Considered Calafiori → Jacquet; may do it in GW16",
-          "t": "19:03"
-        },
-        {
-          "player": "Thiago",
-          "team": "BRE",
-          "why": "Jackson replacement if João Pedro isn't ready; Ipswich, Coventry, Palace run",
-          "t": "21:17"
-        },
-        {
-          "player": "João Pedro",
-          "team": "CHE",
-          "why": "Jackson upgrade if he looks available",
-          "t": "19:47"
+          "why": "Possible GW17 move for Calafiori once Van Dijk is back and Liverpool's fixtures turn",
+          "t": "24:18"
         }
       ],
-      "avoids": [],
+      "avoids": [
+        {
+          "player": "N.Jackson",
+          "team": "AVL",
+          "why": "Keeping him for Coventry, but his fixtures drop off — plans to move him on in GW16",
+          "t": "12:48"
+        },
+        {
+          "player": "Mbeumo",
+          "team": "MUN",
+          "why": "One more week at Palace, then sell for GW16 (Arsenal away)",
+          "t": "22:38"
+        }
+      ],
       "moves": {
         "chip": null,
-        "note": "Rolling the transfer in GW15 — no standout targets. GW16 ideas: Calafiori → Jacquet, Mbeumo → Gibbs-White, Jackson → Thiago or João Pedro (maybe GW17).",
+        "note": "1 free transfer, 1.7m in the bank. No transfer needed in GW15 — rolling to 2 FTs, then Jackson → Thiago and Mbeumo → Gibbs-White in GW16 (João Pedro an alternative to Thiago); maybe Calafiori → Jacquet in GW17.",
         "transfers": []
       },
       "squad": {
-        "xi": [],
+        "xi": [
+          {
+            "player": "Raya",
+            "team": "ARS"
+          },
+          {
+            "player": "Calafiori",
+            "team": "ARS"
+          },
+          {
+            "player": "De Cuyper",
+            "team": "BHA"
+          },
+          {
+            "player": "Vuskovic",
+            "team": "BHA"
+          },
+          {
+            "player": "Wirtz",
+            "team": "LIV"
+          },
+          {
+            "player": "Mbeumo",
+            "team": "MUN"
+          },
+          {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Barnes",
+            "team": "NEW"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          },
+          {
+            "player": "N.Jackson",
+            "team": "AVL"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          }
+        ],
         "captain": "Haaland",
         "vice": "Barnes",
-        "bench": []
+        "bench": [
+          {
+            "player": "Button",
+            "team": "IPS"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE"
+          },
+          {
+            "player": "Silva",
+            "team": "BOU"
+          }
+        ]
       },
       "extra": [
         {
-          "topic": "Jackson",
-          "text": "Keeping him: ~75-80% chance to start vs Coventry and had marginal offside goals ruled out two games running.",
-          "t": "10:44"
+          "topic": "Van Dijk",
+          "text": "Says he's heard it's highly unlikely Van Dijk is fit for GW15, and he could miss GW16 too.",
+          "t": "14:08"
         },
         {
-          "topic": "GW15 fixtures",
-          "text": "Few strong matchups and even projected goals, so he sees it as a week to roll rather than chase transfers.",
-          "t": "12:14"
+          "topic": "Groß",
+          "text": "Won't sell: four blanks but 0.4+ xGI in each, on penalties and corners, with Everton and Ipswich at home next.",
+          "t": "7:48"
         },
         {
-          "topic": "Liverpool",
-          "text": "Mac Allister suspended, so Liverpool look exposed — he's happy to play Calvert-Lewin at Anfield.",
-          "t": "16:59"
+          "topic": "Rogers",
+          "text": "Benched this week but keeping him: 90 minutes every game, best Chelsea attacking numbers and Villa, Coventry, Ipswich ahead.",
+          "t": "15:43"
         }
       ]
     }
