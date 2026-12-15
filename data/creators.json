@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 16,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "creators": [
     {
       "id": "FH",
@@ -454,65 +454,74 @@
         "aqua"
       ],
       "video": {
-        "title": "FPL GW15 Team Selection: Transfers & Bench Decisions ✅ | Strategy & Captain",
-        "url": "https://www.youtube.com/watch?v=6mFz8hbBLrQ",
-        "date": "2026-12-10"
+        "title": "FPL GW16: My Transfer Plans, Early Thoughts & GW15 Analysis",
+        "url": "https://www.youtube.com/watch?v=Ad8jL0Rj6-E",
+        "date": "2026-12-14"
       },
       "buys": [
         {
-          "player": "Thiago",
-          "team": "BRE",
-          "why": "GW16 target to replace Jackson: 90-minute starter on penalties with an excellent run from GW16",
-          "t": "21:44"
-        },
-        {
           "player": "Gibbs-White",
           "team": "NFO",
-          "why": "GW16 target for Mbeumo: high minutes, set pieces and penalties; Hull at home in GW20",
-          "t": "22:12"
+          "why": "Wants him from now until GW20; moving early as he's likely to rise in price",
+          "t": "18:29"
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "why": "Would start or even buy him at Liverpool — Mac Allister suspended and Van Dijk likely out",
-          "t": "15:20"
+          "player": "Thiago",
+          "team": "BRE",
+          "why": "Wants him, but probably waits for GW17: on 4 yellows, and Ipswich, Coventry, Palace start then",
+          "t": "19:07"
+        },
+        {
+          "player": "N.Jackson",
+          "team": "AVL",
+          "why": "Keep and play: best attacking data of GW15, eight days' rest, and Chelsea give strikers chances",
+          "t": "14:17"
         },
         {
           "player": "Jacquet",
           "team": "LIV",
-          "why": "Possible GW17 move for Calafiori once Van Dijk is back and Liverpool's fixtures turn",
-          "t": "24:18"
+          "why": "Possible Calafiori replacement, but can wait until GW17 when Liverpool face Hull",
+          "t": "22:35"
         }
       ],
       "avoids": [
         {
-          "player": "N.Jackson",
-          "team": "AVL",
-          "why": "Keeping him for Coventry, but his fixtures drop off — plans to move him on in GW16",
-          "t": "12:48"
-        },
-        {
           "player": "Mbeumo",
           "team": "MUN",
-          "why": "One more week at Palace, then sell for GW16 (Arsenal away)",
-          "t": "22:38"
+          "why": "Selling for Gibbs-White; likely to drop in price",
+          "t": "18:29"
+        },
+        {
+          "player": "Barnes",
+          "team": "NEW",
+          "why": "Not a buy: two blanks in a row, fixtures only get worse, may not be on penalties",
+          "t": "3:55"
+        },
+        {
+          "player": "Palmer",
+          "team": "CHE",
+          "why": "Don't be fooled by the goal: it was gifted to him and he was otherwise very quiet",
+          "t": "4:36"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "1 free transfer, 1.7m in the bank. No transfer needed in GW15 — rolling to 2 FTs, then Jackson → Thiago and Mbeumo → Gibbs-White in GW16 (João Pedro an alternative to Thiago); maybe Calafiori → Jacquet in GW17.",
-        "transfers": []
+        "note": "2 free transfers. Planning Mbeumo → Gibbs-White this week (to be confirmed later in the week). Jackson → Thiago and Calafiori → Jacquet probably postponed to GW17.",
+        "transfers": [
+          {
+            "out": {
+              "player": "Mbeumo",
+              "team": "MUN"
+            },
+            "in": {
+              "player": "Gibbs-White",
+              "team": "NFO"
+            }
+          }
+        ]
       },
       "squad": {
         "xi": [
-          {
-            "player": "Raya",
-            "team": "ARS"
-          },
-          {
-            "player": "Calafiori",
-            "team": "ARS"
-          },
           {
             "player": "De Cuyper",
             "team": "BHA"
@@ -522,20 +531,24 @@
             "team": "BHA"
           },
           {
-            "player": "Wirtz",
-            "team": "LIV"
+            "player": "Muharemović",
+            "team": "LEE"
           },
           {
-            "player": "Mbeumo",
-            "team": "MUN"
+            "player": "Silva",
+            "team": "BOU"
           },
           {
             "player": "Groß",
             "team": "BHA"
           },
           {
-            "player": "Barnes",
-            "team": "NEW"
+            "player": "Gibbs-White",
+            "team": "NFO"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
           },
           {
             "player": "Haaland",
@@ -550,42 +563,38 @@
             "team": "LEE"
           }
         ],
-        "captain": "Haaland",
-        "vice": "Barnes",
+        "captain": null,
+        "vice": null,
         "bench": [
           {
-            "player": "Button",
-            "team": "IPS"
+            "player": "Wirtz",
+            "team": "LIV"
           },
           {
-            "player": "Rogers",
-            "team": "CHE"
+            "player": "Barnes",
+            "team": "NEW"
           },
           {
-            "player": "Muharemović",
-            "team": "LEE"
-          },
-          {
-            "player": "Silva",
-            "team": "BOU"
+            "player": "Calafiori",
+            "team": "ARS"
           }
         ]
       },
       "extra": [
         {
-          "topic": "Van Dijk",
-          "text": "Says he's heard it's highly unlikely Van Dijk is fit for GW15, and he could miss GW16 too.",
-          "t": "14:08"
+          "topic": "Benching Wirtz",
+          "text": "Leaning towards benching Wirtz for one week only: Spurs have the best defensive numbers over the last 10 GWs. Back in for GW17.",
+          "t": "17:07"
         },
         {
-          "topic": "Groß",
-          "text": "Won't sell: four blanks but 0.4+ xGI in each, on penalties and corners, with Everton and Ipswich at home next.",
-          "t": "7:48"
+          "topic": "Best defences",
+          "text": "Over the last 10 GWs: Spurs, Bournemouth, Brighton, Arsenal and Leeds lead. Coventry, Everton and Sunderland have dropped to among the worst.",
+          "t": "10:52"
         },
         {
-          "topic": "Rogers",
-          "text": "Benched this week but keeping him: 90 minutes every game, best Chelsea attacking numbers and Villa, Coventry, Ipswich ahead.",
-          "t": "15:43"
+          "topic": "João Pedro",
+          "text": "Doesn't look like returning soon; could be a longer-term Jackson replacement than Thiago once his minutes are predictable.",
+          "t": "20:29"
         }
       ]
     }

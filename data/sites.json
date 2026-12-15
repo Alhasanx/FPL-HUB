@@ -1,46 +1,46 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
-  "gw": 15,
-  "updated": "2026-12-09",
+  "gw": 16,
+  "updated": "2026-12-15",
   "items": [
     {
       "type": "pick",
-      "player": "Gabriel",
-      "team": "ARS",
+      "player": "Rogers",
+      "team": "CHE",
       "source": "FF Hub",
-      "why": "Buy: the only ever-present in Arsenal's backline over the last three GWs; Bournemouth at home",
+      "why": "Buy: Chelsea now have good long-term fixtures, top of the ticker for the next six",
       "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
     },
     {
       "type": "pick",
-      "player": "Groß",
-      "team": "BHA",
+      "player": "Evanilson",
+      "team": "BOU",
       "source": "FF Hub",
-      "why": "Hold despite four GWs without a return; Everton at home",
+      "why": "Hold: Bournemouth could get back to scoring form at home to Coventry",
       "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
     },
     {
       "type": "avoid",
-      "player": "N.Jackson",
-      "team": "AVL",
-      "source": "FF Hub",
-      "why": "Sell: no goal involvement since the international break; most-sold player for GW15",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
-    },
-    {
-      "type": "pick",
-      "player": "Jacquet",
+      "player": "Isak",
       "team": "LIV",
       "source": "FF Hub",
-      "why": "Differential: Liverpool among clean-sheet favourites at home to Leeds",
+      "why": "Sell: not providing value at £9.3m",
       "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
     },
     {
       "type": "pick",
-      "player": "Rudoni",
-      "team": "COV",
+      "player": "Silva",
+      "team": "BOU",
       "source": "FF Hub",
-      "why": "Differential: returns in four straight games; Villa visit, good Coventry home form",
+      "why": "Differential: clean-sheet favourites at home to Coventry, strong DefCon record",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Semenyo",
+      "team": "MCI",
+      "source": "FF Hub",
+      "why": "Differential: City are heavy favourites at home to Hull",
       "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
     },
     {
@@ -48,96 +48,120 @@
       "player": "Thiago",
       "team": "BRE",
       "source": "FF Hub",
-      "why": "Differential: six goal involvements in 11 apps, on penalties; Fulham away",
+      "why": "Differential: fourth among all players for expected goals over the last two GWs",
       "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
     },
     {
       "type": "pick",
-      "player": "Groß",
-      "team": "BHA",
-      "source": "AllAboutFPL",
-      "why": "DEFCON section: 'easy hold' with good fixtures (on four yellows)",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gw15-ultimate-guide-tips-captaincy-differentials-more/"
+      "player": "Muharemović",
+      "team": "LEE",
+      "source": "FF Scout",
+      "why": "Buy: solid floor with haul potential — set-piece threat and DefCon",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
     },
     {
       "type": "pick",
-      "player": "De Cuyper",
-      "team": "BHA",
-      "source": "AllAboutFPL",
-      "why": "DEFCON section: 'easy hold' with good fixtures (on four yellows)",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gw15-ultimate-guide-tips-captaincy-differentials-more/"
+      "player": "Ødegaard",
+      "team": "ARS",
+      "source": "FF Scout",
+      "why": "Buy: form and fixtures make him worth it despite the minutes risk",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
     },
     {
       "type": "pick",
       "player": "Calvert-Lewin",
       "team": "LEE",
       "source": "FF Scout",
-      "why": "Buy: 'an easy buy' if you need a forward — strong home record and good home fixtures ahead (or wait until GW16)",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15"
+      "why": "Buy: was a buy last week and remains one",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
     },
     {
       "type": "pick",
-      "player": "Barnes",
-      "team": "NEW",
+      "player": "Isak",
+      "team": "LIV",
       "source": "FF Scout",
-      "why": "Buy: carried over from their previous buy list",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15"
-    },
-    {
-      "type": "pick",
-      "player": "Gibbs-White",
-      "team": "NFO",
-      "source": "FF Scout",
-      "why": "Buy: carried over from their previous buy list",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15"
-    },
-    {
-      "type": "pick",
-      "player": "Groß",
-      "team": "BHA",
-      "source": "FF Scout",
-      "why": "Keep: blanking lately but strong underlying numbers and good fixtures",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15"
-    },
-    {
-      "type": "pick",
-      "player": "Rogers",
-      "team": "CHE",
-      "source": "FF Scout",
-      "why": "Keep: favourable Chelsea fixtures from GW16",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15"
+      "why": "Keep for now: has looked tired, with fatigue a concern in GW17–20",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
     },
     {
       "type": "pick",
       "player": "N.Jackson",
       "team": "AVL",
       "source": "FF Scout",
-      "why": "Keep for GW15: still Emery's first-choice striker; consider selling in GW16/17",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15"
+      "why": "Keep for GW16: GW17 might be the better time to sell",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
+    },
+    {
+      "type": "avoid",
+      "player": "Barnes",
+      "team": "NEW",
+      "source": "FF Scout",
+      "why": "Consider selling: recent blanks plus a tricky fixture run",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
+    },
+    {
+      "type": "avoid",
+      "player": "Konsa",
+      "team": "ARS",
+      "source": "FF Scout",
+      "why": "Easy sell: minutes risk",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
     },
     {
       "type": "avoid",
       "player": "Cherki",
       "team": "MCI",
       "source": "FF Scout",
-      "why": "Sell: benched four straight gameweeks after criticism from Maresca",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15"
+      "why": "Easy sell: minutes risk",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
     },
     {
       "type": "avoid",
-      "player": "Calafiori",
-      "team": "ARS",
+      "player": "Schade",
+      "team": "BRE",
       "source": "FF Scout",
-      "why": "Sell: carried over from their previous article",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15"
+      "why": "Easy sell: minutes risk",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/isak-jackson-odegaard-barnes-buy-keep-or-sell-in-gameweek-16"
     },
     {
       "type": "pick",
       "player": "Haaland",
       "team": "MCI",
-      "source": "FF Hub",
-      "why": "Top captain pick: leads Hub AI projections (6.7 pts) v Chelsea at home; on penalties, three league goals in a row",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-captain-gameweek-15-article-26-27"
+      "source": "FF Scout",
+      "why": "Early Scout Picks contender: five goals in as many matches",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/fpl-gameweek-16-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "De Cuyper",
+      "team": "BHA",
+      "source": "FF Scout",
+      "why": "Early Scout Picks contender: top-five defender for expected goals this season",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/fpl-gameweek-16-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Silva",
+      "team": "BOU",
+      "source": "FF Scout",
+      "why": "Early Scout Picks contender: top-five defender for expected goals this season",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/fpl-gameweek-16-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Hill",
+      "team": "BOU",
+      "source": "FF Scout",
+      "why": "Early Scout Picks contender: among the leading defenders for defensive contributions",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/fpl-gameweek-16-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Thiago",
+      "team": "BRE",
+      "source": "FF Scout",
+      "why": "Early Scout Picks contender: on penalties and typically plays 90 minutes",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/fpl-gameweek-16-early-scout-picks-three-double-ups"
     }
   ]
 }
