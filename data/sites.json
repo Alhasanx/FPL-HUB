@@ -1,7 +1,7 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
   "gw": 16,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "type": "pick",
@@ -202,6 +202,54 @@
       "source": "FF Hub",
       "why": "Coventry at home is one of the best fixtures of the season; a top-three captain option",
       "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-16-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Vuskovic",
+      "team": "BHA",
+      "source": "AllAboutFPL",
+      "why": "Buy: regular starter with 9 clean sheets and 89 points, and Ipswich at home",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-16-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Evanilson",
+      "team": "BOU",
+      "source": "AllAboutFPL",
+      "why": "Buy: involved in 62% of Bournemouth's goals, with Coventry at home",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-16-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "João Pedro",
+      "team": "CHE",
+      "source": "AllAboutFPL",
+      "why": "Hold: injured but expected back this week or next, good value with Chelsea's fixtures",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-16-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "avoid",
+      "player": "N.Jackson",
+      "team": "AVL",
+      "source": "AllAboutFPL",
+      "why": "Avoid despite the 20-point haul: remaining fixtures far less appealing, better forwards exist",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-16-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "avoid",
+      "player": "Isak",
+      "team": "LIV",
+      "source": "AllAboutFPL",
+      "why": "Sell: 0.17 xG across his last two league games and no 80 minutes in either",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-16-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "avoid",
+      "player": "Konsa",
+      "team": "ARS",
+      "source": "AllAboutFPL",
+      "why": "Sell: growing concern over his place in the starting XI, with Man United next",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-16-transfer-tips-players-to-buy-avoid-sell-hold/"
     }
   ]
 }
