@@ -1,7 +1,7 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
   "gw": 16,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "type": "pick",
@@ -306,6 +306,38 @@
       "source": "AllAboutFPL",
       "why": "Sell: growing concern over his place in the starting XI, with Man United next",
       "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-16-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Haaland",
+      "team": "MCI",
+      "source": "AllAboutFPL",
+      "why": "Captain for both writers: rested in midweek and a 'no-brainer' at home to Hull",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw16-team-selection-drafts-transfer-plans-and-watchlist/"
+    },
+    {
+      "type": "pick",
+      "player": "De Cuyper",
+      "team": "BHA",
+      "source": "AllAboutFPL",
+      "why": "Tempting alternative captain: hosts Ipswich, underlying numbers too good to ignore",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw16-team-selection-drafts-transfer-plans-and-watchlist/"
+    },
+    {
+      "type": "pick",
+      "player": "Groß",
+      "team": "BHA",
+      "source": "AllAboutFPL",
+      "why": "Tempting alternative captain: Brighton host Ipswich with strong home numbers",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw16-team-selection-drafts-transfer-plans-and-watchlist/"
+    },
+    {
+      "type": "pick",
+      "player": "Petrović",
+      "team": "BOU",
+      "source": "AllAboutFPL",
+      "why": "Goalkeeper buy: Bournemouth's defence ranks among the best, with a good run from GW16 to GW27",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw16-team-selection-drafts-transfer-plans-and-watchlist/"
     }
   ]
 }
