@@ -72,8 +72,33 @@
     return idx;
   }
 
+  /* model constants. Defaults were fitted with scripts/backtest.js (predict each played GW from the
+     data before it, compare with real points); pass overrides as build()'s 6th argument to experiment. */
+  const DEFAULTS = {
+    K: 450,            /* minutes of position-average data blended into each player's per-90 rates */
+    finish: 0.3,       /* weight of actual goals/assists vs expected (finishing skill) */
+    recentW: 0.3,      /* weight of the last 4 GWs in per-90 rates */
+    recentSP: 0.55,    /* weight of recent starts in start probability */
+    oppExp: 1.1,       /* how strongly opponent attack/defence scales output */
+    homeAtk: 1.08, awayAtk: 0.93,
+    teamPrior: 4,      /* games of league average blended into team strength */
+    csScale: 1,        /* multiplier on goals conceded expectation (clean sheets) */
+    astF: { GK: 1, DEF: 1.15, MID: 1.3, FWD: 1.6 }, /* FPL gives more assists than xA (rebounds, pens won, deflections) */
+    haulW: 2.2,        /* captain premium for the chance of a haul */
+    spA: 0, spB: 1,    /* start-probability recalibration */
+    formW: 0           /* weight of FPL form blended into expected points */
+  };
+  /* E[floor(X/k)] for X ~ Poisson(mu): FPL pays per 3 saves / per 2 goals conceded, not per save */
+  function poisFloor(mu, k) {
+    if (!(mu > 0)) return 0;
+    let p = Math.exp(-mu), cdf = 0, e = 0;
+    for (let n = 0; n < 60; n++) { if (n) p *= mu / n; if (n && n % k === 0) e += 1 - cdf; cdf += p; }
+    return e;
+  }
+
   /* main model */
-  function build(boot, fixtures, creators, sites, recent) {
+  function build(boot, fixtures, creators, sites, recent, cfg) {
+    const C = Object.assign({}, DEFAULTS, cfg || {});
     const teamsById = Object.fromEntries(boot.teams.map(t => [t.id, t]));
     const info = gwInfo(boot);
     const fx = teamFixtures(fixtures, teamsById, info.gw);
@@ -144,7 +169,7 @@
     const tl = Object.values(T); tl.forEach(t => { t.att = t.xg / t.g; if (!t.gkMin || t.gkMin < 90 || !t.xgc) t.xgc = null; });
     const mAtt = tl.reduce((a, t) => a + t.att, 0) / tl.length || 1.35;
     const dl = tl.filter(t => t.xgc != null); const mDef = dl.reduce((a, t) => a + t.xgc, 0) / (dl.length || 1) || 1.35;
-    tl.forEach(t => { t.attS = (t.att * t.g + mAtt * 4) / (t.g + 4); t.defS = ((t.xgc ?? mDef) * t.g + mDef * 4) / (t.g + 4); });
+    tl.forEach(t => { t.attS = (t.att * t.g + mAtt * C.teamPrior) / (t.g + C.teamPrior); t.defS = ((t.xgc ?? mDef) * t.g + mDef * C.teamPrior) / (t.g + C.teamPrior); });
     model_teams = T;
     /* position priors (median of regulars) */
     const med = a => { const s = a.slice().sort((x, y) => x - y); return s.length ? s[Math.floor(s.length / 2)] : 0; };
@@ -152,7 +177,7 @@
     for (const pos of ['GK', 'DEF', 'MID', 'FWD']) {
       const reg = players.filter(p => p.pos === pos && p.minutes >= 450).map(p => raw[p.id]);
       const per90 = (e, k) => num(e[k]) * 90 / Math.max(1, num(e.minutes));
-      PRI[pos] = { xg: med(reg.map(e => num(e.expected_goals_per_90))), xa: med(reg.map(e => num(e.expected_assists_per_90))), dc: med(reg.map(e => num(e.defensive_contribution_per_90))), sv: med(reg.map(e => num(e.saves_per_90))), bn: med(reg.map(e => per90(e, 'bonus'))), yc: med(reg.map(e => per90(e, 'yellow_cards'))) };
+      PRI[pos] = { xg: med(reg.map(e => num(e.expected_goals_per_90))), xa: med(reg.map(e => num(e.expected_assists_per_90))) * C.astF[pos], dc: med(reg.map(e => num(e.defensive_contribution_per_90))), sv: med(reg.map(e => num(e.saves_per_90))), bn: med(reg.map(e => per90(e, 'bonus'))), yc: med(reg.map(e => per90(e, 'yellow_cards'))) };
       /* the market knows something: a £15m forward's "average" is not a £5m forward's. Prior for attacking
          output = fitted line of per-90 rate vs price among regulars in that position (falls back to the median) */
       const fit = vals => {
@@ -164,10 +189,10 @@
         return price => Math.min(2.5 * md, Math.max(0.5 * md, a0 + b * price));
       };
       PRI[pos].xgF = fit(reg.map(e => num(e.expected_goals_per_90)));
-      PRI[pos].xaF = fit(reg.map(e => num(e.expected_assists_per_90)));
+      PRI[pos].xaF = fit(reg.map(e => num(e.expected_assists_per_90) * C.astF[pos]));
       PRI[pos].bnF = fit(reg.map(e => per90(e, 'bonus')));
     }
-    const K = 450;
+    const K = C.K;
     const shrink = (v, m, prior) => (v * m + prior * K) / (m + K);
     const gws = []; for (let g = info.gw; g < info.gw + 5; g++) gws.push(g);
     const deadlineOf = Object.fromEntries((boot.events || []).map(ev => [ev.id, new Date(ev.deadline_time)]));
@@ -210,18 +235,20 @@
       const e = raw[p.id], m = p.minutes, pr = PRI[p.pos], t = T[p.teamId];
       const per90 = k => num(e[k]) * 90 / Math.max(1, m);
       /* finishing matters: 70% expected, 30% actual output */
-      const g90 = 0.7 * num(e.expected_goals_per_90) + 0.3 * per90('goals_scored'), a90 = 0.7 * num(e.expected_assists_per_90) + 0.3 * per90('assists');
+      const g90 = (1 - C.finish) * num(e.expected_goals_per_90) + C.finish * per90('goals_scored'), a90 = (1 - C.finish) * num(e.expected_assists_per_90) * C.astF[p.pos] + C.finish * per90('assists');
       const s = { xg: shrink(g90, m, pr.xgF(p.price)), xa: shrink(a90, m, pr.xaF(p.price)), dc: shrink(num(e.defensive_contribution_per_90), m, pr.dc), sv: shrink(num(e.saves_per_90), m, pr.sv), bn: shrink(per90('bonus'), m, pr.bnF(p.price)), yc: shrink(per90('yellow_cards'), m, pr.yc) };
       const rc = recentOf(p);
       p.recent = rc;
       let sp = clamp01(p.starts / t.g);
       if (rc) {
         /* last ~4 GWs: underlying numbers pulled toward his season rate when the sample is small, then 30% weight */
-        const RK = 270, blend = (season, tot) => 0.7 * season + 0.3 * ((tot * 90 / Math.max(1, rc.min)) * rc.min + season * RK) / (rc.min + RK);
-        if (rc.min > 0) { s.xg = blend(s.xg, rc.xg); s.xa = blend(s.xa, rc.xa); s.dc = blend(s.dc, rc.dc); }
+        const RK = 270, blend = (season, tot) => (1 - C.recentW) * season + C.recentW * ((tot * 90 / Math.max(1, rc.min)) * rc.min + season * RK) / (rc.min + RK);
+        if (rc.min > 0) { s.xg = blend(s.xg, rc.xg); s.xa = blend(s.xa, rc.xa * C.astF[p.pos]); s.dc = blend(s.dc, rc.dc); }
         /* who is starting now matters more than who started in August */
-        sp = 0.45 * sp + 0.55 * clamp01(rc.st / Math.max(1, rc.tgEff));
+        sp = (1 - C.recentSP) * sp + C.recentSP * clamp01(rc.st / Math.max(1, rc.tgEff));
       }
+      /* backtest: raw start rates are overconfident (rotation, late knocks), so pull them in a little */
+      if (m > 0) sp = C.spA + C.spB * sp;
       p.s90 = s; p.baseSP = sp;
       p.minPerStart = p.starts ? Math.min(90, m / p.starts) : 75;
       p.fitC = fitnessCurve(p);
@@ -264,17 +291,17 @@
       const fxPts = (f, k) => {
         const { p60, cameo, mf } = mins(k);
         const o = T[model_teamIdByShort[f.opp]] || { attS: mAtt, defS: mDef };
-        const atkMult = Math.pow(o.defS / mDef, 1.1) * (f.home ? 1.08 : 0.93);
-        const lam = t.defS * Math.pow(o.attS / mAtt, 1.1) * (f.home ? 0.92 : 1.08);
+        const atkMult = Math.pow(o.defS / mDef, C.oppExp) * (f.home ? C.homeAtk : C.awayAtk);
+        const lam = C.csScale * t.defS * Math.pow(o.attS / mAtt, C.oppExp) * (f.home ? 2 - C.homeAtk : 2 - C.awayAtk);
         const lg = s.xg * atkMult * mf, la = s.xa * atkMult * mf;
         const b = {
           appearance: 2 * p60 + 1 * cameo,
           goals: lg * gPts,
           assists: la * 3,
           cleanSheets: csPts * Math.exp(-lam) * p60,
-          conceded: gcPts * 0.5 * lam * 0.85 * p60,
+          conceded: gcPts * poisFloor(lam * 0.95, 2) * p60,
           defcon: p.pos === 'GK' ? 0 : dcPts * p60 / (1 + Math.exp(-(s.dc - DC_THR[p.pos] + 0.5) / 1.6)),
-          saves: p.pos === 'GK' ? (s.sv * Math.pow(o.attS / mAtt, 0.8) / 3) * mf : 0,
+          saves: p.pos === 'GK' ? poisFloor(s.sv * Math.pow(o.attS / mAtt, 0.8) * (p.minPerStart / 90), 3) * clamp01(p.spC[k]) * p.fitC[k] : 0,
           bonus: s.bn * Math.sqrt(atkMult) * mf,
           cards: -s.yc * mf
         };
@@ -285,6 +312,7 @@
       };
       const all = (model_fxAll[p.teamId] || []);
       p.byGw = gws.map((g, k) => { const fs = all.filter(f => f.gw === g); const parts = fs.map(f => fxPts(f, k)); return { gw: g, fixtures: fs, xp: parts.reduce((a, b) => a + b.total, 0), parts }; });
+      if (C.formW) p.byGw.forEach((g, k) => { if (g.fixtures.length) g.xp += C.formW * (p.form - 2) * clamp01(p.spC[k]) * p.fitC[k] * g.fixtures.length; });
       const first = p.byGw[0];
       p.xp1 = first.xp;
       p.xb = first.parts.length ? Object.fromEntries(Object.keys(first.parts[0]).map(k => [k, first.parts.reduce((a, b) => a + b[k], 0)])) : null;
@@ -299,7 +327,7 @@
       p.aiRaw = wsum * (1 + 0.03 * Math.min(backers, 4) - 0.04 * Math.min(warns, 3));
       /* captain = expected points plus a premium for explosive upside (a captain's haul is doubled) */
       p.ep = p.xp1;
-      p.capX = p.xp1 + 2.2 * p.haul;
+      p.capX = p.xp1 + C.haulW * p.haul;
       p.startP = clamp01(p.spC[0]); p.fitness = p.fitC[0]; p.covering = p.coverC[0];
       p.setPieces = [num(e.penalties_order) === 1 && 'penalties', num(e.corners_and_indirect_freekicks_order) === 1 && 'corners', num(e.direct_freekicks_order) === 1 && 'free kicks'].filter(Boolean);
     }
