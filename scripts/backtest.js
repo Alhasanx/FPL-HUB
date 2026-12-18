@@ -18,7 +18,7 @@ for (let g = 1; g <= 38; g++) { const f = path.join(dir, `live${g}.json`); if (f
 const lastGw = Math.max(...Object.keys(live).map(Number));
 const from = +process.argv[3] || 5, to = +process.argv[4] || lastGw;
 
-const SUM = ['minutes', 'starts', 'goals_scored', 'assists', 'clean_sheets', 'goals_conceded', 'saves', 'bonus', 'yellow_cards', 'red_cards', 'defensive_contribution', 'total_points'];
+const SUM = ['bps', 'penalties_missed', 'own_goals', 'penalties_saved', 'minutes', 'starts', 'goals_scored', 'assists', 'clean_sheets', 'goals_conceded', 'saves', 'bonus', 'yellow_cards', 'red_cards', 'defensive_contribution', 'total_points'];
 const FLT = ['expected_goals', 'expected_assists', 'expected_goal_involvements', 'expected_goals_conceded'];
 
 /* bootstrap-static as it would have looked right before GW g's deadline */
@@ -69,13 +69,14 @@ function evaluate(cfg, a = from, z = to) {
 const rows = [], caps = [], tops = [];
 for (let g = a; g <= z; g++) {
   const { boot: b, fixtures: f } = SNAP[g] = SNAP[g] || { ...snapshot(g), rf: recentFeed(g) };
-  const m = E.build(b, f, null, null, SNAP[g].rf, cfg);
+  const src = n => { const fp = path.join(dir, `${n}${g}.json`); return process.env.NOSRC || !fs.existsSync(fp) ? null : J(`${n}${g}.json`); };
+  const m = E.build(b, f, src('creators'), src('sites'), SNAP[g].rf, cfg);
   /* only players who were "in the game" before the deadline (had played, or start for a team) */
   const pool = m.players.filter(p => p.minutes > 0);
   for (const p of pool) {
     const a = actual(g, p.id), pts = a ? a.total_points : 0, mins = a ? a.minutes : 0;
     let n5 = 0, n5ok = true; for (let k = g; k < g + 5; k++) { if (!live[k]) { n5ok = false; break; } const s = actual(k, p.id); n5 += s ? s.total_points : 0; }
-    rows.push({ g, id: p.id, name: p.name, pos: p.pos, xp: p.xp1, cap: p.capX, ai: p.aiRaw, form: p.form, ppg: p.ppg, pts, mins, n5: n5ok ? n5 : null, startP: p.startP });
+    rows.push({ p: process.env.FEAT ? p : undefined, g, id: p.id, name: p.name, pos: p.pos, xp: p.xp1, cap: p.capX, ai: p.aiRaw, nBuy: p.src.creatorsBuy.length, nPick: p.src.sitesPick.length, nWarn: p.src.creatorsAvoid.length + p.src.sitesAvoid.length, form: p.form, ppg: p.ppg, pts, mins, n5: n5ok ? n5 : null, startP: p.startP });
   }
   const gr = rows.filter(r => r.g === g);
   const capPick = gr.slice().sort((x, y) => y.cap - x.cap)[0], best = gr.slice().sort((x, y) => y.pts - x.pts)[0];

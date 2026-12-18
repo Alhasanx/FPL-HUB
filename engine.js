@@ -92,6 +92,16 @@
     teamFormW: 0,      /* weight of each team's last-4-GW xG for/against in team strength */
     penW: 0.1,           /* extra goal rate for the first-choice penalty taker (per 90) */
     nextFxW: 0,        /* weight on the next fixture only (vs the 5-GW spread) in the AI score */
+    Katk: null,        /* separate shrink (minutes of prior) for xG/xA; null = K */
+    Kbn: null,         /* separate shrink for bonus; null = K */
+    oppExpDef: null,   /* opponent-attack exponent for clean sheets; null = oppExp */
+    teamPriorDef: null,/* games of league average in team defence; null = teamPrior */
+    srcW: 0.3,         /* xPts added per backing source beyond the second, max 2 (this GW; half next GW) */
+    warnW: 0.6,         /* xPts removed per source warning (max 2), this GW; half next GW */
+    srcMult: false,    /* old multiplicative source boost on the AI score (replaced by srcW/warnW) */
+    calib: true,       /* map raw xPts onto what players really scored at that level (backtest calibration) */
+    cardBan: true,     /* suspension risk for players one yellow away from a ban */
+    rare: true,        /* red cards, own goals, penalty saves (GK), missed penalties (takers) at league rates */
     formW: 0           /* weight of FPL form blended into expected points */
   };
   /* E[floor(X/k)] for X ~ Poisson(mu): FPL pays per 3 saves / per 2 goals conceded, not per save */
@@ -175,7 +185,7 @@
     const tl = Object.values(T); tl.forEach(t => { t.att = t.xg / t.g; if (!t.gkMin || t.gkMin < 90 || !t.xgc) t.xgc = null; });
     const mAtt = tl.reduce((a, t) => a + t.att, 0) / tl.length || 1.35;
     const dl = tl.filter(t => t.xgc != null); const mDef = dl.reduce((a, t) => a + t.xgc, 0) / (dl.length || 1) || 1.35;
-    tl.forEach(t => { t.attS = (t.att * t.g + mAtt * C.teamPrior) / (t.g + C.teamPrior); t.defS = ((t.xgc ?? mDef) * t.g + mDef * C.teamPrior) / (t.g + C.teamPrior); });
+    tl.forEach(t => { t.attS = (t.att * t.g + mAtt * C.teamPrior) / (t.g + C.teamPrior); const tpd = C.teamPriorDef ?? C.teamPrior; t.defS = ((t.xgc ?? mDef) * t.g + mDef * tpd) / (t.g + tpd); });
     if (C.teamFormW && recent && recent.p) {
       const RT = {};
       for (const id in recent.p) { const e = raw[id]; if (!e) continue; const r = RT[e.team] = RT[e.team] || { xg: 0 }; for (const g in recent.p[id]) r.xg += recent.p[id][g][2]; }
@@ -206,7 +216,8 @@
       PRI[pos].bnF = fit(reg.map(e => per90(e, 'bonus')));
     }
     const K = C.K;
-    const shrink = (v, m, prior) => (v * m + prior * K) / (m + K);
+    const shrink = (v, m, prior, k = K) => (v * m + prior * k) / (m + k);
+    const KA = C.Katk ?? K, KB = C.Kbn ?? K;
     const gws = []; for (let g = info.gw; g < info.gw + 5; g++) gws.push(g);
     const deadlineOf = Object.fromEntries((boot.events || []).map(ev => [ev.id, new Date(ev.deadline_time)]));
     const MON = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
@@ -249,7 +260,7 @@
       const per90 = k => num(e[k]) * 90 / Math.max(1, m);
       /* finishing matters: 70% expected, 30% actual output */
       const g90 = (1 - C.finish) * num(e.expected_goals_per_90) + C.finish * per90('goals_scored'), a90 = (1 - C.finish) * num(e.expected_assists_per_90) * C.astF[p.pos] + C.finish * per90('assists');
-      const s = { xg: shrink(g90, m, pr.xgF(p.price)), xa: shrink(a90, m, pr.xaF(p.price)), dc: shrink(num(e.defensive_contribution_per_90), m, pr.dc), sv: shrink(num(e.saves_per_90), m, pr.sv), bn: shrink(per90('bonus'), m, pr.bnF(p.price)), yc: shrink(per90('yellow_cards'), m, pr.yc) };
+      const s = { xg: shrink(g90, m, pr.xgF(p.price), KA), xa: shrink(a90, m, pr.xaF(p.price), KA), dc: shrink(num(e.defensive_contribution_per_90), m, pr.dc), sv: shrink(num(e.saves_per_90), m, pr.sv), bn: shrink(per90('bonus'), m, pr.bnF(p.price), KB), yc: shrink(per90('yellow_cards'), m, pr.yc) };
       const rc = recentOf(p);
       p.recent = rc;
       let sp = clamp01(p.starts / t.g);
@@ -269,6 +280,18 @@
       p.s90 = s; p.baseSP = sp;
       p.minPerStart = p.starts ? Math.min(90, m / p.starts) : 75;
       p.fitC = fitnessCurve(p);
+      /* suspension risk: 5 yellows by GW19 = 1-match ban, 10 by GW32 = 2 matches. On the edge, a booking now means missing the next one(s) */
+      p.banRisk = 0;
+      if (C.cardBan) {
+        const yc = num(e.yellow_cards), b = clamp01(0.35 * s.yc * (p.minPerStart / 90) * sp); /* backtest: players on 4 yellows were booked in only 12% of their next games */
+        const edge = yc === 4 ? { last: 19, len: 1 } : yc === 9 ? { last: 32, len: 2 } : null;
+        if (edge && b > 0) {
+          for (let k = 0; k < gws.length; k++) {
+            if (k > 0) { let banned = 0; for (let j = Math.max(0, k - edge.len); j < k; j++) if (gws[j] <= edge.last) banned += b * Math.pow(1 - b, j); p.fitC[k] *= 1 - Math.min(1, banned); }
+          }
+          p.banRisk = gws[0] <= edge.last ? b : 0;
+        }
+      }
       p.spC = gws.map(() => sp);
       p.coverC = gws.map(() => null);
     }
@@ -310,7 +333,7 @@
         const o = T[model_teamIdByShort[f.opp]] || { attS: mAtt, defS: mDef };
         const fdrAdj = C.fdrW ? 1 + C.fdrW * (3 - num(f.fdr || 3)) : 1;
         const atkMult = fdrAdj * Math.pow(o.defS / mDef, C.oppExp) * (f.home ? C.homeAtk : C.awayAtk);
-        const lam = (C.fdrW ? 1 - C.fdrW * (3 - num(f.fdr || 3)) : 1) * C.csScale * t.defS * Math.pow(o.attS / mAtt, C.oppExp) * (f.home ? 2 - C.homeAtk : 2 - C.awayAtk);
+        const lam = (C.fdrW ? 1 - C.fdrW * (3 - num(f.fdr || 3)) : 1) * C.csScale * t.defS * Math.pow(o.attS / mAtt, C.oppExpDef ?? C.oppExp) * (f.home ? 2 - C.homeAtk : 2 - C.awayAtk);
         const lg = s.xg * atkMult * mf, la = s.xa * atkMult * mf;
         const b = {
           appearance: 2 * p60 + 1 * cameo,
@@ -321,7 +344,8 @@
           defcon: p.pos === 'GK' ? 0 : dcPts * p60 / (1 + Math.exp(-(s.dc - DC_THR[p.pos] + 0.5) / 1.6)),
           saves: p.pos === 'GK' ? poisFloor(s.sv * Math.pow(o.attS / mAtt, 0.8) * (p.minPerStart / 90), 3) * clamp01(p.spC[k]) * p.fitC[k] : 0,
           bonus: s.bn * Math.sqrt(atkMult) * mf,
-          cards: -s.yc * mf
+          cards: -s.yc * mf,
+          rare: C.rare ? (-3 * 0.009 - 2 * (p.pos === 'GK' ? 0.013 : p.pos === 'DEF' ? 0.008 : 0.003)) * mf + (p.pos === 'GK' ? 5 * 0.007 * mf : 0) - (num(e.penalties_order) === 1 ? 2 * 0.02 * mf : 0) : 0
         };
         b.total = Object.values(b).reduce((a, v) => a + v, 0);
         b.csProb = Math.exp(-lam);
@@ -331,9 +355,21 @@
       const all = (model_fxAll[p.teamId] || []);
       p.byGw = gws.map((g, k) => { const fs = all.filter(f => f.gw === g); const parts = fs.map(f => fxPts(f, k)); return { gw: g, fixtures: fs, xp: parts.reduce((a, b) => a + b.total, 0), parts }; });
       if (C.formW) p.byGw.forEach((g, k) => { if (g.fixtures.length) g.xp += C.formW * (p.form - 2) * clamp01(p.spC[k]) * p.fitC[k] * g.fixtures.length; });
+      const backersN = p.src.creatorsBuy.length + p.src.sitesPick.length, warnsN = p.src.creatorsAvoid.length + p.src.sitesAvoid.length;
+      p.srcAdj = 0;
+      if ((C.srcW || C.warnW) && (backersN || warnsN)) {
+        /* backtest GW7-15: one or two picks add nothing the model doesn't already know; a consensus of 3+ does
+           (+0.6 to +0.9 pts), and a warning with no one backing him costs about a point */
+        const adj = (backersN >= 3 ? C.srcW * Math.min(backersN - 2, 2) : 0) - C.warnW * Math.min(warnsN, 2) * (backersN ? 0.3 : 1);
+        p.byGw.forEach((g, k) => { if (k < 2 && g.fixtures.length) { const a = (k ? 0.5 : 1) * adj * clamp01(p.spC[k]) * p.fitC[k]; g.xp = Math.max(0, g.xp + a); if (!k) p.srcAdj = a; } });
+      }
+      /* backtest calibration: raw projections above ~3.5 came in too high (6.6 predicted -> 5.0 real), low ones a bit low (cameos) */
+      if (C.calib) p.byGw.forEach(g => { const x = g.xp; g.rawXp = x; g.xp = x > 3.5 ? 3.5 + 0.6 * (x - 3.5) : x < 2.5 ? x + 0.25 * x * (1 - x / 2.5) : x; });
       const first = p.byGw[0];
       p.xp1 = first.xp;
       p.xb = first.parts.length ? Object.fromEntries(Object.keys(first.parts[0]).map(k => [k, first.parts.reduce((a, b) => a + b[k], 0)])) : null;
+      /* breakdown = raw parts + sources + calibration, so the bars add up to the shown xPts */
+      if (p.xb) { p.xb.sources = p.srcAdj || 0; p.xb.calib = first.rawXp != null ? first.xp - first.rawXp : 0; }
       p.xp5 = p.byGw.reduce((a, g) => a + g.xp, 0);
       /* ceiling: chance of 2+ goal involvements this GW (Poisson), and of a goal */
       const lr = first.parts.reduce((a, b) => a + b.lamRet, 0), lgo = first.parts.reduce((a, b) => a + b.lamG, 0);
@@ -342,7 +378,7 @@
       const W = C.nextFxW ? [1 + C.nextFxW, 0.9, 0.8, 0.7, 0.6] : [1, 0.9, 0.8, 0.7, 0.6];
       const wsum = p.byGw.reduce((a, g, i) => a + g.xp * W[i], 0);
       const backers = p.src.creatorsBuy.length + p.src.sitesPick.length, warns = p.src.creatorsAvoid.length + p.src.sitesAvoid.length;
-      p.aiRaw = wsum * (1 + 0.03 * Math.min(backers, 4) - 0.04 * Math.min(warns, 3));
+      p.aiRaw = C.srcMult ? wsum * (1 + 0.03 * Math.min(backers, 4) - 0.04 * Math.min(warns, 3)) : wsum;
       /* captain = expected points plus a premium for explosive upside (a captain's haul is doubled) */
       p.ep = p.xp1;
       p.capX = p.xp1 + C.haulW * p.haul;
@@ -370,6 +406,7 @@
       if ((p.pos === 'DEF' || p.pos === 'GK') && p.xb && p.xb.csProb > 0.38) r.push({ good: true, text: `${Math.round(p.xb.csProb * 100)}% clean sheet chance this GW`, by: 'Model · team xGC' });
       if (p.byGw[0] && p.byGw[0].fixtures.length > 1) r.push({ good: true, text: 'Double gameweek: two fixtures this GW', by: 'FPL API · fixtures' });
       if (p.byGw[0] && !p.byGw[0].fixtures.length) r.push({ good: false, text: 'Blank gameweek: no fixture this GW', by: 'FPL API · fixtures' });
+      if (p.banRisk > 0) r.push({ good: false, text: `On the edge of a ban: one more yellow and he misses ${num(raw[p.id].yellow_cards) === 9 ? 'two games' : 'a game'}`, by: 'FPL API · cards' });
       if (p.recent && p.recent.missedLast && p.status === 'a' && p.starts > 0) r.push({ good: false, text: "Missed his team's last game: may be eased back in", by: 'FPL API · minutes' });
       else if (p.recent && p.recent.lastSt === 0 && p.status === 'a' && p.baseSP >= 0.5) r.push({ good: false, text: "Benched in his team's last game", by: 'FPL API · minutes' });
       if (p.minutes > 0 && p.startP < 0.6 && p.status === 'a' && !p.covering) r.push({ good: false, text: p.recent ? `Started ${p.recent.st} of his team's last ${p.recent.tg} games` : `Started ${p.starts} of his team's games`, by: 'FPL API · minutes' });
