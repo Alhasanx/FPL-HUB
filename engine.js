@@ -86,6 +86,12 @@
     astF: { GK: 1, DEF: 1.15, MID: 1.3, FWD: 1.6 }, /* FPL gives more assists than xA (rebounds, pens won, deflections) */
     haulW: 2.2,        /* captain premium for the chance of a haul */
     spA: 0, spB: 1,    /* start-probability recalibration */
+    lastStartW: 0.35,     /* extra weight on whether he started his team's most recent game */
+    returnPen: 0.25,     /* first game back after missing his team's last game(s): start chance cut by this share */
+    fdrW: 0.08,          /* extra effect of FPL's own fixture difficulty (FDR) on top of the xG-based opponent strength */
+    teamFormW: 0,      /* weight of each team's last-4-GW xG for/against in team strength */
+    penW: 0.1,           /* extra goal rate for the first-choice penalty taker (per 90) */
+    nextFxW: 0,        /* weight on the next fixture only (vs the 5-GW spread) in the AI score */
     formW: 0           /* weight of FPL form blended into expected points */
   };
   /* E[floor(X/k)] for X ~ Poisson(mu): FPL pays per 3 saves / per 2 goals conceded, not per save */
@@ -170,6 +176,13 @@
     const mAtt = tl.reduce((a, t) => a + t.att, 0) / tl.length || 1.35;
     const dl = tl.filter(t => t.xgc != null); const mDef = dl.reduce((a, t) => a + t.xgc, 0) / (dl.length || 1) || 1.35;
     tl.forEach(t => { t.attS = (t.att * t.g + mAtt * C.teamPrior) / (t.g + C.teamPrior); t.defS = ((t.xgc ?? mDef) * t.g + mDef * C.teamPrior) / (t.g + C.teamPrior); });
+    if (C.teamFormW && recent && recent.p) {
+      const RT = {};
+      for (const id in recent.p) { const e = raw[id]; if (!e) continue; const r = RT[e.team] = RT[e.team] || { xg: 0 }; for (const g in recent.p[id]) r.xg += recent.p[id][g][2]; }
+      const xgcR = {};
+      /* recent xG against = the opponents' recent xG in games vs this team is not in the feed; use the team's own GK xGC season rate, recent attack only */
+      for (const t in T) { const g = recent.gws.reduce((a, w) => a + num((recent.teamGames[w] || {})[t]), 0); if (g && RT[t]) T[t].attS = (1 - C.teamFormW) * T[t].attS + C.teamFormW * (RT[t].xg / g); void xgcR; }
+    }
     model_teams = T;
     /* position priors (median of regulars) */
     const med = a => { const s = a.slice().sort((x, y) => x - y); return s.length ? s[Math.floor(s.length / 2)] : 0; };
@@ -223,11 +236,11 @@
     const recentOf = p => {
       if (!R) return null;
       const rows = R.p[p.id] || {};
-      let min = 0, st = 0, xg = 0, xa = 0, dc = 0, tg = 0, missed = 0;
-      for (const g of R.gws) { const n = num((R.teamGames[g] || {})[p.teamId]); tg += n; const r = rows[g]; if (r) { min += r[0]; st += r[1]; xg += r[2]; xa += r[3]; dc += r[4]; } else missed += n; }
+      let min = 0, st = 0, xg = 0, xa = 0, dc = 0, tg = 0, missed = 0, lastSt = null, missedLast = false;
+      for (const g of R.gws) { const n = num((R.teamGames[g] || {})[p.teamId]); tg += n; const r = rows[g]; if (r) { min += r[0]; st += r[1]; xg += r[2]; xa += r[3]; dc += r[4]; } else missed += n; if (n) { lastSt = r ? (r[1] > 0 ? 1 : 0) : 0; missedLast = !r; } }
       /* a game with no minutes at all is usually an injury or ban, not a benching: if he is fit now, it counts less */
       const tgEff = p.status === 'a' ? tg - 0.6 * missed : tg;
-      return tg ? { min, st, xg, xa, dc, tg, tgEff } : null;
+      return tg ? { min, st, xg, xa, dc, tg, tgEff, lastSt, missedLast } : null;
     };
 
     /* pass 1: per-90 rates, base start probability, fitness per GW */
@@ -246,9 +259,13 @@
         if (rc.min > 0) { s.xg = blend(s.xg, rc.xg); s.xa = blend(s.xa, rc.xa * C.astF[p.pos]); s.dc = blend(s.dc, rc.dc); }
         /* who is starting now matters more than who started in August */
         sp = (1 - C.recentSP) * sp + C.recentSP * clamp01(rc.st / Math.max(1, rc.tgEff));
+        if (C.lastStartW && rc.lastSt != null) sp = (1 - C.lastStartW) * sp + C.lastStartW * rc.lastSt;
+        /* coming back from a spell out: managers often ease players in */
+        if (C.returnPen && rc.missedLast && p.starts > 0) sp *= 1 - C.returnPen;
       }
       /* backtest: raw start rates are overconfident (rotation, late knocks), so pull them in a little */
       if (m > 0) sp = C.spA + C.spB * sp;
+      if (C.penW && num(e.penalties_order) === 1) s.xg += C.penW;
       p.s90 = s; p.baseSP = sp;
       p.minPerStart = p.starts ? Math.min(90, m / p.starts) : 75;
       p.fitC = fitnessCurve(p);
@@ -291,8 +308,9 @@
       const fxPts = (f, k) => {
         const { p60, cameo, mf } = mins(k);
         const o = T[model_teamIdByShort[f.opp]] || { attS: mAtt, defS: mDef };
-        const atkMult = Math.pow(o.defS / mDef, C.oppExp) * (f.home ? C.homeAtk : C.awayAtk);
-        const lam = C.csScale * t.defS * Math.pow(o.attS / mAtt, C.oppExp) * (f.home ? 2 - C.homeAtk : 2 - C.awayAtk);
+        const fdrAdj = C.fdrW ? 1 + C.fdrW * (3 - num(f.fdr || 3)) : 1;
+        const atkMult = fdrAdj * Math.pow(o.defS / mDef, C.oppExp) * (f.home ? C.homeAtk : C.awayAtk);
+        const lam = (C.fdrW ? 1 - C.fdrW * (3 - num(f.fdr || 3)) : 1) * C.csScale * t.defS * Math.pow(o.attS / mAtt, C.oppExp) * (f.home ? 2 - C.homeAtk : 2 - C.awayAtk);
         const lg = s.xg * atkMult * mf, la = s.xa * atkMult * mf;
         const b = {
           appearance: 2 * p60 + 1 * cameo,
@@ -321,7 +339,7 @@
       const lr = first.parts.reduce((a, b) => a + b.lamRet, 0), lgo = first.parts.reduce((a, b) => a + b.lamG, 0);
       p.haul = 1 - Math.exp(-lr) * (1 + lr);
       p.goalP = 1 - Math.exp(-lgo);
-      const W = [1, 0.9, 0.8, 0.7, 0.6];
+      const W = C.nextFxW ? [1 + C.nextFxW, 0.9, 0.8, 0.7, 0.6] : [1, 0.9, 0.8, 0.7, 0.6];
       const wsum = p.byGw.reduce((a, g, i) => a + g.xp * W[i], 0);
       const backers = p.src.creatorsBuy.length + p.src.sitesPick.length, warns = p.src.creatorsAvoid.length + p.src.sitesAvoid.length;
       p.aiRaw = wsum * (1 + 0.03 * Math.min(backers, 4) - 0.04 * Math.min(warns, 3));
@@ -352,6 +370,8 @@
       if ((p.pos === 'DEF' || p.pos === 'GK') && p.xb && p.xb.csProb > 0.38) r.push({ good: true, text: `${Math.round(p.xb.csProb * 100)}% clean sheet chance this GW`, by: 'Model · team xGC' });
       if (p.byGw[0] && p.byGw[0].fixtures.length > 1) r.push({ good: true, text: 'Double gameweek: two fixtures this GW', by: 'FPL API · fixtures' });
       if (p.byGw[0] && !p.byGw[0].fixtures.length) r.push({ good: false, text: 'Blank gameweek: no fixture this GW', by: 'FPL API · fixtures' });
+      if (p.recent && p.recent.missedLast && p.status === 'a' && p.starts > 0) r.push({ good: false, text: "Missed his team's last game: may be eased back in", by: 'FPL API · minutes' });
+      else if (p.recent && p.recent.lastSt === 0 && p.status === 'a' && p.baseSP >= 0.5) r.push({ good: false, text: "Benched in his team's last game", by: 'FPL API · minutes' });
       if (p.minutes > 0 && p.startP < 0.6 && p.status === 'a' && !p.covering) r.push({ good: false, text: p.recent ? `Started ${p.recent.st} of his team's last ${p.recent.tg} games` : `Started ${p.starts} of his team's games`, by: 'FPL API · minutes' });
       if (p.src.creatorsBuy.length) r.push({ good: true, text: `Backed by ${listNames(p.src.creatorsBuy)}`, by: 'Creators' });
       if (p.src.sitesPick.length) { const w = p.src.whys.find(x => x.good && p.src.sitesPick.includes(x.by)); r.push({ good: true, text: w ? w.text : `Recommended by ${listNames(p.src.sitesPick)}`, by: listNames(p.src.sitesPick) }); }
