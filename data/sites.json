@@ -1,7 +1,7 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
   "gw": 17,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     {
       "type": "pick",
@@ -74,6 +74,134 @@
       "source": "AllAboutFPL",
       "why": "Sell: injured, out 3-4 weeks",
       "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Palmer",
+      "team": "CHE",
+      "source": "Fantasy Football Scout",
+      "why": "Early Scout Picks: Chelsea at Coventry, at least one of Palmer/Rogers expected to start",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Rogers",
+      "team": "CHE",
+      "source": "Fantasy Football Scout",
+      "why": "Early Scout Picks: Chelsea's good fixture at Coventry, Palmer/Rogers double-up considered",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Thiago",
+      "team": "BRE",
+      "source": "Fantasy Football Scout",
+      "why": "Attacking return in seven of his last eight starts, Ipswich next",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Ajer",
+      "team": "BRE",
+      "source": "Fantasy Football Scout",
+      "why": "Back from illness, picking up DefCon points; Ipswich have scored once in four",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Haaland",
+      "team": "MCI",
+      "source": "Fantasy Football Scout",
+      "why": "Brace vs Hull and a five-game scoring streak",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "De Cuyper",
+      "team": "BHA",
+      "source": "Fantasy Football Scout",
+      "why": "14-point week (two assists + clean sheet), faces Fulham",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Groß",
+      "team": "BHA",
+      "source": "Fantasy Football Scout",
+      "why": "Scored in a second straight game, plays the full 90; faces Fulham",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Wirtz",
+      "team": "LIV",
+      "source": "Fantasy Football Scout",
+      "why": "Leads the league for chances created (52), faces Hull",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "O.Dango",
+      "team": "BRE",
+      "source": "Fantasy Football Scout",
+      "why": "Three goals and five assists in 10 starts, targets Ipswich's weak side",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Branthwaite",
+      "team": "EVE",
+      "source": "Fantasy Football Scout",
+      "why": "DefCon points in seven straight matches",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "B.Fernandes",
+      "team": "MUN",
+      "source": "Fantasy Football Scout",
+      "why": "Seven goals and four assists; 'feast or famine' with a chance to feast vs Forest",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "type": "pick",
+      "player": "Haaland",
+      "team": "MCI",
+      "source": "Fantasy Football Hub",
+      "why": "Top forward with 15 goals; Hub AI's highest predicted scorer despite Newcastle away",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Thiago",
+      "team": "BRE",
+      "source": "Fantasy Football Hub",
+      "why": "Nailed 90 mins and on penalties; Ipswich (A) have conceded the second-most goals",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Palmer",
+      "team": "CHE",
+      "source": "Fantasy Football Hub",
+      "why": "Chelsea's talisman and penalty taker with a good fixture at Coventry",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "Rogers",
+      "team": "CHE",
+      "source": "Fantasy Football Hub",
+      "why": "Cheaper Chelsea option with better open-play threat than Palmer and secure minutes",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
+    },
+    {
+      "type": "pick",
+      "player": "B.Fernandes",
+      "team": "MUN",
+      "source": "Fantasy Football Hub",
+      "why": "Takes penalties and set pieces, 7 goals 4 assists; Forest at home",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
     }
   ]
 }
