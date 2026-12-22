@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 17,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "creators": [
     {
       "id": "FH",
@@ -328,65 +328,83 @@
         "lilac"
       ],
       "video": {
-        "title": "BUY ROGERS & THIAGO? 🚀 | MY FPL GW17 TRANSFER PLANS 🚨 | Fantasy Premier League Tips 2026/27",
-        "url": "https://www.youtube.com/watch?v=hLHCCnudwUQ",
-        "date": "2026-12-20"
+        "title": "EARLY TRANSFER MADE! ✅ | MY FPL GW17 EARLY THOUGHTS 🤔 | Fantasy Premier League Tips 2026/27",
+        "url": "https://www.youtube.com/watch?v=81WeRQf-o8g",
+        "date": "2026-12-22"
       },
       "buys": [
         {
           "player": "Rogers",
           "team": "CHE",
-          "why": "No Chelsea cover for Coventry, Ipswich, Newcastle, Palace; most likely move",
-          "t": "15:46"
+          "why": "Safest Chelsea pick: always plays, takes corners, best data, cheaper than Palmer for Coventry/Ipswich run",
+          "t": "10:33"
+        },
+        {
+          "player": "Wirtz",
+          "team": "LIV",
+          "why": "Top for key passes and big chances created in last six; would buy him ahead of any midfielder",
+          "t": "15:56"
         },
         {
           "player": "Thiago",
           "team": "BRE",
-          "why": "Would do Rogers + Thiago in a heartbeat but needs a third move to fund it",
-          "t": "17:09"
+          "why": "Brilliant buy: nailed, on penalties; expects him to be top forward over the next three (watch 4 yellows)",
+          "t": "34:05"
         },
         {
-          "player": "Palmer",
-          "team": "CHE",
-          "why": "Always plays, on penalties, can bully weak sides like Coventry and Ipswich",
-          "t": "17:51"
+          "player": "De Cuyper",
+          "team": "BHA",
+          "why": "Buy with everything you've got: set pieces, chances, goal threat, clean sheets at 5.8",
+          "t": "38:05"
         },
         {
-          "player": "Barry",
-          "team": "EVE",
-          "why": "Cheaper and arguably better than Jackson as third forward",
-          "t": "17:51"
+          "player": "Calvert-Lewin",
+          "team": "LEE",
+          "why": "Great buy and season keeper: 17 big chances in last six, far clear of anyone",
+          "t": "32:53"
         },
         {
-          "player": "Kusi-Asare",
-          "team": "FUL",
-          "why": "4.2 enabler forward that funds Rogers + Palmer and eases benching",
-          "t": "19:48"
-        },
-        {
-          "player": "Jacquet",
-          "team": "LIV",
-          "why": "Likes the Liverpool defence this week",
-          "t": "7:53"
+          "player": "Gomez",
+          "team": "BHA",
+          "why": "Best 5.0 midfielder after Rodoni: minutes plus attacking threat, seven big chances in last six",
+          "t": "37:55"
         }
       ],
       "avoids": [
         {
-          "player": "Tavernier",
-          "team": "BOU",
-          "why": "Worst buy of his season: blanks, 4 yellows, highly owned, poor fixtures",
-          "t": "14:25"
+          "player": "Calafiori",
+          "team": "ARS",
+          "why": "Definite sell: benched even after Arsenal's week off",
+          "t": "28:41"
+        },
+        {
+          "player": "Konsa",
+          "team": "AVL",
+          "why": "Definite sell: unpredictable when he starts while Saliba is first choice",
+          "t": "28:03"
+        },
+        {
+          "player": "Manzambi",
+          "team": "AVL",
+          "why": "Sell: Villa fixtures turn and he won't start four games in 10 days",
+          "t": "30:42"
         },
         {
           "player": "N.Jackson",
           "team": "AVL",
-          "why": "Fine keep or sell, but not a top-four forward right now",
-          "t": "12:30"
+          "why": "Wouldn't buy: Leeds, Liverpool, Bournemouth are three excellent defences",
+          "t": "37:31"
+        },
+        {
+          "player": "Tavernier",
+          "team": "BOU",
+          "why": "Sold him early: highly owned, 4 yellows, output and data dropping, early subs",
+          "t": "25:23"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "3 FTs, 1.6m ITB, Free Hit unlikely this week (leaning GW18, maybe 19). Most likely Tavernier → Rogers. Also weighing Tavernier + Jackson → Palmer + Barry, or triple moves with Ødegaard: → Rogers + Palmer + Kusi-Asare, or → Rogers + Thiago + Dango. Leaning against rolling.",
+        "note": "Made early move Tavernier → Rogers (price-change gain). Two more FTs, 0.0 ITB. Considering Jackson → Thiago funded by Ødegaard → Dango, or Vuskovic → Ajer, or Kinsky → Dubravka. Free Hit in pocket, currently planned for GW18. Team selection video due Christmas Eve.",
         "transfers": [
           {
             "out": {
@@ -407,19 +425,15 @@
             "team": "LEE"
           },
           {
-            "player": "De Cuyper",
-            "team": "BHA"
+            "player": "Van Hecke",
+            "team": "TOT"
           },
           {
             "player": "Vuskovic",
             "team": "BHA"
           },
           {
-            "player": "Van Hecke",
-            "team": "TOT"
-          },
-          {
-            "player": "Groß",
+            "player": "De Cuyper",
             "team": "BHA"
           },
           {
@@ -435,16 +449,20 @@
             "team": "ARS"
           },
           {
-            "player": "Haaland",
-            "team": "MCI"
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
           },
           {
             "player": "Calvert-Lewin",
             "team": "LEE"
           },
           {
-            "player": "N.Jackson",
-            "team": "AVL"
+            "player": "Haaland",
+            "team": "MCI"
           }
         ],
         "captain": "Haaland",
@@ -455,8 +473,8 @@
             "team": "TOT"
           },
           {
-            "player": "Tavernier",
-            "team": "BOU"
+            "player": "N.Jackson",
+            "team": "AVL"
           },
           {
             "player": "Muharemović",
@@ -470,19 +488,19 @@
       },
       "extra": [
         {
-          "topic": "Calvert-Lewin",
-          "text": "A season keeper: nailed, on penalties, in form – the second-best forward after Haaland.",
-          "t": "11:53"
+          "topic": "João Pedro",
+          "text": "Back from injury; thinks he starts Coventry but not four games in 11 days – a risk he won't take yet.",
+          "t": "10:33"
         },
         {
-          "topic": "Free Hit timing",
-          "text": "Not feeling GW17; most likely GW18. Considering a light Free Hit with only a few changes to avoid losing points.",
-          "t": "21:07"
+          "topic": "Palmer",
+          "text": "Missed the start through illness; on pens and could haul, but don't break your team to get him.",
+          "t": "14:14"
         },
         {
-          "topic": "Trafford is No.1",
-          "text": "Will start Trafford over Kinsky unless Kinsky has a much better fixture.",
-          "t": "9:13"
+          "topic": "Keeps",
+          "text": "Gibbs-White a firm keep (pens, set pieces, 90 mins); Ødegaard and Van Hecke keeps; Isak/Szoboszlai sell only to fund upgrades.",
+          "t": "31:23"
         }
       ]
     },
