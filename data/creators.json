@@ -11,77 +11,77 @@
         "aqua"
       ],
       "video": {
-        "title": "MY FPL GW17 TRANSFER PLANS! 📝 4 TRANSFERS AVAILABLE OR FREE HIT? 🤔 | Fantasy Premier League 2026/27",
-        "url": "https://www.youtube.com/watch?v=2DUhEcqWqyE",
-        "date": "2026-12-20"
+        "title": "SELL JACKSON TO THIAGO? 🥊 MY FPL GW17 TEAM SELECTION 📝 | Fantasy Premier League 2026/27",
+        "url": "https://www.youtube.com/watch?v=B9cQKZAdf0k",
+        "date": "2026-12-24"
       },
       "buys": [
         {
           "player": "Jacquet",
           "team": "LIV",
-          "why": "Most likely Calafiori replacement; Hull away and Van Dijk may return",
-          "t": "8:30"
+          "why": "Very likely Calafiori replacement: Hull away with McBurnie out, wants him long term",
+          "t": "3:06"
         },
         {
           "player": "Thiago",
           "team": "BRE",
-          "why": "Jackson upgrade once the Calafiori move frees money; on 4 yellows",
-          "t": "10:38"
-        },
-        {
-          "player": "Barry",
-          "team": "EVE",
-          "why": "Cheaper Jackson replacement, Sunderland at home; frees money for Palmer/Gabriel",
-          "t": "10:38"
+          "why": "Explosive Jackson option: Ipswich and Coventry next, but on four yellows",
+          "t": "7:38"
         },
         {
           "player": "João Pedro",
           "team": "CHE",
-          "why": "Second Chelsea attacker for Coventry and Ipswich if he starts",
-          "t": "11:20"
+          "why": "Best long-term forward on Chelsea's run, but may not start all four games in 12 days",
+          "t": "6:48"
         },
         {
-          "player": "Ødegaard",
-          "team": "ARS",
-          "why": "Tavernier replacement if he comes through uninjured",
-          "t": "11:20"
+          "player": "Barry",
+          "team": "EVE",
+          "why": "Safe cheap Jackson replacement with Sunderland at home",
+          "t": "6:05"
+        },
+        {
+          "player": "Barnes",
+          "team": "NEW",
+          "why": "Tavernier replacement: City then Forest at home, on set pieces and penalties",
+          "t": "8:26"
         },
         {
           "player": "O.Dango",
           "team": "BRE",
-          "why": "Other Tavernier replacement option",
-          "t": "11:20"
+          "why": "Fixture-driven Tavernier replacement option",
+          "t": "8:50"
         },
         {
-          "player": "Palmer",
-          "team": "CHE",
-          "why": "Chelsea run; would come in for Gibbs-White",
-          "t": "12:44"
+          "player": "Ødegaard",
+          "team": "ARS",
+          "why": "Fixture-driven Tavernier replacement option",
+          "t": "8:50"
         }
       ],
       "avoids": [
         {
           "player": "Calafiori",
           "team": "ARS",
-          "why": "Not starting vs Man United after a full week's rest is really concerning",
-          "t": "8:30"
+          "why": "Not certain enough he starts at Palace, so can't start him",
+          "t": "3:45"
         },
         {
           "player": "Tavernier",
           "team": "BOU",
-          "why": "Returns have dried up since his early hauls",
-          "t": "11:20"
+          "why": "Better replacements likely to outscore him; on the bench",
+          "t": "7:59"
         },
         {
-          "player": "Gibbs-White",
-          "team": "NFO",
-          "why": "Several games without an attacking return; one plan involves selling him",
-          "t": "2:08"
+          "player": "Palmer",
+          "team": "CHE",
+          "why": "Hasn't shown enough lately to spend two transfers on him",
+          "t": "5:20"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "4 FTs + Free Hit. Free Hit under 25% this week (GW18/19 more likely). Calafiori → Jacquet about 60–70%. Everything else under 50%: Tavernier → Ødegaard/Dango, Gibbs-White → Palmer, Jackson → Barry/Thiago/João Pedro, or roll. Waiting on Chelsea v Villa.",
+        "note": "4 FTs. Calafiori → Jacquet very likely (not yet confirmed). Most likely rolls the rest; still weighing Jackson → Thiago/João Pedro/Barry or Tavernier → Barnes/Dango/Ødegaard. Free Hit timing undecided.",
         "transfers": [
           {
             "out": {
@@ -102,8 +102,8 @@
             "team": "ARS"
           },
           {
-            "player": "Calafiori",
-            "team": "ARS"
+            "player": "Jacquet",
+            "team": "LIV"
           },
           {
             "player": "Van Hecke",
@@ -114,35 +114,35 @@
             "team": "BHA"
           },
           {
-            "player": "Groß",
-            "team": "BHA"
+            "player": "Gibbs-White",
+            "team": "NFO"
           },
           {
             "player": "Wirtz",
             "team": "LIV"
           },
           {
-            "player": "Rogers",
-            "team": "CHE"
+            "player": "Groß",
+            "team": "BHA"
           },
           {
-            "player": "Gibbs-White",
-            "team": "NFO"
+            "player": "Rogers",
+            "team": "CHE"
           },
           {
             "player": "Haaland",
             "team": "MCI"
           },
           {
-            "player": "Calvert-Lewin",
-            "team": "LEE"
-          },
-          {
             "player": "N.Jackson",
             "team": "AVL"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
           }
         ],
-        "captain": null,
+        "captain": "Haaland",
         "vice": null,
         "bench": [
           {
@@ -150,30 +150,30 @@
             "team": "BOU"
           },
           {
-            "player": "Tavernier",
-            "team": "BOU"
-          },
-          {
             "player": "Muharemović",
             "team": "LEE"
+          },
+          {
+            "player": "Tavernier",
+            "team": "BOU"
           }
         ]
       },
       "extra": [
         {
-          "topic": "Free Hit 17, 18 or 19?",
-          "text": "Built Free Hit drafts for all three: GW17 projects about +2.5, GW18 the least, GW19 the most but mostly because of the Jacquet move he plans anyway.",
-          "t": "3:44"
+          "topic": "Bench dilemma",
+          "text": "10k-vote poll on Silva vs Muharemović as the starter was a perfect 50/50; Jacquet at Hull rated above both.",
+          "t": "4:33"
         },
         {
-          "topic": "Yellow cards",
-          "text": "De Cuyper, Groß, Tavernier and Silva all on 4 yellows; a suspension in GW18/19 would make the Free Hit more valuable then.",
-          "t": "7:03"
+          "topic": "Keeping transfers",
+          "text": "Wary of fixture congestion GW17–20: an injury could cost three gameweeks, so banked transfers feel valuable.",
+          "t": "9:52"
         },
         {
-          "topic": "Raya's price",
-          "text": "Not convinced Raya is worth his price; could be a source of funds for Palmer or Gabriel later.",
-          "t": "12:04"
+          "topic": "Raya",
+          "text": "Doesn't think Raya is worth the money but has no plan to spend a transfer on him.",
+          "t": "11:44"
         }
       ]
     },
@@ -509,47 +509,65 @@
         "aqua"
       ],
       "video": {
-        "title": "FPL GW17: My Transfer Plans, Early Thoughts & GW16 Analysis",
-        "url": "https://www.youtube.com/watch?v=LGc263fOD2I",
-        "date": "2026-12-20"
+        "title": "FPL GW17 Team Selection | 2X TRANSFERS USED! ✅ | My Picks & Captain",
+        "url": "https://www.youtube.com/watch?v=f42cX-CZtOI",
+        "date": "2026-12-24"
       },
       "buys": [
         {
           "player": "Thiago",
           "team": "BRE",
-          "why": "Survived another game without a 5th yellow; Palace, Ipswich, Coventry are top fixtures for strikers",
-          "t": "18:14"
+          "why": "Nailed 90-minute penalty taker; Ipswich, Coventry, Palace are bottom-four defences",
+          "t": "18:21"
         },
         {
           "player": "Jacquet",
           "team": "LIV",
-          "why": "Good clean-sheet odds vs Hull, rotates with his defenders; possible Liverpool DGW",
-          "t": "19:01"
+          "why": "Long-term pick: good odds at Hull, likely Liverpool DGW25, Calafiori price drop",
+          "t": "21:16"
         },
         {
-          "player": "João Pedro",
-          "team": "CHE",
-          "why": "Likes him; wants to see his minutes first, maybe around GW19",
-          "t": "24:03"
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "why": "Elite shot and chance numbers, on penalties; Man United away is a fabulous fixture",
+          "t": "7:26"
+        },
+        {
+          "player": "Barnes",
+          "team": "NEW",
+          "why": "Counter-attacking specialist; City give space to run into",
+          "t": "10:23"
         }
       ],
       "avoids": [
         {
           "player": "N.Jackson",
           "team": "AVL",
-          "why": "Leeds, Liverpool, Bournemouth, Everton away – no fixtures he likes for an attacker",
-          "t": "23:20"
+          "why": "Sold for Thiago",
+          "t": "16:47"
         },
         {
-          "player": "Evanilson",
-          "team": "BOU",
-          "why": "Form is over: xG fallen off a cliff and early subs",
-          "t": "10:59"
+          "player": "João Pedro",
+          "team": "CHE",
+          "why": "Just back from injury with tight gaps between games – high rotation risk for now",
+          "t": "17:35"
+        },
+        {
+          "player": "Calafiori",
+          "team": "ARS",
+          "why": "Only ~75–80% to start and a rotation risk each week",
+          "t": "20:33"
+        },
+        {
+          "player": "Muharemović",
+          "team": "LEE",
+          "why": "Wouldn't buy him; last on his bench vs Aston Villa away",
+          "t": "14:04"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "2 FTs. Jackson → Thiago planned for GW17; Calafiori → Jacquet possible, depending on price rises. Not moving early. Likely to start Barnes over Groß.",
+        "note": "2 FTs. Jackson → Thiago done. Calafiori → Jacquet about 90% sure. Then plans to roll transfers for the next few gameweeks; Thiago → João Pedro possible around GW20.",
         "transfers": [
           {
             "out": {
@@ -560,30 +578,102 @@
               "player": "Thiago",
               "team": "BRE"
             }
+          },
+          {
+            "out": {
+              "player": "Calafiori",
+              "team": "ARS"
+            },
+            "in": {
+              "player": "Jacquet",
+              "team": "LIV"
+            }
           }
         ]
       },
       "squad": {
-        "xi": [],
+        "xi": [
+          {
+            "player": "Raya",
+            "team": "ARS"
+          },
+          {
+            "player": "De Cuyper",
+            "team": "BHA"
+          },
+          {
+            "player": "Vuskovic",
+            "team": "BHA"
+          },
+          {
+            "player": "Jacquet",
+            "team": "LIV"
+          },
+          {
+            "player": "Wirtz",
+            "team": "LIV"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Gibbs-White",
+            "team": "NFO"
+          },
+          {
+            "player": "Barnes",
+            "team": "NEW"
+          },
+          {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          },
+          {
+            "player": "Thiago",
+            "team": "BRE"
+          }
+        ],
         "captain": "Haaland",
-        "vice": "Rogers",
-        "bench": []
+        "vice": "Thiago",
+        "bench": [
+          {
+            "player": "Button",
+            "team": "IPS"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          },
+          {
+            "player": "Silva",
+            "team": "BOU"
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE"
+          }
+        ]
       },
       "extra": [
         {
-          "topic": "Arsenal defence",
-          "text": "Conceding more chances lately; with heavy rotation only Raya and Gabriel are nailed Arsenal defenders.",
-          "t": "13:41"
+          "topic": "Haaland vs Newcastle",
+          "text": "Newcastle concede the most xG to centre-forwards this season (0.74 per game), so Haaland is the captain.",
+          "t": "12:30"
         },
         {
-          "topic": "Bournemouth dip",
-          "text": "Not the same team as a month ago; keep one Bournemouth defender (Silva a better set-piece threat than Hill), use attackers as rotation.",
-          "t": "14:14"
+          "topic": "Calvert-Lewin benched",
+          "text": "Leeds' 1.2 projected goals are lower than his other attackers' teams, so he's first sub.",
+          "t": "14:44"
         },
         {
-          "topic": "Barnes over Groß",
-          "text": "Benched Barnes' 18-pointer but fancies him vs Man City at home in GW17 over Groß.",
-          "t": "17:32"
+          "topic": "Arsenal clean sheets",
+          "text": "Recent misses came against tough opponents; Palace, Fulham, Ipswich next should bring them back.",
+          "t": "3:24"
         }
       ]
     }
