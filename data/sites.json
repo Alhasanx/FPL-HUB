@@ -1,215 +1,63 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
-  "gw": 17,
-  "updated": "2026-12-24",
+  "gw": 18,
+  "updated": "2026-12-28",
   "items": [
     {
       "type": "pick",
       "player": "Thiago",
       "team": "BRE",
       "source": "AllAboutFPL",
-      "why": "Buy: good Brentford fixtures (IPS, COV away, CRY home), strong underlying numbers and on penalties",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "Buy: Coventry (A) have conceded the 2nd-most goals, then Palace (H); 0.63 xGI/90",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
     },
     {
       "type": "pick",
-      "player": "O.Dango",
-      "team": "BRE",
+      "player": "Evanilson",
+      "team": "BOU",
       "source": "AllAboutFPL",
-      "why": "Buy: top midfielder for goal involvements and assists since GW8, low ownership, kind fixtures",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "Hold: GW17 benching was tactical; Bournemouth face a struggling Palace",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
     },
     {
       "type": "pick",
-      "player": "Rogers",
-      "team": "CHE",
+      "player": "Jackson",
+      "team": "AVL",
       "source": "AllAboutFPL",
-      "why": "Buy: favourable Chelsea run (Coventry away, then Ipswich), 6 goals and 2 assists",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "Hold: 10 goals in 13 games; Liverpool at home likely without Van Dijk, then Bournemouth",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
     },
     {
       "type": "pick",
-      "player": "Calafiori",
-      "team": "ARS",
+      "player": "B.Fernandes",
+      "team": "MUN",
       "source": "AllAboutFPL",
-      "why": "Hold: likely back from rotation at Crystal Palace, attacking and clean-sheet potential",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "Hold: 40 pts in last 4, most home points of any player; Sunderland at home",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
     },
     {
       "type": "avoid",
       "player": "Barnes",
       "team": "NEW",
       "source": "AllAboutFPL",
-      "why": "Avoid: Newcastle away at Man City, one 18-point haul shouldn't change the view",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "Avoid (don't buy, don't sell): Newcastle have the worst fixture run (CHE, MUN, ARS)",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
     },
     {
       "type": "avoid",
-      "player": "Calvert-Lewin",
-      "team": "LEE",
+      "player": "Alysson",
+      "team": "AVL",
       "source": "AllAboutFPL",
-      "why": "Avoid: big home/away split and Leeds are away at Aston Villa",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "Avoid: inconsistent minutes, one booking from a ban, missed GW17 with a knock",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
     },
     {
       "type": "avoid",
-      "player": "Isak",
-      "team": "LIV",
+      "player": "Van Hecke",
+      "team": "TOT",
       "source": "AllAboutFPL",
-      "why": "Sell: five league games without a goal and often subbed",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Evanilson",
-      "team": "BOU",
-      "source": "AllAboutFPL",
-      "why": "Sell: four straight blanks, Bournemouth attack struggling",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "McBurnie",
-      "team": "HUL",
-      "source": "AllAboutFPL",
-      "why": "Sell: injured, out 3-4 weeks",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "pick",
-      "player": "Haaland",
-      "team": "MCI",
-      "source": "Fantasy Football Hub",
-      "why": "Top forward with 15 goals; Hub AI's highest predicted scorer despite Newcastle away",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "Thiago",
-      "team": "BRE",
-      "source": "Fantasy Football Hub",
-      "why": "Nailed 90 mins and on penalties; Ipswich (A) have conceded the second-most goals",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "Palmer",
-      "team": "CHE",
-      "source": "Fantasy Football Hub",
-      "why": "Chelsea's talisman and penalty taker with a good fixture at Coventry",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "Rogers",
-      "team": "CHE",
-      "source": "Fantasy Football Hub",
-      "why": "Cheaper Chelsea option with better open-play threat than Palmer and secure minutes",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "B.Fernandes",
-      "team": "MUN",
-      "source": "Fantasy Football Hub",
-      "why": "Takes penalties and set pieces, 7 goals 4 assists; Forest at home",
-      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-17-article-26-27"
-    },
-    {
-      "type": "pick",
-      "player": "De Cuyper",
-      "team": "BHA",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (all 4): creative output and returns; Fulham's poor home record",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Gabriel",
-      "team": "ARS",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (all 4): recent attacking returns and aerial threat vs Palace",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Jacquet",
-      "team": "LIV",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (all 4): clean-sheet potential against a weakened Hull",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Branthwaite",
-      "team": "EVE",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (3 of 4): strong DefCon record",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Gomez",
-      "team": "BHA",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (all 4): Brighton's leading shots and DefCon player; Fulham's left-back absences",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "O.Dango",
-      "team": "BRE",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (all 4): Brentford's top scorer, targets Ipswich's left side",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Wirtz",
-      "team": "LIV",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (3 of 4): three goals and four assists in seven matches",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Rogers",
-      "team": "CHE",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (3 of 4): Chelsea's top points scorer",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Haaland",
-      "team": "MCI",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (all 4): six goals in his last five",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Thiago",
-      "team": "BRE",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (all 4): penalty taker; Ipswich have no clean sheets this season",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "João Pedro",
-      "team": "CHE",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (3 of 4): expected to start vs Coventry; minutes flagged as a concern",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
-    },
-    {
-      "type": "pick",
-      "player": "Delap",
-      "team": "NFO",
-      "source": "Fantasy Football Scout",
-      "why": "Scout Squad (3 of 4): recent goals; Man United have no clean sheets",
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/24/the-scout-squad-our-top-picks-for-fpl-gameweek-17-3"
+      "why": "Sell: 5 pts in last 4; Spurs face Brighton and Man City next",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
     }
   ]
 }

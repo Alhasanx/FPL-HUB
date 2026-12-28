@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 18,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "creators": [
     {
       "id": "FH",
@@ -11,79 +11,91 @@
         "aqua"
       ],
       "video": {
-        "title": "MY FPL GW18 FREE HIT DRAFT! 🍟 Time to Activate? 👀 #fpl  #premierleague  #football",
-        "url": "https://www.youtube.com/watch?v=JeT-RBhAay4",
-        "date": "2026-12-26"
+        "title": "FREE HIT ACTIVE! 🚨 JOAO PEDRO HATRICK BUT INJURED? 🇧🇷 MY FPL GW18 TEAM SELECTION 📝 | FPL 2026/27",
+        "url": "https://www.youtube.com/watch?v=tESky8IvnTg",
+        "date": "2026-12-27"
       },
       "buys": [],
-      "avoids": [],
+      "avoids": [
+        {
+          "player": "João Pedro",
+          "team": "CHE",
+          "why": "Felt his knee after his hat-trick; don't buy him until Tuesday's Chelsea presser, and not for GW18 if the news isn't positive",
+          "t": "1:56"
+        }
+      ],
       "moves": {
-        "chip": null,
-        "note": "Short: his GW18 Free Hit draft if he decides to play it (two weeks left to use it, undecided). Would have liked João Pedro or Thiago but could not afford them.",
+        "chip": "Free Hit",
+        "note": "Free Hit active for GW18 (picked over GW19, when his own team is all at home and too strong to Free Hit). Draft can still change: if João Pedro gets a positive update on Tuesday he'll swap Palmer for him and spend the saving in defence.",
         "transfers": []
       },
       "squad": {
         "xi": [
           {
-            "player": "Raya",
+            "player": "De Cuyper",
+            "team": "BHA"
+          },
+          {
+            "player": "Konsa",
             "team": "ARS"
           },
           {
-            "player": "Muharemović",
-            "team": "LEE"
-          },
-          {
-            "player": "Silva",
-            "team": "BOU"
-          },
-          {
-            "player": "B.Fernandes",
-            "team": "MUN"
-          },
-          {
-            "player": "Palmer",
-            "team": "CHE"
+            "player": "Van den Berg",
+            "team": "BRE"
           },
           {
             "player": "Rogers",
             "team": "CHE"
           },
           {
-            "player": "Barnes",
-            "team": "NEW"
+            "player": "Palmer",
+            "team": "CHE"
           },
           {
             "player": "O.Dango",
             "team": "BRE"
           },
           {
+            "player": "B.Fernandes",
+            "team": "MUN"
+          },
+          {
+            "player": "Barnes",
+            "team": "NEW"
+          },
+          {
             "player": "Haaland",
             "team": "MCI"
           },
           {
-            "player": "Evanilson",
-            "team": "BOU"
+            "player": "Thiago",
+            "team": "BRE"
           }
         ],
-        "captain": "Haaland",
+        "captain": null,
         "vice": null,
-        "bench": []
+        "bench": [
+          {
+            "player": "Bogle",
+            "team": "LEE"
+          }
+        ]
       },
       "extra": [
         {
           "topic": "Free Hit draft",
-          "text": "Only 10 players named in the short: Raya, Muharemović, Silva, Bruno (Sunderland at home), Palmer (Coventry), Rogers, Barnes (Forest at home), Dango, Haaland, Evanilson.",
-          "t": "0:00"
+          "text": "Current GW18 Free Hit draft: Haaland, Palmer and Bruno up front means a cheap defence. Goalkeeper name is unclear in the auto-captions. Bogle is first sub in case Konsa doesn't start. No captain named yet.",
+          "t": "7:17"
         },
         {
-          "topic": "Captain",
-          "text": "Palmer or Bruno are options, but he would probably still captain Haaland if he Free Hits.",
-          "t": "0:39"
+          "topic": "João Pedro",
+          "text": "Subbed off around 60 mins holding his knee (not cramp). Chelsea will take no risks; wait for Tuesday's press conference.",
+          "t": "1:17"
         },
         {
-          "topic": "Brighton defence",
-          "text": "Brighton defenders could replace Silva or Muharemović if team value allows.",
-          "t": "0:00"
+          "topic": "Least nailed",
+          "text": "Dango is the least nailed of his attackers (subbed early recently); could become Ødegaard or a cheap forward to fund defence.",
+          "t": "10:46"
         }
       ]
     },
