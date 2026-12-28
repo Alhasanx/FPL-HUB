@@ -107,94 +107,115 @@
         "rose"
       ],
       "video": {
-        "title": "🚨 João Pedro INJURED???🚨 FPL GW18 Transfer Tips 🔥",
-        "url": "https://www.youtube.com/watch?v=5-a5V7q3_Dg",
-        "date": "2026-12-27"
+        "title": "73 points 🙌 Top 100k! 🌎 My FPL Team for GW18 🔥",
+        "url": "https://www.youtube.com/watch?v=YSygY7HW__k",
+        "date": "2026-12-28"
       },
       "buys": [
         {
           "player": "Muharemović",
           "team": "LEE",
-          "why": "The Leeds defender to get: ~10 DefCons per start, some goal threat, good long-term fixtures (HUL away, EVE home)",
-          "t": "11:55"
-        },
-        {
-          "player": "Silva",
-          "team": "BOU",
-          "why": "Bournemouth fixtures better over next six; strong DefCon, 0.7m cheaper than Hill so worth the yellow-card risk",
-          "t": "15:37"
-        },
-        {
-          "player": "Elvedi",
-          "team": "LEE",
-          "why": "Budget Leeds option, 1m cheaper than Muharemović and still hits DefCon often",
-          "t": "12:37"
-        },
-        {
-          "player": "Bogle",
-          "team": "LEE",
-          "why": "Very attacking defender (0.19 xG/90) at 4.9m if you want some fun over Christmas",
-          "t": "14:09"
-        },
-        {
-          "player": "Wirtz",
-          "team": "LIV",
-          "why": "Benching was illness; definite hold and still buyable long term with good Liverpool fixtures",
-          "t": "1:14"
+          "why": "Good pick and long-term hold; Hull away then Everton at home, DefCon plus goal threat",
+          "t": "9:13"
         }
       ],
       "avoids": [
         {
           "player": "João Pedro",
           "team": "CHE",
-          "why": "Went off with a possible knee injury and yellow-flagged; doubts he starts GW18, wait for the manager's update",
-          "t": "24:08"
+          "why": "Not buying for GW18 whatever Alonso says: expects him benched after the knock; the window was GW17, look again GW19-20",
+          "t": "20:31"
         },
         {
-          "player": "Palmer",
-          "team": "CHE",
-          "why": "Wouldn't bring him in for Ipswich away: poor output for the price, window was last week",
-          "t": "27:45"
-        },
-        {
-          "player": "Maddison",
-          "team": "TOT",
-          "why": "Don't rush: tough BHA/MCI fixtures, quick turnarounds and fitness doubts",
-          "t": "18:32"
-        },
-        {
-          "player": "Justin",
-          "team": "LEE",
-          "why": "Ignore: less attacking than Bogle and worse DefCon than Elvedi",
-          "t": "14:53"
+          "player": "Silva",
+          "team": "BOU",
+          "why": "Good pick but on four yellows: a ban in GW19 would leave his team short, so too risky for him",
+          "t": "8:13"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "Transfer tips video recorded before Man Utd v Forest and Arsenal v Palace; his own team and transfers come in tomorrow's team selection video. He owns Thiago (bought in GW17).",
-        "transfers": []
+        "note": "3 FTs, 0.3m ITB. Leaning towards Vuskovic → Muharemović (not confirmed); otherwise rolling. Can't afford Hill. Keeping Van Hecke, Jacquet, Palmer and Rogers for now; may sell Palmer in GW19.",
+        "transfers": [
+          {
+            "out": {
+              "player": "Vuskovic",
+              "team": "BHA"
+            },
+            "in": {
+              "player": "Muharemović",
+              "team": "LEE"
+            }
+          }
+        ]
       },
       "squad": {
-        "xi": [],
-        "captain": null,
+        "xi": [
+          {
+            "player": "Raya",
+            "team": "ARS"
+          },
+          {
+            "player": "De Cuyper",
+            "team": "BHA"
+          },
+          {
+            "player": "Van Hecke",
+            "team": "TOT"
+          },
+          {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Wirtz",
+            "team": "LIV"
+          },
+          {
+            "player": "Palmer",
+            "team": "CHE"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Thiago",
+            "team": "BRE"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          }
+        ],
+        "captain": "Haaland",
         "vice": null,
-        "bench": []
+        "bench": [
+          {
+            "player": "Szoboszlai",
+            "team": "LIV"
+          }
+        ]
       },
       "extra": [
         {
-          "topic": "Hold, don't buy",
-          "text": "Isak: unlucky, would keep through COV at home (rotation risk). Evanilson (will start at Palace) and Tavernier are okay holds; fine to sell.",
-          "t": "2:38"
+          "topic": "Third defender",
+          "text": "Playing three at the back: Raya, De Cuyper, Van Hecke certain; the last spot is Vuskovic or Muharemović depending on the transfer.",
+          "t": "12:30"
         },
         {
-          "topic": "Manzambi & N.Jackson",
-          "text": "Don't buy, don't sell: wait for Villa's good run from GW20 (EVE, MUN, FUL, IPS).",
-          "t": "20:35"
+          "topic": "Gross vs Szoboszlai",
+          "text": "Benching headache: gut says play Gross (on penalties) at Spurs and bench Szoboszlai at Villa.",
+          "t": "12:52"
         },
         {
-          "topic": "Thiago",
-          "text": "Hold, don't sell to João Pedro: Coventry next, nailed and on penalties.",
-          "t": "23:29"
+          "topic": "Manzambi",
+          "text": "Likes Manzambi but waiting until GW20 to buy him.",
+          "t": "15:30"
         }
       ]
     },
