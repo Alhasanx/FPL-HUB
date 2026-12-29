@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 18,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "creators": [
     {
       "id": "FH",
@@ -227,71 +227,84 @@
         "lilac"
       ],
       "video": {
-        "title": "BUY THIAGO? TOP 50K RANK! 🚀 | MY FPL GW17 SELECTION 🚨 | Fantasy Premier League Tips 2026/27",
-        "url": "https://www.youtube.com/watch?v=Mb6VbQalt8E",
-        "date": "2026-12-24"
+        "title": "FH18 vs FH19? 🤔 | MY FPL GW18 TEAM SELECTION & COMPLETE GUIDE 🚀 | Fantasy Premier League 2026/27",
+        "url": "https://www.youtube.com/watch?v=46S_LO-gCRc",
+        "date": "2026-12-29"
       },
       "buys": [
         {
-          "player": "Wirtz",
-          "team": "LIV",
-          "why": "Best midfielder in FPL right now; buy him before any other mid: fixtures, bonus, minutes",
-          "t": "11:26"
+          "player": "Muharemović",
+          "team": "LEE",
+          "why": "Likes Vuskovic → Muharemović: Leeds defend better than Brighton, better fixture run, more DefCon",
+          "t": "41:35"
         },
         {
-          "player": "Jacquet",
-          "team": "LIV",
-          "why": "Probably the best defender to buy now; Liverpool's fixture run is very good",
-          "t": "26:33"
+          "player": "Barnes",
+          "team": "NEW",
+          "why": "Great in any fixture, on penalties, secure minutes; likes Forest at home; in his Free Hit and wildcard drafts",
+          "t": "52:02"
         },
         {
-          "player": "Thiago",
-          "team": "BRE",
-          "why": "Targetable fixture, on penalties and nailed; would bring him in if deadline were now",
-          "t": "15:16"
+          "player": "B.Fernandes",
+          "team": "MUN",
+          "why": "In his GW18 Free Hit draft: home fixture and penalty taker, though Sunderland have defended better lately",
+          "t": "19:34"
         },
         {
-          "player": "João Pedro",
+          "player": "Gabriel",
+          "team": "ARS",
+          "why": "Keep or buy on a wildcard: Arsenal's great fixtures, best defence long term, set-piece threat",
+          "t": "50:44"
+        },
+        {
+          "player": "Raya",
+          "team": "ARS",
+          "why": "Wouldn't sell him; on his wildcard for Arsenal's fixture run",
+          "t": "40:55"
+        },
+        {
+          "player": "Palmer",
           "team": "CHE",
-          "why": "Likes him a lot, little between him and Thiago; doubts over his minutes",
-          "t": "26:33"
-        },
-        {
-          "player": "Groß",
-          "team": "BHA",
-          "why": "Underrated: strong recent xA, on penalties and set pieces, always plays",
-          "t": "10:47"
-        },
-        {
-          "player": "Barry",
-          "team": "EVE",
-          "why": "Excellent long-term value pick, underrated now; Sunderland at home",
-          "t": "20:23"
+          "why": "In his Free Hit draft; could deliver double digits but a leap of faith on recent form",
+          "t": "21:40"
         }
       ],
       "avoids": [
         {
-          "player": "N.Jackson",
-          "team": "AVL",
-          "why": "Fine to sell for now: no penalties, minutes not perfect, poor fixtures",
-          "t": "20:23"
+          "player": "João Pedro",
+          "team": "CHE",
+          "why": "Major doubt after his knock; wouldn't transfer him in or pick him on a Free Hit without a very positive update",
+          "t": "32:26"
+        },
+        {
+          "player": "Konsa",
+          "team": "ARS",
+          "why": "Sell: plenty of better defenders to own",
+          "t": "34:59"
+        },
+        {
+          "player": "Calafiori",
+          "team": "ARS",
+          "why": "Sell: no guarantee of 60 minutes even when he starts",
+          "t": "34:59"
+        },
+        {
+          "player": "Evanilson",
+          "team": "BOU",
+          "why": "More of a sell than Tavernier: minutes have dropped, prone to early subs",
+          "t": "33:44"
+        },
+        {
+          "player": "Vuskovic",
+          "team": "BHA",
+          "why": "Possible sell: Brighton overperforming defensively with harder fixtures ahead",
+          "t": "42:18"
         }
       ],
       "moves": {
         "chip": null,
-        "note": "Did Tavernier → Rogers early (wanted Chelsea coverage, Tavernier still fine to keep). 2 FTs left, 0.5m ITB; plans to use both. If the deadline were now: Kinsky → Dubravka + Jackson → Thiago (benching Calvert-Lewin). Alternatives: Vuskovic → Raya + Jackson → Thiago, or Jackson + Vuskovic → João Pedro + Jacquet. Jackson → Barry ruled out this week. No Free Hit in GW17 (GW18 or 19).",
-        "transfers": [
-          {
-            "out": {
-              "player": "Tavernier",
-              "team": "BOU"
-            },
-            "in": {
-              "player": "Rogers",
-              "team": "CHE"
-            }
-          }
-        ]
+        "note": "No transfer for GW18 (1 FT, 0.2m ITB). Free Hit still held: about 70% to play it in GW19 (Arsenal/Liverpool cover, safety net for suspensions and knocks), 30% in GW18 unless Tuesday's news changes his mind. GW18 Free Hit draft would swap Ødegaard, Gibbs-White and Wirtz for Bruno, Barnes and Palmer.",
+        "transfers": []
       },
       "squad": {
         "xi": [
@@ -300,19 +313,15 @@
             "team": "LEE"
           },
           {
+            "player": "Muharemović",
+            "team": "LEE"
+          },
+          {
+            "player": "Silva",
+            "team": "BOU"
+          },
+          {
             "player": "De Cuyper",
-            "team": "BHA"
-          },
-          {
-            "player": "Vuskovic",
-            "team": "BHA"
-          },
-          {
-            "player": "Van Hecke",
-            "team": "TOT"
-          },
-          {
-            "player": "Groß",
             "team": "BHA"
           },
           {
@@ -336,46 +345,50 @@
             "team": "MCI"
           },
           {
+            "player": "Thiago",
+            "team": "BRE"
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE"
           }
         ],
         "captain": "Haaland",
-        "vice": null,
+        "vice": "Thiago",
         "bench": [
           {
-            "player": "Kinsky",
+            "player": "Dubravka",
             "team": "TOT"
           },
           {
-            "player": "N.Jackson",
-            "team": "AVL"
+            "player": "Groß",
+            "team": "BHA"
           },
           {
-            "player": "Silva",
-            "team": "BOU"
+            "player": "Vuskovic",
+            "team": "BHA"
           },
           {
-            "player": "Muharemović",
-            "team": "LEE"
+            "player": "Van Hecke",
+            "team": "TOT"
           }
         ]
       },
       "extra": [
         {
-          "topic": "Free Hit timing",
-          "text": "98% not using Free Hit in GW17; slightly prefers GW18 but GW19 has high upside, and expects only 2–3 changes when he does.",
-          "t": "1:13"
+          "topic": "FH18 vs FH19",
+          "text": "Leaning Free Hit in GW19 (70/30): only one FT, four players on four yellows, and GW19's banker fixtures are Arsenal v Ipswich and Liverpool v Coventry. Draft FH19 swaps Trafford, Silva, Rogers for Raya, Gabriel, Gakpo.",
+          "t": "29:53"
         },
         {
-          "topic": "No more keeper rotation",
-          "text": "Starts Trafford every week unless Kinsky has a 10–12% better clean-sheet chance.",
-          "t": "6:58"
+          "topic": "Gibbs-White",
+          "text": "Keeping him: penalties, minutes and fixtures; would only reconsider from about GW22 if he still isn't delivering.",
+          "t": "38:58"
         },
         {
-          "topic": "Calvert-Lewin",
-          "text": "17 big chances in last 6, but Villa away is a fine week to bench him if your team is stacked.",
-          "t": "15:53"
+          "topic": "Benching",
+          "text": "Wouldn't bench Barnes, De Cuyper, Thiago, or João Pedro if owned; Gross is benched for Spurs away (strong defence).",
+          "t": "45:47"
         }
       ]
     },
