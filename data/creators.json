@@ -11,91 +11,121 @@
         "aqua"
       ],
       "video": {
-        "title": "FREE HIT ACTIVE! 🚨 JOAO PEDRO HATRICK BUT INJURED? 🇧🇷 MY FPL GW18 TEAM SELECTION 📝 | FPL 2026/27",
-        "url": "https://www.youtube.com/watch?v=tESky8IvnTg",
-        "date": "2026-12-27"
+        "title": "TRANSFER CONFIRMED! ✅ MY FPL GW19 TEAM SELECTION 📝 91 pts FREE HIT! | Fantasy Premier League 2026/27",
+        "url": "https://www.youtube.com/watch?v=Tmu5l-bQ-jg",
+        "date": "2026-12-31"
       },
-      "buys": [],
-      "avoids": [
+      "buys": [
         {
           "player": "João Pedro",
           "team": "CHE",
-          "why": "Felt his knee after his hat-trick; don't buy him until Tuesday's Chelsea presser, and not for GW18 if the news isn't positive",
-          "t": "1:56"
+          "why": "Long-term forward he wants: focal to Chelsea, back in the squad, rising in price; expects him to start vs Newcastle (H)",
+          "t": "1:51"
+        }
+      ],
+      "avoids": [
+        {
+          "player": "Palmer",
+          "team": "CHE",
+          "why": "Owned him only on Free Hit; says he's really not worth the money",
+          "t": "5:33"
         }
       ],
       "moves": {
-        "chip": "Free Hit",
-        "note": "Free Hit active for GW18 (picked over GW19, when his own team is all at home and too strong to Free Hit). Draft can still change: if João Pedro gets a positive update on Tuesday he'll swap Palmer for him and spend the saving in defence.",
-        "transfers": []
+        "chip": null,
+        "note": "Free Hit used in GW18 (91 pts, only a few points more than his original team). Considering Tavernier → Barnes later (now exact money), but not for GW19 since Barnes is away at Chelsea; selling Raya is another option he mentioned.",
+        "transfers": [
+          {
+            "out": {
+              "player": "Thiago",
+              "team": "BRE"
+            },
+            "in": {
+              "player": "João Pedro",
+              "team": "CHE"
+            }
+          }
+        ]
       },
       "squad": {
         "xi": [
+          {
+            "player": "Raya",
+            "team": "ARS"
+          },
           {
             "player": "De Cuyper",
             "team": "BHA"
           },
           {
-            "player": "Konsa",
-            "team": "ARS"
+            "player": "Muharemović",
+            "team": "LEE"
           },
           {
-            "player": "Van den Berg",
-            "team": "BRE"
+            "player": "Jacquet",
+            "team": "LIV"
+          },
+          {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Wirtz",
+            "team": "LIV"
+          },
+          {
+            "player": "Gibbs-White",
+            "team": "NFO"
           },
           {
             "player": "Rogers",
             "team": "CHE"
           },
           {
-            "player": "Palmer",
-            "team": "CHE"
-          },
-          {
-            "player": "O.Dango",
-            "team": "BRE"
-          },
-          {
-            "player": "B.Fernandes",
-            "team": "MUN"
-          },
-          {
-            "player": "Barnes",
-            "team": "NEW"
-          },
-          {
             "player": "Haaland",
             "team": "MCI"
           },
           {
-            "player": "Thiago",
-            "team": "BRE"
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          },
+          {
+            "player": "João Pedro",
+            "team": "CHE"
           }
         ],
-        "captain": null,
-        "vice": null,
+        "captain": "Haaland",
+        "vice": "Wirtz",
         "bench": [
           {
-            "player": "Bogle",
-            "team": "LEE"
+            "player": "Tavernier",
+            "team": "BOU"
+          },
+          {
+            "player": "Silva",
+            "team": "BOU"
+          },
+          {
+            "player": "Van Hecke",
+            "team": "TOT"
           }
         ]
       },
       "extra": [
         {
-          "topic": "Free Hit draft",
-          "text": "Current GW18 Free Hit draft: Haaland, Palmer and Bruno up front means a cheap defence. Goalkeeper name is unclear in the auto-captions. Bogle is first sub in case Konsa doesn't start. No captain named yet.",
-          "t": "7:17"
+          "topic": "Captaincy",
+          "text": "Haaland (C), Wirtz (VC) for now; Wirtz the main alternative. João Pedro has minutes doubt and isn't on penalties.",
+          "t": "9:12"
         },
         {
-          "topic": "João Pedro",
-          "text": "Subbed off around 60 mins holding his knee (not cramp). Chelsea will take no risks; wait for Tuesday's press conference.",
-          "t": "1:17"
+          "topic": "João Pedro minutes",
+          "text": "Thinks he starts GW19 vs Newcastle but may not start away at Crystal Palace in GW20 on a quick turnaround.",
+          "t": "2:32"
         },
         {
-          "topic": "Least nailed",
-          "text": "Dango is the least nailed of his attackers (subbed early recently); could become Ødegaard or a cheap forward to fund defence.",
-          "t": "10:46"
+          "topic": "All at home",
+          "text": "All 11 starters play at home in GW19; complete guide with Free Hit and Wildcard drafts out Friday morning.",
+          "t": "7:50"
         }
       ]
     },

@@ -1,63 +1,223 @@
 {
   "_schema": "Players the sites recommend (pick) or warn against (avoid) for this gameweek. One row per player per source.",
-  "gw": 18,
-  "updated": "2026-12-28",
+  "gw": 19,
+  "updated": "2026-12-31",
   "items": [
+    {
+      "type": "pick",
+      "player": "Gabriel",
+      "team": "ARS",
+      "source": "AllAboutFPL",
+      "why": "Buy: clean-sheet potential plus set-piece threat; Ipswich at home",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-19-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Wirtz",
+      "team": "LIV",
+      "source": "AllAboutFPL",
+      "why": "Buy: form and fixture; Coventry have conceded 40 in 18",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-19-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "avoid",
+      "player": "Rashford",
+      "team": "MUN",
+      "source": "AllAboutFPL",
+      "why": "Avoid: hauls came in easy fixtures; Brighton away next",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-19-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "avoid",
+      "player": "Trafford",
+      "team": "LEE",
+      "source": "AllAboutFPL",
+      "why": "Avoid: 3 clean sheets in 4 but Man City, Spurs, Chelsea coming",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-19-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "avoid",
+      "player": "Tavernier",
+      "team": "BOU",
+      "source": "AllAboutFPL",
+      "why": "Sell: six straight blanks, benched in the latest",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-19-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "avoid",
+      "player": "Evanilson",
+      "team": "BOU",
+      "source": "AllAboutFPL",
+      "why": "Sell: six blanks, struggling attack, competition for minutes",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-19-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Isak",
+      "team": "LIV",
+      "source": "AllAboutFPL",
+      "why": "Hold: Coventry, Sunderland, Palace next with decent xGI",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-19-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Calafiori",
+      "team": "ARS",
+      "source": "AllAboutFPL",
+      "why": "Hold: fresh legs, Ipswich at home, likely back in the XI",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-19-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "type": "pick",
+      "player": "Muharemović",
+      "team": "LEE",
+      "source": "AllAboutFPL",
+      "why": "In AllAboutFPL's GW19 Scout Picks: completes the Leeds defensive double-up",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw19-scout-picks-based-on-stats-analysis-and-matchups/"
+    },
+    {
+      "type": "pick",
+      "player": "Hume",
+      "team": "SUN",
+      "source": "AllAboutFPL",
+      "why": "In GW19 Scout Picks: Sunderland face Hull; 5 goal involvements in last 7",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw19-scout-picks-based-on-stats-analysis-and-matchups/"
+    },
+    {
+      "type": "pick",
+      "player": "Szoboszlai",
+      "team": "LIV",
+      "source": "AllAboutFPL",
+      "why": "In GW19 Scout Picks: Coventry at home, picked for security of minutes",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw19-scout-picks-based-on-stats-analysis-and-matchups/"
+    },
+    {
+      "type": "pick",
+      "player": "Groß",
+      "team": "BHA",
+      "source": "AllAboutFPL",
+      "why": "In GW19 Scout Picks: Man Utd at home, diverse routes to points",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw19-scout-picks-based-on-stats-analysis-and-matchups/"
+    },
+    {
+      "type": "pick",
+      "player": "Gibbs-White",
+      "team": "NFO",
+      "source": "AllAboutFPL",
+      "why": "In GW19 Scout Picks: great pick for Forest vs Fulham",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw19-scout-picks-based-on-stats-analysis-and-matchups/"
+    },
     {
       "type": "pick",
       "player": "Thiago",
       "team": "BRE",
       "source": "AllAboutFPL",
-      "why": "Buy: Coventry (A) have conceded the 2nd-most goals, then Palace (H); 0.63 xGI/90",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "In GW19 Scout Picks: Palace next; 5 goal involvements in last 5",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw19-scout-picks-based-on-stats-analysis-and-matchups/"
     },
     {
       "type": "pick",
-      "player": "Evanilson",
-      "team": "BOU",
+      "player": "João Pedro",
+      "team": "CHE",
       "source": "AllAboutFPL",
-      "why": "Hold: GW17 benching was tactical; Bournemouth face a struggling Palace",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "In GW19 Scout Picks: Chelsea face Newcastle",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw19-scout-picks-based-on-stats-analysis-and-matchups/"
     },
     {
       "type": "pick",
-      "player": "Jackson",
-      "team": "AVL",
+      "player": "Havertz",
+      "team": "ARS",
       "source": "AllAboutFPL",
-      "why": "Hold: 10 goals in 13 games; Liverpool at home likely without Van Dijk, then Bournemouth",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "why": "In GW19 Scout Picks: great value as Arsenal's starting striker",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gw19-scout-picks-based-on-stats-analysis-and-matchups/"
+    },
+    {
+      "type": "pick",
+      "player": "Haaland",
+      "team": "MCI",
+      "source": "Fantasy Football Hub",
+      "why": "Captain: still top of Hub AI projections vs Spurs (H), though author says this may be the week to oppose him",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Wirtz",
+      "team": "LIV",
+      "source": "Fantasy Football Hub",
+      "why": "Author's preferred captain alternative: strong pre-break numbers, Coventry poor away",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Isak",
+      "team": "LIV",
+      "source": "Fantasy Football Hub",
+      "why": "Captain consideration vs Coventry if minutes aren't a concern",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Ødegaard",
+      "team": "ARS",
+      "source": "Fantasy Football Hub",
+      "why": "Captain alternative vs Ipswich, who are weak at set pieces",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Gabriel",
+      "team": "ARS",
+      "source": "Fantasy Football Hub",
+      "why": "Captain alternative vs Ipswich: clean-sheet odds and set-piece threat",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Neto",
+      "team": "CHE",
+      "source": "Fantasy Football Hub",
+      "why": "Differential: nailed starter, strong recent returns, good run",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Gakpo",
+      "team": "LIV",
+      "source": "Fantasy Football Hub",
+      "why": "Differential if fit after Boxing Day absence; Coventry (H)",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
+    },
+    {
+      "type": "pick",
+      "player": "Mukiele",
+      "team": "SUN",
+      "source": "Fantasy Football Hub",
+      "why": "Differential: Hub AI's 3rd-highest predicted defender to GW20",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"
     },
     {
       "type": "pick",
       "player": "B.Fernandes",
       "team": "MUN",
-      "source": "AllAboutFPL",
-      "why": "Hold: 40 pts in last 4, most home points of any player; Sunderland at home",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "source": "Fantasy Football Hub",
+      "why": "Best for GW18-20: nailed, on penalties and set pieces",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-18-19-20-article-26-27"
     },
     {
-      "type": "avoid",
-      "player": "Barnes",
-      "team": "NEW",
-      "source": "AllAboutFPL",
-      "why": "Avoid (don't buy, don't sell): Newcastle have the worst fixture run (CHE, MUN, ARS)",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "type": "pick",
+      "player": "Gibbs-White",
+      "team": "NFO",
+      "source": "Fantasy Football Hub",
+      "why": "Best for GW18-20: top captain option for GW20 vs Hull",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-18-19-20-article-26-27"
     },
     {
-      "type": "avoid",
-      "player": "Alysson",
-      "team": "AVL",
-      "source": "AllAboutFPL",
-      "why": "Avoid: inconsistent minutes, one booking from a ban, missed GW17 with a knock",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
-    },
-    {
-      "type": "avoid",
-      "player": "Van Hecke",
-      "team": "TOT",
-      "source": "AllAboutFPL",
-      "why": "Sell: 5 pts in last 4; Spurs face Brighton and Man City next",
-      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-18-transfer-tips-players-to-buy-avoid-sell-hold/"
+      "type": "pick",
+      "player": "Palmer",
+      "team": "CHE",
+      "source": "Fantasy Football Hub",
+      "why": "Best for GW18-20: worth owning for Ipswich, Newcastle, Palace run",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-best-players-gameweek-18-19-20-article-26-27"
     }
   ]
 }
