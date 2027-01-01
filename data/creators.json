@@ -1,7 +1,7 @@
 {
   "_schema": "One entry per creator per gameweek. Fill only what the video actually says. Empty arrays and null are fine; the site shows them as 'not mentioned' / TBC. 't' is the timestamp in the video (mm:ss) or null.",
   "gw": 19,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "creators": [
     {
       "id": "FH",
@@ -451,118 +451,119 @@
         "aqua"
       ],
       "video": {
-        "title": "FPL GW19 TRANSFER TIPS! | Top Picks Tier List for Gameweek 19 - 2026/27! ⭐",
-        "url": "https://www.youtube.com/watch?v=Kg16V6Ruccw",
-        "date": "2026-12-31"
+        "title": "FPL GW19 Team Selection | Bench Headache SOLVED! ✅ | My Transfers & Captain",
+        "url": "https://www.youtube.com/watch?v=6G2hM-nBZMA",
+        "date": "2027-01-01"
       },
       "buys": [
         {
           "player": "João Pedro",
           "team": "CHE",
-          "why": "His top forward buy: Newcastle (H) suits strikers and the run after is good",
-          "t": "16:41"
+          "why": "Likes him for GW19 and long term; Newcastle weak centrally, but waiting on his minutes before moving",
+          "t": "11:57"
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "why": "6.6m nailed penalty taker, playable in any home game",
-          "t": "17:46"
-        },
-        {
-          "player": "Wirtz",
-          "team": "LIV",
-          "why": "Highest-priority buy and serious captain contender vs Coventry (H)",
-          "t": "21:17"
-        },
-        {
-          "player": "Rogers",
-          "team": "CHE",
-          "why": "Chelsea's best underlying numbers; NEW, CRY, SUN next",
-          "t": "22:02"
-        },
-        {
-          "player": "Barnes",
-          "team": "NEW",
-          "why": "Electric form, 3.3 shots per start, on set pieces and penalties",
-          "t": "22:41"
-        },
-        {
-          "player": "Jacquet",
-          "team": "LIV",
-          "why": "His No.1 defender: great clean-sheet odds in the next three",
-          "t": "25:25"
-        },
-        {
-          "player": "Muharemović",
-          "team": "LEE",
-          "why": "Best Leeds defender; Elvedi is the cheaper alternative",
-          "t": "26:48"
-        }
-      ],
-      "avoids": [
-        {
-          "player": "Rashford",
-          "team": "MUN",
-          "why": "Brighton away isn't good enough and his underlying numbers lag",
-          "t": "24:43"
-        },
-        {
-          "player": "Havertz",
+          "player": "Saka",
           "team": "ARS",
-          "why": "Scores bangers then ghosts for weeks; don't fall into the trap",
-          "t": "25:25"
+          "why": "Considering finding a way to bring him in once he's back to full fitness",
+          "t": "18:16"
         },
         {
-          "player": "Barry",
-          "team": "EVE",
-          "why": "Poor jumping-on point; a January striker signing could hit his minutes",
-          "t": "20:34"
-        },
-        {
-          "player": "Evanilson",
-          "team": "BOU",
-          "why": "Underlying numbers far below other forwards; AVL then BHA",
-          "t": "9:29"
-        },
-        {
-          "player": "Gvardiol",
-          "team": "MCI",
-          "why": "Benched twice in six; rotation risk for the price",
-          "t": "23:39"
-        },
-        {
-          "player": "Bogle",
-          "team": "LEE",
-          "why": "No DefCon or returns; go Muharemović or Elvedi instead",
-          "t": "29:36"
+          "player": "Manzambi",
+          "team": "AVL",
+          "why": "Likes him from around GW21 as Villa's fixtures improve",
+          "t": "18:56"
         }
       ],
+      "avoids": [],
       "moves": {
         "chip": null,
-        "note": "",
+        "note": "No transfers in GW19: keeps Thiago over João Pedro (nailed, on penalties, good fixture) and rolls to three free transfers. Thiago → João Pedro in GW20 depends on João Pedro's GW19 minutes.",
         "transfers": []
       },
       "squad": {
-        "xi": [],
-        "captain": null,
-        "vice": null,
-        "bench": []
+        "xi": [
+          {
+            "player": "Raya",
+            "team": "ARS"
+          },
+          {
+            "player": "De Cuyper",
+            "team": "BHA"
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE"
+          },
+          {
+            "player": "Jacquet",
+            "team": "LIV"
+          },
+          {
+            "player": "Wirtz",
+            "team": "LIV"
+          },
+          {
+            "player": "Gibbs-White",
+            "team": "NFO"
+          },
+          {
+            "player": "Groß",
+            "team": "BHA"
+          },
+          {
+            "player": "Barnes",
+            "team": "NEW"
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI"
+          },
+          {
+            "player": "Thiago",
+            "team": "BRE"
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE"
+          }
+        ],
+        "captain": "Wirtz",
+        "vice": "Haaland",
+        "bench": [
+          {
+            "player": "Button",
+            "team": "IPS"
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE"
+          },
+          {
+            "player": "Vuskovic",
+            "team": "BHA"
+          },
+          {
+            "player": "Silva",
+            "team": "BOU"
+          }
+        ]
       },
       "extra": [
         {
-          "topic": "Hill",
-          "text": "Head injury in GW18; fairly high chance he misses GW19 under concussion protocol.",
-          "t": "13:00"
+          "topic": "Arsenal clean sheet",
+          "text": "Bookmakers give Arsenal a 54% clean-sheet chance vs Ipswich, so he's backing Raya and Arsenal defenders.",
+          "t": "2:47"
         },
         {
-          "topic": "Palmer",
-          "text": "High monitor: three good fixtures and penalties, but weak underlying numbers; OK to sell to spread funds.",
-          "t": "13:13"
+          "topic": "Rogers benched",
+          "text": "Benches Rogers after a 17-pointer: lowest NPxGI per start of his attackers over six GWs and not a penalty taker; Barnes plays instead.",
+          "t": "8:24"
         },
         {
-          "topic": "Van Dijk",
-          "text": "Out again in GW18 with no sign he's back for GW19; keep if fit, consider selling if not.",
-          "t": "14:21"
+          "topic": "Captain",
+          "text": "Goes with Wirtz vs Coventry over Haaland, who faces a good Spurs defence; the models prefer Haaland.",
+          "t": "14:53"
         }
       ]
     }
